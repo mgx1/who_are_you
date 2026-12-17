@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171326">
+<title>WHO ARE YOU? — Multiverse Personality Test</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--ink:#171326;--paper:#fff8e9;--yellow:#ffe14a;--red:#f04438;--blue:#36b7e8;--purple:#8057e8;--muted:#bcb6ca}
+*{box-sizing:border-box}body{margin:0;background:#171326;color:var(--paper);font-family:Inter,Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:5px 5px;z-index:0}
+.wrap{position:relative;z-index:1;max-width:980px;margin:auto;padding:22px 18px 50px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:30px}
+.brand{font:34px Bangers,cursive;letter-spacing:2px;color:var(--yellow);text-shadow:3px 3px 0 var(--red),5px 5px 0 #000}
+.pill{border:2px solid var(--paper);padding:7px 12px;font:700 11px 'Barlow Condensed';letter-spacing:1.5px;transform:rotate(2deg)}
+.panel{background:var(--paper);color:var(--ink);border:4px solid #090711;box-shadow:9px 9px 0 var(--yellow);border-radius:5px}
+.hero{padding:clamp(24px,6vw,56px);position:relative;overflow:hidden}
+.hero:after{content:"?";position:absolute;right:3%;top:-45px;font:270px Bangers;color:#f04438;opacity:.12;transform:rotate(12deg);pointer-events:none}
+.kicker{font:800 13px 'Barlow Condensed';letter-spacing:3px;color:var(--red)}
+h1{font:clamp(56px,12vw,108px)/.82 Bangers;margin:15px 0 18px;letter-spacing:2px;text-transform:uppercase}
+h1 span{color:var(--red);text-shadow:4px 4px 0 var(--yellow)}
+.lead{max-width:580px;font-size:16px;line-height:1.65;color:#393346}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.stamp{background:var(--blue);border:2px solid var(--ink);padding:7px 10px;font:800 12px 'Barlow Condensed';text-transform:uppercase;transform:rotate(-2deg)}
+.stamp:nth-child(2){background:var(--yellow);transform:rotate(2deg)}.stamp:nth-child(3){background:#ff8d70;transform:rotate(-1deg)}
+.btn{border:3px solid var(--ink);background:var(--red);color:white;padding:14px 23px;font:26px Bangers;letter-spacing:1px;cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:.12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}.btn:active{transform:translate(5px,5px);box-shadow:none}
+.note{font-size:12px;color:#6f6879;margin-top:16px}
+.hidden{display:none!important}
+.quiz-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font:800 13px 'Barlow Condensed';letter-spacing:1px}
+.progress{height:12px;background:#393346;border:2px solid #080610;margin-bottom:24px;overflow:hidden}
+.progress>div{height:100%;width:0;background:var(--yellow);transition:width .25s}
+.question-card{padding:clamp(20px,5vw,38px)}
+.qnum{font:800 13px 'Barlow Condensed';letter-spacing:2px;color:var(--red)}
+h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.answer{min-height:100px;text-align:left;padding:16px;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 #d8d0c3;color:var(--ink);cursor:pointer;font:700 15px/1.45 Inter;transition:.12s;position:relative}
+.answer:before{content:attr(data-letter);position:absolute;right:10px;top:7px;font:26px Bangers;color:#d2c9b9}
+.answer:hover{background:#fff0a6;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.answer.selected{background:var(--yellow);border-color:var(--red);box-shadow:4px 4px 0 var(--red)}
+.controls{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:12px}
+.textbtn{background:transparent;border:0;color:#d7d0e2;text-decoration:underline;cursor:pointer;font:600 13px Inter}
+.result{padding:clamp(20px,5vw,42px)}
+.result-top{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.result-label{font:800 12px 'Barlow Condensed';letter-spacing:2px;color:var(--red)}
+.character{font:clamp(50px,10vw,82px)/.9 Bangers;margin:12px 0;color:var(--ink);text-transform:uppercase}
+.universe{font:800 13px 'Barlow Condensed';letter-spacing:2px;background:var(--yellow);display:inline-block;padding:7px 10px;border:2px solid var(--ink)}
+.match{font:clamp(42px,8vw,64px) Bangers;color:var(--red);white-space:nowrap}
+.result-desc{font-size:15px;line-height:1.7;max-width:700px;color:#393346;margin:22px 0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:22px 0}
+.stat{background:#eee6d8;padding:12px;border:2px solid var(--ink)}
+.stat-head{display:flex;justify-content:space-between;font:800 12px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.5px}
+.bar{height:9px;background:#cfc5b5;margin-top:8px;border:1px solid var(--ink)}.bar i{display:block;height:100%;background:var(--purple)}
+.alt-results{margin-top:25px;border-top:3px dashed #c9beae;padding-top:18px}
+.alt-results h3{font:28px Bangers;margin:0 0 12px}
+.alt{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #d8d0c3;font-weight:700;font-size:14px}
+.alt small{color:#6f6879;font-weight:500}
+.result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.secondary{background:var(--yellow);color:var(--ink)}
+.footer{text-align:center;color:#8e879e;font-size:11px;margin-top:30px;line-height:1.6}
+@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{min-height:76px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><div class="brand">WHO ARE YOU?</div><div class="pill">MULTIVERSE EDITION · 001</div></header>
+  <main>
+    <section id="home" class="panel hero">
+      <div class="kicker">ARQUIVO CLASSIFICADO // MULTIVERSO</div>
+      <h1>QUAL É O<br><span>SEU ALTER EGO?</span></h1>
+      <p class="lead">Heróis, vilões, anti-heróis e lendas de universos diferentes. Responda às situações, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
+      <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
+      <button class="btn" id="start">INICIAR TESTE →</button>
+      <div class="note" id="catalogStatus">50 perguntas · aproximadamente 10 a 15 minutos · comparação com os 731 personagens do catálogo</div>
+    </section>
+
+    <section id="quiz" class="hidden">
+      <div class="quiz-head"><span id="counter">PERGUNTA 01 / 50</span><span>SEU PERFIL ESTÁ SENDO ANALISADO</span></div>
+      <div class="progress"><div id="progress"></div></div>
+      <div class="panel question-card">
+        <div class="qnum" id="qnum">DOSSIÊ 01</div>
+        <h2 id="prompt"></h2>
+        <div class="answers" id="answers"></div>
+        <div class="controls"><button class="textbtn" id="back">← Voltar</button><span class="note" id="hint">Escolha a alternativa que mais combina com você.</span><button class="btn" id="next" disabled>PRÓXIMA →</button></div>
+      </div>
+    </section>
+
+    <section id="result" class="panel result hidden">
+      <div class="result-top"><div><div class="result-label">MAIOR SIMILARIDADE ENCONTRADA</div><div class="character" id="charName"></div><div class="universe" id="universe"></div></div><div><div class="match" id="match"></div><div class="result-label" style="text-align:right">ÍNDICE DE SIMILARIDADE · NÃO É PROBABILIDADE · <span id="matchContext">CATÁLOGO COMPLETO</span></div></div></div>
+      <div id="apiProfile" class="hidden" style="display:flex;gap:18px;align-items:flex-start;margin:20px 0;flex-wrap:wrap"><div id="apiImageFrame" style="width:150px;height:190px;flex:0 0 150px;border:4px solid #171326;box-shadow:5px 5px 0 #ffe14a;background:#e8e1d5;display:flex;align-items:center;justify-content:center;overflow:hidden"><img id="apiPortrait" alt="" style="width:100%;height:100%;object-fit:cover;display:none"></div><div style="flex:1;min-width:180px"><div class="result-label">ARQUIVO DO PERSONAGEM · SUPERHERO API</div><div id="apiIdentity" style="font-weight:800;margin:8px 0;color:#171326"></div><div id="apiMeta" style="font-size:13px;line-height:1.6;color:#393346"></div><div id="apiStatus" style="font-size:12px;line-height:1.5;color:#6f6879;margin-top:8px"></div></div></div><p class="result-desc" id="description"></p>
+      <div class="stats" id="stats"></div>
+      <div class="alt-results"><h3>OUTRAS VERSÕES DO SEU DESTINO</h3><div id="alternatives"></div></div>
+      <div class="result-actions"><button class="btn" id="restart">REFAZER TESTE ↻</button><button class="btn secondary" id="share">COMPARTILHAR RESULTADO</button></div>
+    </section>
+  </main>
+  <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A pontuação indica semelhança estimada entre respostas e atributos cadastrados; não representa probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
+</div>
+<script type="module">
+import { dimensions, questions } from "/quiz-data.js";
+
+let characters=[];
+let catalogLoaded=false;
+let current=0,answers=Array(questions.length).fill(null),lastResult=null;
+
+function statValue(stats,key){const raw=stats?.[key];if(raw===null||raw===undefined||raw===""||raw==="null")return 50;const n=Number(raw);return Number.isFinite(n)?Math.max(0,Math.min(100,n)):50;}
+function average(values){return values.reduce((a,b)=>a+b,0)/values.length;}
+function apiToProfile(c){
+ const p=c.powerstats||{}, alignment=(c.alignment||"neutral").toLowerCase();
+ const good=alignment==="good", bad=alignment==="bad";
+ const intelligence=statValue(p,"intelligence"), strength=statValue(p,"strength"), speed=statValue(p,"speed"), durability=statValue(p,"durability"), power=statValue(p,"power"), combat=statValue(p,"combat");
+ const moral=good?78:bad?22:50;
+ const v={
+  estrategia:Math.round(intelligence*.75+combat*.25),
+  coragem:Math.round(strength*.25+durability*.35+combat*.40),
+  ambicao:Math.round(power*.40+strength*.30+intelligence*.30),
+  empatia:moral,
+  independencia:Math.round(speed*.40+power*.35+combat*.25),
+  controle:Math.round(intelligence*.45+combat*.30+durability*.25),
+  lealdade:good?72:bad?28:50,
+  justica:good?82:bad?18:50
+ };
+ return {apiId:String(c.id),name:c.name,universe:c.publisher||"UNIVERSO NÃO IDENTIFICADO",alignment,desc:`Perfil comparativo estimado a partir dos powerstats e do alinhamento cadastrados. Esses atributos descrevem capacidades e alinhamento do personagem, não uma avaliação psicológica oficial.`,v,powerstats:p,image:c.image};
+}
+async function loadCharacterCatalog(){
+ if(catalogLoaded)return true;
+ const status=$("catalogStatus"),button=$("start");
+ button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";
+ status.textContent="Conectando à base completa de personagens...";
+ try{
+  const response=await fetch("/api/characters/catalog");
+  const payload=await response.json().catch(()=>({}));
+  if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<731||Number(payload.count||payload.characters.length)<731)throw new Error(payload.error||"O catálogo completo não foi carregado (mínimo esperado: 731 personagens).");
+  characters=payload.characters.map(apiToProfile);catalogLoaded=true;
+  status.textContent=`${characters.length} personagens carregados · Marvel, DC e outros universos`;
+  return true;
+ }catch(error){
+  characters=[];
+  status.textContent="Não foi possível carregar o catálogo completo de 731 personagens. Conecte-se à internet e tente novamente; o teste não usará uma lista reduzida.";
+  return false;
+ }finally{button.disabled=false;button.textContent="INICIAR TESTE →";}
+}
+const $=id=>document.getElementById(id);
+function show(id){["home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id));window.scrollTo({top:0,behavior:"smooth"});}
+function renderQuestion(){
+ const q=questions[current];$("counter").textContent=`PERGUNTA ${String(current+1).padStart(2,"0")} / ${questions.length}`;
+ $("qnum").textContent=`DOSSIÊ ${String(current+1).padStart(2,"0")}`;$("prompt").textContent=q.q;
+ $("progress").style.width=`${current/questions.length*100}%`;
+ $("answers").innerHTML="";
+ q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{answers[current]=i;renderQuestion();};$("answers").appendChild(b);});
+ $("back").style.visibility=current===0?"hidden":"visible";
+ $("next").disabled=answers[current]===null;$("next").textContent=current===questions.length-1?"REVELAR RESULTADO →":"PRÓXIMA →";
+ $("progress").style.width=`${(current+(answers[current]!==null?1:0))/questions.length*100}%`;
+}
+function calculate(){
+ if(!catalogLoaded||characters.length<731)throw new Error("O catálogo completo de personagens não está carregado.");
+ const raw=Object.fromEntries(dimensions.map(d=>[d,0]));
+ answers.forEach((idx,qi)=>{const answer=questions[qi].a[idx];Object.entries(answer[1]).forEach(([k,v])=>raw[k]+=v);});
+ // Normalização por questão: cada pergunta contribui de acordo com a variação real das suas alternativas.
+ const stats=Object.fromEntries(dimensions.map(d=>{
+  let mean=0,variance=0;
+  questions.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});
+  return [d,{mean,sd:Math.sqrt(variance)||1}];
+ }));
+ const zScores=Object.fromEntries(dimensions.map(d=>[d,(raw[d]-stats[d].mean)/(stats[d].sd||1)]));
+ const traits=Object.fromEntries(dimensions.map(d=>[d,Math.round(100/(1+Math.exp(-zScores[d])))]));
+ // Compara com TODOS os registros carregados. A porcentagem é índice de similaridade, não chance estatística.
+ const ranked=characters.map(c=>{
+  let distance=0;
+  dimensions.forEach(d=>{const delta=(traits[d]-c.v[d])/25;distance+=delta*delta;});
+  const meanSquaredDistance=distance/dimensions.length;
+  const score=100*Math.exp(-0.5*meanSquaredDistance);
+  return {...c,score};
+ }).sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name)||String(a.apiId).localeCompare(String(b.apiId)));
+ const top=ranked[0],pct=Math.round(top.score);
+ lastResult={top,ranked,scores:zScores,traits,pct,catalogCount:characters.length};return lastResult;
+}
+async function enrichResultFromApi(characterName, apiId){
+ const profile=$("apiProfile"),portrait=$("apiPortrait"),status=$("apiStatus");
+ profile.classList.remove("hidden");portrait.style.display="none";portrait.removeAttribute("src");
+ $("apiIdentity").textContent="Carregando arquivo do personagem...";$("apiMeta").textContent="";
+ try{
+  let found=null;
+  if(apiId){
+   const response=await fetch(`/api/characters/${encodeURIComponent(apiId)}`);
+   const data=await response.json().catch(()=>({}));
+   if(!response.ok)throw new Error(data.error||`Erro HTTP ${response.status}`);
+   found=data;
+  }else{
+   const response=await fetch(`/api/characters/search?q=${encodeURIComponent(characterName)}`);
+   const payload=await response.json().catch(()=>({}));
+   if(!response.ok)throw new Error(payload.error||`Erro HTTP ${response.status}`);
+   found=(payload.results||[]).find(x=>x.name===characterName)||(payload.results||[])[0];
+  }
+  if(!found){$("apiIdentity").textContent=characterName;status.textContent="Personagem sem registro de imagem na base.";return;}
+  const bio=found.biography||{},power=found.powerstats||{};
+  $("apiIdentity").textContent=[found.name||characterName,bio["full-name"],bio.publisher||found.publisher,bio.alignment||found.alignment].filter(Boolean).join(" · ");
+  const labels={intelligence:"Inteligência",strength:"Força",speed:"Velocidade",durability:"Resistência",power:"Poder",combat:"Combate"};
+  $("apiMeta").textContent=Object.keys(labels).filter(k=>power[k]!==undefined&&power[k]!==null&&power[k]!=="null").map(k=>labels[k]+": "+power[k]).join("  |  ")||"Perfil encontrado na base de personagens.";
+  const imageUrl=apiId?`/api/characters/${encodeURIComponent(apiId)}/image`:(found.image?.url||found.image);
+  if(imageUrl){portrait.onload=()=>{portrait.style.display="block";status.textContent="Retrato carregado.";};portrait.onerror=()=>{status.textContent="Personagem encontrado, mas a imagem não carregou.";};portrait.src=imageUrl;}else status.textContent="Este personagem não possui imagem cadastrada.";
+ }catch(e){$("apiIdentity").textContent=characterName;status.textContent="Não foi possível carregar os dados: "+(e.message||"falha de conexão");}
+}
+
+function showResult(){
+ const r=calculate(),c=r.top;$("charName").textContent=c.name;$("universe").textContent=c.universe;$("match").textContent=r.pct+"%";$("matchContext").textContent=`COMPARADO COM ${r.catalogCount} PERSONAGENS`;
+ $("description").textContent=c.desc;
+ $("apiProfile").classList.add("hidden");
+ enrichResultFromApi(c.name,c.apiId);
+ const labels={estrategia:"Inteligência estratégica",coragem:"Coragem",ambicao:"Ambição",empatia:"Empatia",independencia:"Independência",controle:"Autocontrole",lealdade:"Lealdade",justica:"Senso de justiça"};
+ const chosen=dimensions.map(d=>[d,r.traits[d]]).sort((a,b)=>b[1]-a[1]).slice(0,4);
+ $("stats").innerHTML=chosen.map(([d,v])=>`<div class="stat"><div class="stat-head"><span>${labels[d]}</span><span>${v}%</span></div><div class="bar"><i style="width:${v}%"></i></div></div>`).join("");
+ $("alternatives").innerHTML=r.ranked.slice(1,4).map(c=>`<div class="alt"><span>${c.name} <small>· ${c.universe}</small></span><span>${Math.round(c.score)}%</span></div>`).join("");
+ $("progress").style.width="100%";show("result");
+}
+$("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert("Não foi possível carregar o catálogo completo de personagens. Verifique a conexão e tente novamente.");return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
+$("next").onclick=()=>{if(answers[current]===null)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();};
+$("back").onclick=()=>{if(current>0){current--;renderQuestion();}};
+$("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
+$("share").onclick=async()=>{const text=`Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}%) — ${lastResult.top.universe}. Qual personagem combina com você?`;try{if(navigator.share)await navigator.share({title:"WHO ARE YOU?",text});else{await navigator.clipboard.writeText(text);$("share").textContent="COPIADO!";}}catch(e){}};
+</script>
+</body>
+</html>
