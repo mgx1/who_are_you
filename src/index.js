@@ -1,4 +1,6 @@
 const CATALOG_URLS = [
+  // Raw GitHub is the primary fallback; jsDelivr and GitHub Pages are mirrors.
+  "https://raw.githubusercontent.com/akabab/superhero-api/master/api/all.json",
   "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json",
   "https://akabab.github.io/superhero-api/api/all.json"
 ];
@@ -50,10 +52,11 @@ async function loadCatalog() {
   for (const url of CATALOG_URLS) {
     try {
       const response = await fetch(url, {
-        headers: { accept: "application/json" },
-        signal: AbortSignal.timeout(20000)
+        headers: { accept: "application/json", "user-agent": "WHO-ARE-YOU-Cloudflare-Worker" },
+        signal: AbortSignal.timeout(25000),
+        cf: { cacheTtl: 3600, cacheEverything: true }
       });
-      if (!response.ok) throw new Error(`Catálogo externo respondeu HTTP ${response.status}`);
+      if (!response.ok) throw new Error(`${new URL(url).hostname} respondeu HTTP ${response.status}`);
       const data = await response.json();
       if (!Array.isArray(data) || data.length < 731) {
         throw new Error(`Catálogo incompleto: ${Array.isArray(data) ? data.length : 0} registros.`);
@@ -66,13 +69,17 @@ async function loadCatalog() {
           "cache-control": "public, max-age=86400"
         }
       });
-      await cache.put(CATALOG_CACHE_KEY, cachedResponse);
+      // Cache storage is an optimization; it must never invalidate a valid catalog fetch.
+      try { await cache.put(CATALOG_CACHE_KEY, cachedResponse); } catch (cacheError) {
+        console.warn("Não foi possível gravar o cache do catálogo:", cacheError?.message || cacheError);
+      }
       return data;
     } catch (error) {
       lastError = error;
+      console.error(`Falha ao carregar catálogo de ${url}:`, error?.message || error);
     }
   }
-  throw lastError || new Error("Catálogo indisponível.");
+  throw new Error(`Falha em todas as fontes do catálogo. Último erro: ${lastError?.message || "desconhecido"}`);
 }
 
 async function getCharacter(id) {
@@ -111,7 +118,22 @@ async function handleApi(request, env) {
         { "cache-control": "public, max-age=3600, s-maxage=86400" }
       );
     } catch (error) {
-      return json({ error: "Não foi possível carregar o catálogo completo. Tente novamente em instantes." }, 502);
+      console.error("Erro na rota /api/characters/catalog:", error?.stack || error);
+      return json({
+        error: "Não foi possível carregar o catálogo completo.",
+        detail: error?.message || "Erro externo sem detalhes.",
+        hint: "Confira os logs do Worker e tente novamente."
+      }, 502);
+    }
+  }
+
+  if (path === "/api/diagnostics/catalog") {
+    try {
+      const all = await loadCatalog();
+      return json({ ok: true, count: all.length, first: all[0]?.name || null, last: all[all.length - 1]?.name || null });
+    } catch (error) {
+      console.error("Diagnóstico do catálogo falhou:", error?.stack || error);
+      return json({ ok: false, detail: error?.message || "Erro desconhecido" }, 502);
     }
   }
 
