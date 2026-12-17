@@ -17,7 +17,7 @@ Esta versão substitui o servidor Express por um Cloudflare Worker e mantém o s
 O Cloudflare Workers Builds instala/usa Wrangler e executa o comando de deploy. O `wrangler.jsonc` aponta o Worker e a pasta pública. Consulte a documentação de Workers Builds e Static Assets.
 
 ## Segredo opcional da SuperHero API
-O catálogo de 731 personagens e as imagens da base Akabab funcionam sem token. A rota de busca complementar `/api/characters/search` só funciona se o token for configurado como secret `SUPERHERO_API_TOKEN` no painel Cloudflare:
+O catálogo público disponível (atualmente 563 registros válidos) e as imagens da base Akabab funcionam sem token. A rota de busca complementar `/api/characters/search` só funciona se o token for configurado como secret `SUPERHERO_API_TOKEN` no painel Cloudflare:
 
 1. Abra o Worker `who-are-you`.
 2. Settings > Variables and Secrets.
@@ -33,7 +33,7 @@ Nunca coloque o token em `public/`, `index.html`, `quiz-data.js`, `wrangler.json
 - `https://SEU-WORKER.workers.dev/api/characters/catalog`
 - `https://SEU-WORKER.workers.dev/`
 
-O endpoint do catálogo deve retornar `count` de pelo menos 731 e uma lista `characters`.
+O endpoint do catálogo deve retornar `count` de pelo menos 500 registros válidos e uma lista `characters`.
 
 ## Simulação
 O script `scripts/simulate-catalog.mjs` pode ser executado com Node.js 18+ em um ambiente de desenvolvimento, apontando `CATALOG_URL` para o endpoint público do Worker. Não é executado no Worker porque milhares de comparações podem exceder os limites de CPU de uma requisição gratuita.

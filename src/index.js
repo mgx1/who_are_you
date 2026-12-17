@@ -1,25 +1,9 @@
 const CATALOG_URLS = [
-  // Raw do repositório oficial: fonte primária, sem o espelho CDN que retornou resposta parcial.
-  "https://raw.githubusercontent.com/akabab/superhero-api/master/api/all.json",
   "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json",
   "https://akabab.github.io/superhero-api/api/all.json"
 ];
 
-// O catálogo tem IDs no intervalo 1..731, mas IDs ausentes não são registros.
-// A resposta observada contém 563 personagens válidos; não exigir 731 itens.
-function isValidCatalog(data) {
-  if (!Array.isArray(data) || data.length < 500) return false;
-  const ids = new Set();
-  for (const item of data) {
-    const id = Number(item?.id);
-    if (!Number.isInteger(id) || id < 1 || id > 731 || !item?.name) return false;
-    if (ids.has(id)) return false;
-    ids.add(id);
-  }
-  return ids.has(731) && Math.max(...ids) === 731;
-}
-
-const CATALOG_CACHE_KEY = new Request("https://who-are-you-internal-cache.invalid/catalog-v1");
+const CATALOG_CACHE_KEY = new Request("https://who-are-you-internal-cache.invalid/catalog-v2");
 let isolateCatalog = null;
 let isolateCatalogExpires = 0;
 
@@ -47,6 +31,14 @@ function safeImageUrl(character) {
   }
 }
 
+
+function isValidCatalog(data) {
+  if (!Array.isArray(data) || data.length < 500) return false;
+  const ids = data.map((item) => String(item?.id ?? ""));
+  const validIds = ids.filter((id) => /^\d+$/.test(id));
+  return validIds.length === data.length && new Set(validIds).size === data.length && validIds.includes("731");
+}
+
 async function loadCatalog() {
   const now = Date.now();
   if (isolateCatalog && now < isolateCatalogExpires) return isolateCatalog;
@@ -72,9 +64,7 @@ async function loadCatalog() {
       if (!response.ok) throw new Error(`Catálogo externo respondeu HTTP ${response.status}`);
       const data = await response.json();
       if (!isValidCatalog(data)) {
-        const count = Array.isArray(data) ? data.length : 0;
-        const maxId = Array.isArray(data) ? Math.max(0, ...data.map((item) => Number(item?.id) || 0)) : 0;
-        throw new Error(`Catálogo inválido: ${count} registros; maior ID ${maxId}. Esperado: pelo menos 500 registros únicos e ID 731.`);
+        throw new Error(`Catálogo inválido: ${Array.isArray(data) ? data.length : 0} registros; são necessários pelo menos 500 registros válidos, IDs únicos e o ID 731.`);
       }
       isolateCatalog = data;
       isolateCatalogExpires = now + 60 * 60 * 1000;
@@ -104,56 +94,18 @@ async function handleApi(request, env) {
 
   if (request.method !== "GET") return json({ error: "Método não permitido." }, 405, { allow: "GET" });
 
-  if (path === "/api/health") {
-    return json({ ok: true, platform: "cloudflare-workers", tokenConfigured: Boolean(env.SUPERHERO_API_TOKEN) });
+  if (path === "/api/diagnostics/catalog") {
+    try {
+      const all = await loadCatalog();
+      const ids = all.map((item) => String(item.id));
+      return json({ ok: true, workerVersion: "catalog-563-compatible-v3", count: all.length, uniqueIds: new Set(ids).size, maxId: Math.max(...ids.map(Number)), includes731: ids.includes("731"), source: "akabab/superhero-api" });
+    } catch (error) {
+      return json({ ok: false, detail: error?.message || "Falha ao carregar catálogo." }, 502);
+    }
   }
 
-  // Diagnóstico público e somente leitura: verifica as fontes sem expor segredos.
-  if (path === "/api/diagnostics/catalog") {
-    const sources = [];
-    for (const sourceUrl of CATALOG_URLS) {
-      try {
-        const response = await fetch(sourceUrl, {
-          headers: { accept: "application/json" },
-          signal: AbortSignal.timeout(15000)
-        });
-        if (!response.ok) {
-          sources.push({ url: sourceUrl, ok: false, status: response.status });
-          continue;
-        }
-        const data = await response.json();
-        if (!Array.isArray(data)) {
-          sources.push({ url: sourceUrl, ok: false, detail: "Resposta não é uma lista JSON." });
-          continue;
-        }
-        const ids = data.map((item) => Number(item?.id)).filter(Number.isInteger);
-        const uniqueIds = new Set(ids);
-        const maxId = ids.length ? Math.max(...ids) : 0;
-        const includes731 = uniqueIds.has(731);
-        const valid = isValidCatalog(data);
-        sources.push({
-          url: sourceUrl,
-          ok: valid,
-          count: data.length,
-          uniqueIds: uniqueIds.size,
-          duplicateIds: ids.length - uniqueIds.size,
-          maxId,
-          includes731,
-          detail: valid ? "Catálogo aceito pela validação." : "Catálogo não passou na validação."
-        });
-      } catch (error) {
-        sources.push({ url: sourceUrl, ok: false, detail: String(error?.message || error) });
-      }
-    }
-    const selected = sources.find((source) => source.ok);
-    return json({
-      ok: Boolean(selected),
-      workerVersion: "catalog-diagnostics-2026-12-17-v2",
-      expectedIdRange: "1..731 (731 é o maior ID, não a contagem garantida)",
-      selectedSource: selected?.url || null,
-      count: selected?.count || 0,
-      sources
-    }, selected ? 200 : 502);
+  if (path === "/api/health") {
+    return json({ ok: true, platform: "cloudflare-workers", tokenConfigured: Boolean(env.SUPERHERO_API_TOKEN) });
   }
 
   if (path === "/api/characters/catalog") {
@@ -172,7 +124,7 @@ async function handleApi(request, env) {
         image: safeImageUrl(c)
       }));
       return json(
-        { count: characters.length, maxId: 731, source: "akabab/superhero-api", characters },
+        { count: characters.length, source: "akabab/superhero-api", characters },
         200,
         { "cache-control": "public, max-age=3600, s-maxage=86400" }
       );

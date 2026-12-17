@@ -72,7 +72,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <p class="lead">Heróis, vilões, anti-heróis e lendas de universos diferentes. Responda às situações, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
       <button class="btn" id="start">INICIAR TESTE →</button>
-      <div class="note" id="catalogStatus">50 perguntas · aproximadamente 10 a 15 minutos · comparação com todos os personagens disponíveis no catálogo</div>
+      <div class="note" id="catalogStatus">50 perguntas · aproximadamente 10 a 15 minutos · comparação com o catálogo completo disponível</div>
     </section>
 
     <section id="quiz" class="hidden">
@@ -126,17 +126,17 @@ async function loadCharacterCatalog(){
  if(catalogLoaded)return true;
  const status=$("catalogStatus"),button=$("start");
  button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";
- status.textContent="Conectando à base completa de personagens...";
+ status.textContent="Carregando os personagens disponíveis no catálogo...";
  try{
   const response=await fetch("/api/characters/catalog");
   const payload=await response.json().catch(()=>({}));
-  if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<500||Number(payload.count||payload.characters.length)<500||!payload.characters.some(c=>Number(c.id)===731))throw new Error(payload.error||"O catálogo não passou na validação (mínimo de 500 registros e ID máximo 731).");
+  if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<500||Number(payload.count||payload.characters.length)<500)throw new Error(payload.error||"O catálogo não foi carregado corretamente (mínimo esperado: 500 personagens válidos).");
   characters=payload.characters.map(apiToProfile);catalogLoaded=true;
   status.textContent=`${characters.length} personagens carregados · Marvel, DC e outros universos`;
   return true;
  }catch(error){
   characters=[];
-  status.textContent="Não foi possível carregar todos os personagens disponíveis. Verifique a conexão e tente novamente; o teste não usará uma lista reduzida.";
+  status.textContent="Não foi possível carregar o catálogo. Verifique a conexão e tente novamente; o teste não usará uma lista reduzida.";
   return false;
  }finally{button.disabled=false;button.textContent="INICIAR TESTE →";}
 }

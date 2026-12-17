@@ -69,8 +69,8 @@ function seededRandom(seed = 20261217) {
 const response = await fetch(API_URL, { signal: AbortSignal.timeout(30000) });
 if (!response.ok) throw new Error(`Catálogo respondeu HTTP ${response.status}. Confira CATALOG_URL e tente novamente.`);
 const payload = await response.json();
-if (!Array.isArray(payload.characters) || payload.characters.length < 500 || !payload.characters.some(c => Number(c.id) === 731)) {
-  throw new Error(`Catálogo inválido: recebi ${payload.characters?.length || 0} registros; esperava pelo menos 500 registros e o ID 731.`);
+if (!Array.isArray(payload.characters) || payload.characters.length < 500) {
+  throw new Error(`Esperava pelo menos 500 personagens válidos; recebi ${payload.characters?.length || 0}.`);
 }
 const characters = payload.characters.map(apiToProfile);
 const stats = questionStats();
