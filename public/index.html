@@ -72,7 +72,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <p class="lead">Heróis, vilões, anti-heróis e lendas de universos diferentes. Responda às situações, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
       <button class="btn" id="start">INICIAR TESTE →</button>
-      <div class="note" id="catalogStatus">50 perguntas · aproximadamente 10 a 15 minutos · comparação com os 731 personagens do catálogo</div>
+      <div class="note" id="catalogStatus">50 perguntas · aproximadamente 10 a 15 minutos · comparação com todos os personagens disponíveis no catálogo</div>
     </section>
 
     <section id="quiz" class="hidden">
@@ -130,13 +130,13 @@ async function loadCharacterCatalog(){
  try{
   const response=await fetch("/api/characters/catalog");
   const payload=await response.json().catch(()=>({}));
-  if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<731||Number(payload.count||payload.characters.length)<731)throw new Error(payload.error||"O catálogo completo não foi carregado (mínimo esperado: 731 personagens).");
+  if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<500||Number(payload.count||payload.characters.length)<500||!payload.characters.some(c=>Number(c.id)===731))throw new Error(payload.error||"O catálogo não passou na validação (mínimo de 500 registros e ID máximo 731).");
   characters=payload.characters.map(apiToProfile);catalogLoaded=true;
   status.textContent=`${characters.length} personagens carregados · Marvel, DC e outros universos`;
   return true;
  }catch(error){
   characters=[];
-  status.textContent="Não foi possível carregar o catálogo completo de 731 personagens. Conecte-se à internet e tente novamente; o teste não usará uma lista reduzida.";
+  status.textContent="Não foi possível carregar todos os personagens disponíveis. Verifique a conexão e tente novamente; o teste não usará uma lista reduzida.";
   return false;
  }finally{button.disabled=false;button.textContent="INICIAR TESTE →";}
 }
@@ -153,7 +153,7 @@ function renderQuestion(){
  $("progress").style.width=`${(current+(answers[current]!==null?1:0))/questions.length*100}%`;
 }
 function calculate(){
- if(!catalogLoaded||characters.length<731)throw new Error("O catálogo completo de personagens não está carregado.");
+ if(!catalogLoaded||characters.length<500)throw new Error("O catálogo de personagens não está carregado.");
  const raw=Object.fromEntries(dimensions.map(d=>[d,0]));
  answers.forEach((idx,qi)=>{const answer=questions[qi].a[idx];Object.entries(answer[1]).forEach(([k,v])=>raw[k]+=v);});
  // Normalização por questão: cada pergunta contribui de acordo com a variação real das suas alternativas.

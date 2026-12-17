@@ -1,9 +1,23 @@
 const CATALOG_URLS = [
-  // Raw GitHub is the primary fallback; jsDelivr and GitHub Pages are mirrors.
+  // Raw do repositório oficial: fonte primária, sem o espelho CDN que retornou resposta parcial.
   "https://raw.githubusercontent.com/akabab/superhero-api/master/api/all.json",
   "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json",
   "https://akabab.github.io/superhero-api/api/all.json"
 ];
+
+// O catálogo tem IDs no intervalo 1..731, mas IDs ausentes não são registros.
+// A resposta observada contém 563 personagens válidos; não exigir 731 itens.
+function isValidCatalog(data) {
+  if (!Array.isArray(data) || data.length < 500) return false;
+  const ids = new Set();
+  for (const item of data) {
+    const id = Number(item?.id);
+    if (!Number.isInteger(id) || id < 1 || id > 731 || !item?.name) return false;
+    if (ids.has(id)) return false;
+    ids.add(id);
+  }
+  return ids.has(731) && Math.max(...ids) === 731;
+}
 
 const CATALOG_CACHE_KEY = new Request("https://who-are-you-internal-cache.invalid/catalog-v1");
 let isolateCatalog = null;
@@ -41,7 +55,7 @@ async function loadCatalog() {
   const cached = await cache.match(CATALOG_CACHE_KEY);
   if (cached) {
     const data = await cached.json();
-    if (Array.isArray(data) && data.length >= 731) {
+    if (isValidCatalog(data)) {
       isolateCatalog = data;
       isolateCatalogExpires = now + 60 * 60 * 1000;
       return data;
@@ -52,14 +66,15 @@ async function loadCatalog() {
   for (const url of CATALOG_URLS) {
     try {
       const response = await fetch(url, {
-        headers: { accept: "application/json", "user-agent": "WHO-ARE-YOU-Cloudflare-Worker" },
-        signal: AbortSignal.timeout(25000),
-        cf: { cacheTtl: 3600, cacheEverything: true }
+        headers: { accept: "application/json" },
+        signal: AbortSignal.timeout(20000)
       });
-      if (!response.ok) throw new Error(`${new URL(url).hostname} respondeu HTTP ${response.status}`);
+      if (!response.ok) throw new Error(`Catálogo externo respondeu HTTP ${response.status}`);
       const data = await response.json();
-      if (!Array.isArray(data) || data.length < 731) {
-        throw new Error(`Catálogo incompleto: ${Array.isArray(data) ? data.length : 0} registros.`);
+      if (!isValidCatalog(data)) {
+        const count = Array.isArray(data) ? data.length : 0;
+        const maxId = Array.isArray(data) ? Math.max(0, ...data.map((item) => Number(item?.id) || 0)) : 0;
+        throw new Error(`Catálogo inválido: ${count} registros; maior ID ${maxId}. Esperado: pelo menos 500 registros únicos e ID 731.`);
       }
       isolateCatalog = data;
       isolateCatalogExpires = now + 60 * 60 * 1000;
@@ -69,17 +84,13 @@ async function loadCatalog() {
           "cache-control": "public, max-age=86400"
         }
       });
-      // Cache storage is an optimization; it must never invalidate a valid catalog fetch.
-      try { await cache.put(CATALOG_CACHE_KEY, cachedResponse); } catch (cacheError) {
-        console.warn("Não foi possível gravar o cache do catálogo:", cacheError?.message || cacheError);
-      }
+      await cache.put(CATALOG_CACHE_KEY, cachedResponse);
       return data;
     } catch (error) {
       lastError = error;
-      console.error(`Falha ao carregar catálogo de ${url}:`, error?.message || error);
     }
   }
-  throw new Error(`Falha em todas as fontes do catálogo. Último erro: ${lastError?.message || "desconhecido"}`);
+  throw lastError || new Error("Catálogo indisponível.");
 }
 
 async function getCharacter(id) {
@@ -113,27 +124,12 @@ async function handleApi(request, env) {
         image: safeImageUrl(c)
       }));
       return json(
-        { count: characters.length, source: "akabab/superhero-api", characters },
+        { count: characters.length, maxId: 731, source: "akabab/superhero-api", characters },
         200,
         { "cache-control": "public, max-age=3600, s-maxage=86400" }
       );
     } catch (error) {
-      console.error("Erro na rota /api/characters/catalog:", error?.stack || error);
-      return json({
-        error: "Não foi possível carregar o catálogo completo.",
-        detail: error?.message || "Erro externo sem detalhes.",
-        hint: "Confira os logs do Worker e tente novamente."
-      }, 502);
-    }
-  }
-
-  if (path === "/api/diagnostics/catalog") {
-    try {
-      const all = await loadCatalog();
-      return json({ ok: true, count: all.length, first: all[0]?.name || null, last: all[all.length - 1]?.name || null });
-    } catch (error) {
-      console.error("Diagnóstico do catálogo falhou:", error?.stack || error);
-      return json({ ok: false, detail: error?.message || "Erro desconhecido" }, 502);
+      return json({ error: "Não foi possível carregar o catálogo completo. Tente novamente em instantes." }, 502);
     }
   }
 
