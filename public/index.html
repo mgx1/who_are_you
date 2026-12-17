@@ -48,6 +48,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .universe{font:800 13px 'Barlow Condensed';letter-spacing:2px;background:var(--yellow);display:inline-block;padding:7px 10px;border:2px solid var(--ink)}
 .match{font:clamp(42px,8vw,64px) Bangers;color:var(--red);white-space:nowrap}
 .result-desc{font-size:15px;line-height:1.7;max-width:700px;color:#393346;margin:22px 0}
+.insight{background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 #d8d0c3;padding:17px;margin:18px 0;color:#393346;line-height:1.7}.insight h3{font:26px Bangers;color:var(--red);margin:0 0 8px}.insight p{margin:8px 0}.insight strong{color:var(--ink)}.trait-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.trait-tag{background:var(--yellow);border:2px solid var(--ink);padding:5px 9px;font:800 12px 'Barlow Condensed';text-transform:uppercase}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:22px 0}
 .stat{background:#eee6d8;padding:12px;border:2px solid var(--ink)}
 .stat-head{display:flex;justify-content:space-between;font:800 12px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.5px}
@@ -89,6 +90,9 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
     <section id="result" class="panel result hidden">
       <div class="result-top"><div><div class="result-label">MAIOR SIMILARIDADE ENCONTRADA</div><div class="character" id="charName"></div><div class="universe" id="universe"></div></div><div><div class="match" id="match"></div><div class="result-label" style="text-align:right">ÍNDICE DE SIMILARIDADE · NÃO É PROBABILIDADE · <span id="matchContext">CATÁLOGO COMPLETO</span></div></div></div>
       <div id="apiProfile" class="hidden" style="display:flex;gap:18px;align-items:flex-start;margin:20px 0;flex-wrap:wrap"><div id="apiImageFrame" style="width:150px;height:190px;flex:0 0 150px;border:4px solid #171326;box-shadow:5px 5px 0 #ffe14a;background:#e8e1d5;display:flex;align-items:center;justify-content:center;overflow:hidden"><img id="apiPortrait" alt="" style="width:100%;height:100%;object-fit:cover;display:none"></div><div style="flex:1;min-width:180px"><div class="result-label">ARQUIVO DO PERSONAGEM · SUPERHERO API</div><div id="apiIdentity" style="font-weight:800;margin:8px 0;color:#171326"></div><div id="apiMeta" style="font-size:13px;line-height:1.6;color:#393346"></div><div id="apiStatus" style="font-size:12px;line-height:1.5;color:#6f6879;margin-top:8px"></div></div></div><p class="result-desc" id="description"></p>
+      <section class="insight"><h3>POR QUE ESSE PERSONAGEM?</h3><div id="whyMatch"></div></section>
+      <section class="insight"><h3>O QUE SUAS RESPOSTAS REVELAM</h3><div id="answerReading"></div></section>
+      <section class="insight"><h3>O PERFIL DO PERSONAGEM</h3><div id="characterReading"></div></section>
       <div class="stats" id="stats"></div>
       <div class="alt-results"><h3>OUTRAS VERSÕES DO SEU DESTINO</h3><div id="alternatives"></div></div>
       <div class="result-actions"><button class="btn" id="restart">REFAZER TESTE ↻</button><button class="btn secondary" id="share">COMPARTILHAR RESULTADO</button></div>
@@ -103,25 +107,44 @@ let characters=[];
 let catalogLoaded=false;
 let current=0,answers=Array(questions.length).fill(null),lastResult=null;
 
-function statValue(stats,key){const raw=stats?.[key];if(raw===null||raw===undefined||raw===""||raw==="null")return 50;const n=Number(raw);return Number.isFinite(n)?Math.max(0,Math.min(100,n)):50;}
-function average(values){return values.reduce((a,b)=>a+b,0)/values.length;}
-function apiToProfile(c){
+function statValue(stats,key){const raw=stats?.[key];if(raw===null||raw===undefined||raw===""||raw==="null")return null;const n=Number(raw);return Number.isFinite(n)?Math.max(0,Math.min(100,n)):null;}
+function average(values){return values.length?values.reduce((a,b)=>a+b,0)/values.length:50;}
+const traitLabels={estrategia:"estratégia",coragem:"coragem",ambicao:"ambição",empatia:"empatia",independencia:"independência",controle:"autocontrole",lealdade:"lealdade",justica:"senso de justiça"};
+const traitMeaning={
+ estrategia:{high:"Você tende a observar o cenário, conectar informações e pensar alguns passos à frente.",low:"Você costuma preferir respostas mais diretas e intuitivas a longos planejamentos."},
+ coragem:{high:"Você demonstra disposição para encarar situações difíceis, mesmo sem garantia de resultado.",low:"Você tende a avaliar riscos antes de se colocar na linha de frente; isso pode ser prudência, não falta de coragem."},
+ ambicao:{high:"Você parece movido por objetivos, crescimento e vontade de transformar as coisas ao seu redor.",low:"Você tende a valorizar estabilidade, propósito ou relações mais do que conquistas a qualquer custo."},
+ empatia:{high:"Você considera o impacto das decisões nas outras pessoas e costuma levar sentimentos em conta.",low:"Você tende a priorizar critérios práticos e limites pessoais ao decidir, sem necessariamente ser indiferente."},
+ independencia:{high:"Você valoriza autonomia e prefere manter o direito de escolher seu próprio caminho.",low:"Você tende a considerar o grupo e a cooperação como partes importantes das decisões."},
+ controle:{high:"Você procura manter a clareza e administrar suas reações quando a situação fica intensa.",low:"Você pode agir de maneira mais espontânea e flexível, sem precisar controlar cada variável."},
+ lealdade:{high:"Vínculos, confiança e compromisso com quem importa têm peso nas suas escolhas.",low:"Você tende a preservar sua autonomia e seus limites, mesmo em relações importantes."},
+ justica:{high:"Você demonstra preocupação com responsabilidade, coerência e o que considera correto.",low:"Você tende a avaliar cada situação caso a caso, em vez de seguir regras rígidas."}
+};
+function profileFromStats(c){
  const p=c.powerstats||{}, alignment=(c.alignment||"neutral").toLowerCase();
- const good=alignment==="good", bad=alignment==="bad";
- const intelligence=statValue(p,"intelligence"), strength=statValue(p,"strength"), speed=statValue(p,"speed"), durability=statValue(p,"durability"), power=statValue(p,"power"), combat=statValue(p,"combat");
- const moral=good?78:bad?22:50;
+ const raw=Object.fromEntries(["intelligence","strength","speed","durability","power","combat"].map(k=>[k,statValue(p,k)]));
+ const known=Object.values(raw).filter(v=>v!==null).length;
+ const val=k=>raw[k]===null?50:raw[k];
+ const good=alignment==="good",bad=alignment==="bad";
  const v={
-  estrategia:Math.round(intelligence*.75+combat*.25),
-  coragem:Math.round(strength*.25+durability*.35+combat*.40),
-  ambicao:Math.round(power*.40+strength*.30+intelligence*.30),
-  empatia:moral,
-  independencia:Math.round(speed*.40+power*.35+combat*.25),
-  controle:Math.round(intelligence*.45+combat*.30+durability*.25),
-  lealdade:good?72:bad?28:50,
-  justica:good?82:bad?18:50
+  estrategia:Math.round(val("intelligence")*.72+val("combat")*.28),
+  coragem:Math.round(val("strength")*.22+val("durability")*.33+val("combat")*.45),
+  ambicao:Math.round(val("power")*.45+val("strength")*.25+val("intelligence")*.30),
+  empatia:good?78:bad?28:50,
+  independencia:Math.round(val("speed")*.35+val("power")*.35+val("combat")*.30),
+  controle:Math.round(val("intelligence")*.45+val("combat")*.30+val("durability")*.25),
+  lealdade:good?72:bad?30:50,
+  justica:good?80:bad?22:50
  };
- return {apiId:String(c.id),name:c.name,universe:c.publisher||"UNIVERSO NÃO IDENTIFICADO",alignment,desc:`Perfil comparativo estimado a partir dos powerstats e do alinhamento cadastrados. Esses atributos descrevem capacidades e alinhamento do personagem, não uma avaliação psicológica oficial.`,v,powerstats:p,image:c.image};
+ // Atributos ausentes não são tratados como evidência real: reduzem a confiança do perfil.
+ const confidence=.25+(known/6)*.75;
+ const ranked=Object.entries(v).sort((a,b)=>b[1]-a[1]);
+ const strengths=ranked.slice(0,3).map(([k])=>traitLabels[k]);
+ const alignmentText=good?"costuma ser apresentado como herói":bad?"é apresentado na base como antagonista ou vilão":"tem alinhamento moral neutro ou não definido";
+ const desc=`${c.name} é um personagem de ${c.publisher||"um universo não identificado"} que ${alignmentText}. Seus atributos cadastrados destacam ${strengths[0]}, ${strengths[1]} e ${strengths[2]}. Nesta leitura do quiz, isso forma um perfil com ênfase em ${strengths.slice(0,2).join(" e ")}. A descrição é uma interpretação dos dados disponíveis, não uma biografia psicológica oficial.`;
+ return {apiId:String(c.id),name:c.name,universe:c.publisher||"UNIVERSO NÃO IDENTIFICADO",alignment,desc,v,powerstats:p,image:c.image,confidence,knownStats:known,profileTraits:ranked};
 }
+function apiToProfile(c){return profileFromStats(c);}
 async function loadCharacterCatalog(){
  if(catalogLoaded)return true;
  const status=$("catalogStatus"),button=$("start");
@@ -155,25 +178,16 @@ function renderQuestion(){
 function calculate(){
  if(!catalogLoaded||characters.length<500)throw new Error("O catálogo de personagens não está carregado.");
  const raw=Object.fromEntries(dimensions.map(d=>[d,0]));
- answers.forEach((idx,qi)=>{const answer=questions[qi].a[idx];Object.entries(answer[1]).forEach(([k,v])=>raw[k]+=v);});
- // Normalização por questão: cada pergunta contribui de acordo com a variação real das suas alternativas.
- const stats=Object.fromEntries(dimensions.map(d=>{
-  let mean=0,variance=0;
-  questions.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});
-  return [d,{mean,sd:Math.sqrt(variance)||1}];
- }));
+ const evidence=Object.fromEntries(dimensions.map(d=>[d,[]]));
+ answers.forEach((idx,qi)=>{const answer=questions[qi].a[idx];Object.entries(answer[1]).forEach(([k,v])=>{raw[k]+=v;evidence[k].push({question:questions[qi].q,answer:answer[0],weight:v});});});
+ const stats=Object.fromEntries(dimensions.map(d=>{let mean=0,variance=0;questions.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});return [d,{mean,sd:Math.sqrt(variance)||1}];}));
  const zScores=Object.fromEntries(dimensions.map(d=>[d,(raw[d]-stats[d].mean)/(stats[d].sd||1)]));
  const traits=Object.fromEntries(dimensions.map(d=>[d,Math.round(100/(1+Math.exp(-zScores[d])))]));
- // Compara com TODOS os registros carregados. A porcentagem é índice de similaridade, não chance estatística.
- const ranked=characters.map(c=>{
-  let distance=0;
-  dimensions.forEach(d=>{const delta=(traits[d]-c.v[d])/25;distance+=delta*delta;});
-  const meanSquaredDistance=distance/dimensions.length;
-  const score=100*Math.exp(-0.5*meanSquaredDistance);
-  return {...c,score};
- }).sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name)||String(a.apiId).localeCompare(String(b.apiId)));
+ const ranked=characters.map(c=>{let distance=0;dimensions.forEach(d=>{const delta=(traits[d]-c.v[d])/25;distance+=delta*delta;});const base=100*Math.exp(-.5*(distance/dimensions.length));const score=base*c.confidence;return {...c,score,baseScore:base};}).sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name)||String(a.apiId).localeCompare(String(b.apiId)));
  const top=ranked[0],pct=Math.round(top.score);
- lastResult={top,ranked,scores:zScores,traits,pct,catalogCount:characters.length};return lastResult;
+ const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:traits[d],meaning:traitMeaning[d][traits[d]>=60?"high":"low"],evidence:evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
+ const shared=userTraits.map(t=>({...t,characterValue:top.v[t.key],gap:Math.abs(top.v[t.key]-t.value)})).sort((a,b)=>a.gap-b.gap);
+ lastResult={top,ranked,scores:zScores,traits,pct,catalogCount:characters.length,userTraits,shared,evidence};return lastResult;
 }
 async function enrichResultFromApi(characterName, apiId){
  const profile=$("apiProfile"),portrait=$("apiPortrait"),status=$("apiStatus");
@@ -205,11 +219,15 @@ async function enrichResultFromApi(characterName, apiId){
 function showResult(){
  const r=calculate(),c=r.top;$("charName").textContent=c.name;$("universe").textContent=c.universe;$("match").textContent=r.pct+"%";$("matchContext").textContent=`COMPARADO COM ${r.catalogCount} PERSONAGENS`;
  $("description").textContent=c.desc;
- $("apiProfile").classList.add("hidden");
- enrichResultFromApi(c.name,c.apiId);
- const labels={estrategia:"Inteligência estratégica",coragem:"Coragem",ambicao:"Ambição",empatia:"Empatia",independencia:"Independência",controle:"Autocontrole",lealdade:"Lealdade",justica:"Senso de justiça"};
- const chosen=dimensions.map(d=>[d,r.traits[d]]).sort((a,b)=>b[1]-a[1]).slice(0,4);
- $("stats").innerHTML=chosen.map(([d,v])=>`<div class="stat"><div class="stat-head"><span>${labels[d]}</span><span>${v}%</span></div><div class="bar"><i style="width:${v}%"></i></div></div>`).join("");
+ const best=r.shared.slice(0,3);
+ $("whyMatch").innerHTML=`<p>O resultado não foi escolhido apenas pelo nome ou pela força do personagem. Suas respostas apontaram principalmente para <strong>${r.userTraits.slice(0,3).map(t=>t.label).join(", ")}</strong>. Ao comparar esse padrão com os atributos disponíveis de <strong>${c.name}</strong>, encontramos as maiores aproximações nestes pontos:</p><div class="trait-tags">${best.map(t=>`<span class="trait-tag">${t.label}</span>`).join("")}</div><p>${best.map(t=>`<strong>${t.label}:</strong> suas respostas indicaram ${t.value}/100 e o perfil comparativo de ${c.name} registra ${t.characterValue}/100.`).join(" ")}</p>`;
+ const strongest=r.userTraits.slice(0,3);
+ $("answerReading").innerHTML=strongest.map(t=>{const ex=t.evidence[0];return `<p><strong>${t.label[0].toUpperCase()+t.label.slice(1)} (${t.value}/100):</strong> ${t.meaning}${ex?` Uma resposta que contribuiu para esse traço foi: “${ex.answer}”`:""}</p>`;}).join("");
+ const pTraits=c.profileTraits.slice(0,4);
+ $("characterReading").innerHTML=`<p>Com base nos dados cadastrados para este personagem, os atributos mais destacados são <strong>${pTraits.map(x=>traitLabels[x[0]]).join(", ")}</strong>.</p><p>O perfil dele é uma interpretação automatizada de inteligência, força, velocidade, resistência, poder, combate e alinhamento moral disponíveis na base. Esses dados não descrevem toda a personalidade canônica do personagem; servem como referência comparativa para o jogo.</p><p><strong>Confiança dos dados:</strong> ${c.knownStats} de 6 atributos de poder disponíveis${c.knownStats<6?"; por isso, parte do perfil foi estimada com dados neutros.":"."}</p>`;
+ $("apiProfile").classList.add("hidden");enrichResultFromApi(c.name,c.apiId);
+ const chosen=r.userTraits.slice(0,4);
+ $("stats").innerHTML=chosen.map(t=>`<div class="stat"><div class="stat-head"><span>${t.label}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
  $("alternatives").innerHTML=r.ranked.slice(1,4).map(c=>`<div class="alt"><span>${c.name} <small>· ${c.universe}</small></span><span>${Math.round(c.score)}%</span></div>`).join("");
  $("progress").style.width="100%";show("result");
 }
@@ -217,7 +235,7 @@ $("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert
 $("next").onclick=()=>{if(answers[current]===null)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();};
 $("back").onclick=()=>{if(current>0){current--;renderQuestion();}};
 $("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
-$("share").onclick=async()=>{const text=`Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}%) — ${lastResult.top.universe}. Qual personagem combina com você?`;try{if(navigator.share)await navigator.share({title:"WHO ARE YOU?",text});else{await navigator.clipboard.writeText(text);$("share").textContent="COPIADO!";}}catch(e){}};
+$("share").onclick=async()=>{const text=`Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}%) — ${lastResult.top.universe}. Minhas maiores afinidades: ${lastResult.userTraits.slice(0,3).map(t=>t.label).join(", ")}. Qual personagem combina com você?`;try{if(navigator.share)await navigator.share({title:"WHO ARE YOU?",text});else{await navigator.clipboard.writeText(text);$("share").textContent="COPIADO!";}}catch(e){}};
 </script>
 </body>
 </html>
