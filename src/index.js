@@ -108,6 +108,54 @@ async function handleApi(request, env) {
     return json({ ok: true, platform: "cloudflare-workers", tokenConfigured: Boolean(env.SUPERHERO_API_TOKEN) });
   }
 
+  // Diagnóstico público e somente leitura: verifica as fontes sem expor segredos.
+  if (path === "/api/diagnostics/catalog") {
+    const sources = [];
+    for (const sourceUrl of CATALOG_URLS) {
+      try {
+        const response = await fetch(sourceUrl, {
+          headers: { accept: "application/json" },
+          signal: AbortSignal.timeout(15000)
+        });
+        if (!response.ok) {
+          sources.push({ url: sourceUrl, ok: false, status: response.status });
+          continue;
+        }
+        const data = await response.json();
+        if (!Array.isArray(data)) {
+          sources.push({ url: sourceUrl, ok: false, detail: "Resposta não é uma lista JSON." });
+          continue;
+        }
+        const ids = data.map((item) => Number(item?.id)).filter(Number.isInteger);
+        const uniqueIds = new Set(ids);
+        const maxId = ids.length ? Math.max(...ids) : 0;
+        const includes731 = uniqueIds.has(731);
+        const valid = isValidCatalog(data);
+        sources.push({
+          url: sourceUrl,
+          ok: valid,
+          count: data.length,
+          uniqueIds: uniqueIds.size,
+          duplicateIds: ids.length - uniqueIds.size,
+          maxId,
+          includes731,
+          detail: valid ? "Catálogo aceito pela validação." : "Catálogo não passou na validação."
+        });
+      } catch (error) {
+        sources.push({ url: sourceUrl, ok: false, detail: String(error?.message || error) });
+      }
+    }
+    const selected = sources.find((source) => source.ok);
+    return json({
+      ok: Boolean(selected),
+      workerVersion: "catalog-diagnostics-2026-12-17-v2",
+      expectedIdRange: "1..731 (731 é o maior ID, não a contagem garantida)",
+      selectedSource: selected?.url || null,
+      count: selected?.count || 0,
+      sources
+    }, selected ? 200 : 502);
+  }
+
   if (path === "/api/characters/catalog") {
     try {
       const all = await loadCatalog();
