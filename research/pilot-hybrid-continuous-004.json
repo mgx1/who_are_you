@@ -1184,6 +1184,24 @@
         "narrativeEvidence": "The available reference confirms Adrianna Tomaz's identity and traces her appearances through 52, Black Adam: The Dark Age, and Justice Society of America. It also records periods in which she is killed, resurrected, or controlled by Felix Faust. This makes agency and coercion central review issues; the surfaced source is bibliographic rather than a primary narrative account.",
         "openQuestions": "Read 52 and Black Adam: The Dark Age / Justice Society of America issues. Separate Adrianna's autonomous decisions from periods of magical control; no scores from the Isis name or divine powers.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-agency-flagged",
+        "items": [
+          {
+            "claim": "The catalog and secondary continuity references identify this entry as Adrianna Tomaz, distinct from Andrea Thomas, the earlier character also called Isis.",
+            "level": "L2",
+            "dimensions": [],
+            "caution": "Identity clarification only."
+          },
+          {
+            "claim": "Secondary chronology references record periods in which Adrianna is killed, resurrected, or controlled by Felix Faust.",
+            "level": "L2",
+            "dimensions": [],
+            "caution": "Behavior during magical control must not be attributed to her autonomous personality."
+          }
+        ],
+        "decision": "No score. Read 52, Black Adam: The Dark Age, and Justice Society of America directly. Keep agency/coercion as a mandatory annotation."
       }
     },
     {
@@ -1215,6 +1233,11 @@
         "narrativeEvidence": "The search did not retrieve a reliable official Marvel profile or substantive plot synopsis for Jonathan Hart. No psychological evidence is added in this pass.",
         "openQuestions": "Retrieve Jack of Hearts solo appearances and Avengers stories, especially the character's relationship to self-sacrifice and the consequences of his energy condition. Keep all dimensions null until primary evidence is available.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. No reliable primary-source narrative evidence found in this pass. Need Jack of Hearts solo and Avengers appearances, with attention to self-sacrifice and relationships."
       }
     },
     {
@@ -1255,6 +1278,11 @@
         "narrativeEvidence": "Pixar's official page describes Jack-Jack as a toddler and provides little interior characterization; Disney's synopsis places him within the Parr family. At this age and with the available source detail, the material is not adequate for meaningful scoring across the eight adult-style personality dimensions.",
         "openQuestions": "Keep all scores null unless later films provide sustained intentional choices. His age and comic behavior must not be overinterpreted as stable psychological traits.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-age-and-evidence-limited",
+        "items": [],
+        "decision": "No score. Jack-Jack is a toddler in the selected film continuity; the available sources do not provide enough intentional, sustained decisions for the eight-trait framework. Preserve null rather than interpreting infant behavior as stable personality."
       }
     },
     {
@@ -1291,6 +1319,11 @@
         "narrativeEvidence": "The Ian Fleming estate's profile identifies Bond as a British Secret Service agent and summarizes biographical details, but much of it concerns habits, training, and occupation. Those details are not valid proxies for strategy, control, courage, or ambition. The source offers no sufficient narrative decisions by itself.",
         "openQuestions": "Review the original Fleming novels, particularly Casino Royale, From Russia with Love, and On Her Majesty's Secret Service, for concrete choices, loyalties, moral compromises, and relationships. Keep film interpretations separate.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. The Ian Fleming estate profile is biographical and occupational rather than evidence of decisions. Need close reading of Casino Royale, From Russia with Love, and On Her Majesty's Secret Service. Do not mix literary and film versions."
       }
     },
     {
@@ -1332,6 +1365,22 @@
         "narrativeEvidence": "StarTrek.com explicitly describes Kirk as cunning, courageous, and confident, and says he often ignores Starfleet regulations when he believes the ends justify the means. The article also characterizes his approach as 'cowboy diplomacy' and identifies episodes such as The Enemy Within and Court Martial. This is explicit editorial characterization, but the next pass should verify the traits against specific episode decisions.",
         "openQuestions": "Compare actions in The City on the Edge of Forever, The Enemy Within, Court Martial, and other episodes; do not assume confidence or reputation automatically maps to a numerical score.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-editorial-evidence",
+        "items": [
+          {
+            "claim": "StarTrek.com character feature describes Kirk as willing to disregard Starfleet regulations when he believes the ends justify the means, and identifies The Enemy Within and Court Martial as stories relevant to his characterization.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "justica",
+              "controle"
+            ],
+            "caution": "Editorial characterization is broad; rule-breaking may reflect judgment or self-justification. Episode context is necessary before scoring."
+          }
+        ],
+        "decision": "No score yet. Review the named episodes and The City on the Edge of Forever for specific choices, costs, and counterexamples."
       }
     },
     {
@@ -1372,6 +1421,30 @@
         "narrativeEvidence": "StarWars.com records Jar Jar risking punishment to help Qui-Gon, helping create the Naboo-Gungan alliance, and serving as a representative for his people. The same profile describes his good intentions and compassion, but also records his consequential decision to propose emergency powers for Palpatine after Padmé's absence. This is useful evidence of helpfulness and loyalty alongside a major political misjudgment; it cautions against treating good intentions as good judgment.",
         "openQuestions": "Examine The Phantom Menace, Attack of the Clones, Revenge of the Sith, and Clone Wars episodes. Assess the emergency-powers decision in context rather than inferring strategy from political office.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "StarWars.com records Jar Jar helping Qui-Gon despite risking punishment and helping form an alliance between the Naboo and Gungans.",
+            "level": "L1",
+            "dimensions": [
+              "lealdade",
+              "empatia"
+            ],
+            "caution": "The actions support situational willingness to help and bridge communities, but do not establish stable scores by themselves."
+          },
+          {
+            "claim": "StarWars.com records Jar Jar proposing emergency powers for Chancellor Palpatine when Padmé is absent, a consequential political decision later exploited by Palpatine.",
+            "level": "L1",
+            "dimensions": [
+              "estrategia",
+              "justica"
+            ],
+            "caution": "This supports examination of judgment and political naivety, not an automatic low score for strategy or justice."
+          }
+        ],
+        "decision": "No score yet. The official Databank gives concrete leads; review the relevant scenes in The Phantom Menace and Attack of the Clones, and distinguish sincere intent from consequences."
       }
     },
     {
@@ -1412,6 +1485,11 @@
         "narrativeEvidence": "The official Robert Ludlum site describes the novel's protagonist as a man with amnesia, hunted while trying to discover his identity, and notes that Jason Bourne is an identity assumed by David Webb as part of a CIA operation. This establishes identity conflict and coercive conditioning, but the synopsis alone does not provide enough evidence for personality scores.",
         "openQuestions": "Review the original three Ludlum novels for David Webb's choices and values, separating implanted conditioning from voluntary behavior. Do not merge later novels or films.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. The official novel synopsis establishes amnesia and an assumed identity but does not reveal enough about voluntary values. Read the original Ludlum trilogy; distinguish conditioned training from freely chosen behavior."
       }
     },
     {
@@ -1457,6 +1535,11 @@
         "narrativeEvidence": "The official series page establishes a deliberate later-life continuation roughly 20 years after Picard's command of the Enterprise, with a new mission that reconnects him to his past and brings together allies across generations. It provides an arc frame, but not sufficient evidence of his decisions or personality dimensions by itself.",
         "openQuestions": "Review key TNG episodes and the Picard series, tracking shifts in duty, loyalty, empathy, and control across life stages. Do not use captaincy or rank as a trait proxy.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. The official Picard series synopsis is a broad arc frame, not evidence of particular choices. Need episode-level review of TNG and Picard; segment the character by era to avoid averaging major developmental change."
       }
     },
     {
@@ -1488,6 +1571,11 @@
         "narrativeEvidence": "The official-source search did not surface a sufficiently detailed Marvel profile or story synopsis for Jennifer Kale. The catalog biography and team affiliations are not enough to infer psychological traits.",
         "openQuestions": "Retrieve primary issues of Adventure into Fear, Man-Thing, Legion of the Night, and later supernatural Marvel stories. Keep all dimensions null until decisions and relationships can be cited.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. No sufficiently detailed primary narrative source found. Retrieve Adventure into Fear, Man-Thing, Legion of the Night, and later Earth-616 stories."
       }
     },
     {
@@ -1541,6 +1629,30 @@
         "narrativeEvidence": "DC's profile states that Jessica initially struggled with severe fear and was controlled by the Ring of Volthoom before breaking free, using its power for good, and later receiving a Green Lantern ring after an act of self-sacrifice. DC's 2025 retrospective traces her evolution from agoraphobia to defending the planet and later exploring fear as a source of power. This provides unusually strong evidence of growth, courage, and agency, while also showing that fear is not equivalent to lack of courage.",
         "openQuestions": "Use the main comics continuity for scores; treat Unearthed as a separate reimagining. Review the exact self-sacrifice and her decisions during the Sinestro Corps arc before assigning numbers.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-editorial-evidence",
+        "items": [
+          {
+            "claim": "DC's official character profile describes Jessica breaking free of the Ring of Volthoom's control and later receiving a Green Lantern ring after an act of self-sacrifice.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "independencia"
+            ],
+            "caution": "The profile is an editorial summary; verify the exact scene and separate Jessica's autonomous choices from the Ring's influence."
+          },
+          {
+            "claim": "DC's 2025 retrospective describes Jessica's development from severe fear and agoraphobia toward defending the planet, while framing her fear as something she learns to confront rather than a lack of courage.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "controle"
+            ],
+            "caution": "This is a longitudinal editorial interpretation; do not convert a diagnosis or fear response into a low score for control."
+          }
+        ],
+        "decision": "No score yet. Jessica is a strong candidate for a fuller detailed pass. Read the Volthoom/Ring of Volthoom arc and the self-sacrifice scene, preserving the distinction between the main comics continuity and Unearthed."
       }
     },
     {
@@ -2332,5 +2444,5 @@
     }
   ],
   "mediumPassStatus": "50 of 50 received an initial medium-pass source review; some profiles remain evidence-limited or continuity-pending",
-  "detailedPassStatus": "first 20 examined; partial narrative evidence recorded for Impulse and Indiana Jones; continuity/agency flags for Hyperion and Indigo; remaining cases evidence-limited; no numeric scores assigned"
+  "detailedPassStatus": "first 30 examined; partial editorial/action evidence for Impulse, Indiana Jones, Kirk, Jar Jar Binks, and Jessica Cruz; several cases remain continuity-, agency-, or evidence-limited; no numeric scores assigned"
 }
