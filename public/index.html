@@ -286,6 +286,7 @@ async function showResult(){
  const evidenceHtml=r.shared.length?r.shared.slice(0,3).map(item=>`<p><strong>${escapeHtml(item.label)}:</strong> ${escapeHtml(item.rationale)} <small>Confiança da evidência: ${escapeHtml(item.confidence)}.</small></p>`).join(""):"<p>O dossiê ainda não tem evidências suficientes para uma comparação detalhada. Nenhuma característica foi presumida.</p>";
  $("characterReading").innerHTML=`<p><strong>O que aproxima vocês:</strong> ${escapeHtml(c.identity||"Perfil não especificado")}. <strong>Continuidade analisada:</strong> ${escapeHtml(c.continuity)}.</p>${evidenceHtml}<p style="font-size:12px;color:#6f6879">Leitura baseada nas respostas e nas evidências narrativas disponíveis para este personagem.</p>`;
  $("apiProfile").classList.add("hidden");
+ enrichResultFromApi(c.name,c.apiId);
  $("stats").innerHTML=r.userTraits.map(t=>`<div class="stat"><div class="stat-head"><span>${escapeHtml(t.label)}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
  $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${item.coverage===0?"não estimável":Math.round(item.score)+"%"}</span></div>`).join("");
  $("progress").style.width="100%";show("result");
