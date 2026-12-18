@@ -39,6 +39,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://www.dc.com/graphic-novels/alan-scott-the-green-lantern-2023/alan-scott-the-green-lantern"
+        ],
+        "note": "A sinopse oficial de Alan Scott: The Green Lantern (2023) fala em força de vontade, espírito resoluto e serviço altruísta, mas não descreve decisões recorrentes suficientes para converter essas expressões em uma das oito dimensões. Manter null."
       }
     },
     {
@@ -73,6 +81,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/2359/scott-and-cassie-lang"
+        ],
+        "note": "A lista editorial confirma o arco de Scott Lang como pai de Cassie e sua origem como ex-condenado que volta a roubar as partículas de Pym. A fonte não apresenta ainda o conjunto de decisões posteriores necessário para avaliar mudança, responsabilidade ou justiça. Manter null."
       }
     },
     {
@@ -147,6 +163,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://www.dc.com/characters/batgirl",
+          "https://www.dc.com/blog/2017/05/01/batgirl-and-the-birds-of-prey-fandom-turned-frightening"
+        ],
+        "note": "A DC confirma que Barbara criou sua própria identidade heroica e, como Oracle, decidiu agir para proteger o trabalho que construiu. Evidência útil sobre iniciativa e resiliência, mas sem âncora operacional clara para independência/estratégia no modelo atual. Não pontuar ainda."
       }
     },
     {
@@ -217,6 +242,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://www.dc.com/characters/earth-12",
+          "https://www.dc.com/comics/batman-beyond-neo-year-2022/batman-beyond-neo-year-1"
+        ],
+        "note": "Terry McGinnis recusa a oportunidade de abandonar Neo-Gotham e assume a proteção da cidade após a morte de Bruce. É um ato específico de responsabilidade, mas a dimensão mais próxima (lealdade/justiça) exige uma definição mais precisa para não confundir compromisso com traço amplo. Manter null."
       }
     },
     {
@@ -326,6 +360,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://www.dc.com/characters/beast-boy",
+          "https://www.dc.com/graphic-novels/teen-titans-beast-boy"
+        ],
+        "note": "A DC descreve Garfield como otimista, sociável e capaz de manter o moral do grupo; a graphic novel explora pertencimento e amizade. Esses traços e temas não demonstram por si só padrão decisório em nenhuma dimensão do quiz. Manter null."
       }
     },
     {
@@ -449,6 +492,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/1432/black-knight"
+        ],
+        "note": "A sinopse de Curse of the Ebony Blade enfatiza a luta de Dane Whitman contra a influência violenta da espada. É um conflito moral relevante, mas a descrição não fornece ainda decisões suficientes para uma nota estável. Manter null."
       }
     },
     {
@@ -489,6 +540,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/942/black-panthers-best-battles",
+          "https://share.marvel.com/comics/discover/2520/marvel-cosmic-invasion"
+        ],
+        "note": "As sinopses destacam o peso de governar Wakanda e o dilema de mudar o país para sobreviver. Há conflito entre dever político e mudança, mas ainda falta evidência narrativa focalizada para pontuar justiça, controle ou estratégia. Manter null."
       }
     },
     {
@@ -523,6 +583,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/1147/blink"
+        ],
+        "note": "A Marvel apresenta Clarice como líder de sua equipe de Exiles e destaca sua trajetória de resistência. A própria sinopse também aponta tensão com trabalho em equipe em uma fase. Continuidade e contexto precisam ser delimitados antes de qualquer dimensão; manter null."
       }
     },
     {
@@ -542,6 +610,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "candidate-evidence-needs-calibration",
+        "sources": [
+          "https://www.dc.com/characters/blue-beetle",
+          "https://www.dc.com/blog/2023/08/25/feeling-blue-why-jaime-reyes-is-the-hero-of-the-summer"
+        ],
+        "note": "A DC descreve Jaime como responsável e leal à família, e associa sua motivação a ajudar os seus. Evidência explícita, porém circunscrita ao vínculo familiar. Registrar como possível evidência de lealdade contextual; não atribuir nota geral sem cenas/decisões adicionais."
       }
     },
     {
@@ -707,6 +784,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/277/carol-danvers-captain-marvel"
+        ],
+        "note": "A página editorial documenta Carol assumindo comando da Alpha Flight e enfrentando a tensão entre ser soldado e diplomata. Isso sugere um contexto de liderança, mas não prova por si só estratégia, controle ou ambição como traços estáveis. Manter null."
       }
     },
     {
@@ -758,6 +843,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass3": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/445/colossus"
+        ],
+        "note": "A Marvel chama Piotr de 'gentle giant' e destaca seu coração de artista, mas são descrições de temperamento, não evidências comportamentais suficientes para empatia, lealdade ou coragem. Manter null."
       }
     },
     {
