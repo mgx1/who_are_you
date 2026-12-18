@@ -63,14 +63,16 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
  * Coverage is a reliability indicator, not a bonus or penalty: it controls only how
  * far a partial observation may move away from the neutral cohort baseline.
  */
-export function rankNarrativeProfiles(userTraits, profiles) {
+export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
   const dimensionCount = Math.max(1, Object.keys(userTraits || {}).length || PROFILE_DIMENSION_COUNT);
   const scored = profiles.map(profile => {
+    const isPartial = Object.keys(profile.dimensions || {}).length < dimensionCount;
+    const comparisonTraits = isPartial && options.partialUserTraits ? options.partialUserTraits : userTraits;
     const shared = Object.entries(profile.dimensions || {})
-      .filter(([key, dimension]) => Number.isFinite(userTraits[key]) && isUsableDimension(dimension, profile.sources || []))
+      .filter(([key, dimension]) => Number.isFinite(comparisonTraits[key]) && isUsableDimension(dimension, profile.sources || []))
       .map(([key, dimension]) => ({
         key,
-        value: userTraits[key],
+        value: comparisonTraits[key],
         characterValue: dimension.score,
         gap: Math.abs(userTraits[key] - dimension.score),
         weight: dimension.weight ?? dimensionEvidenceWeight(dimension),
@@ -88,6 +90,7 @@ export function rankNarrativeProfiles(userTraits, profiles) {
       : 100 * Math.exp(-0.5 * (weightedMeanAbsoluteGap / 25) ** 2);
     return {
       ...profile,
+      comparisonMode: isPartial && options.partialUserTraits ? "starred-questions" : "original-questions",
       coverage: shared.length,
       coverageLabel: `${shared.length}/${dimensionCount} dimensões`,
       evidenceConfidence: shared.length ? totalWeight / shared.length : 0,
