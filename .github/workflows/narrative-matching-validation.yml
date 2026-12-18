@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - research/narrative-matching-implementation-001
+      - research/all-400-balanced-ranking-001
   pull_request:
     branches:
       - research/matching-coverage-policy-001
