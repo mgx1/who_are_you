@@ -854,6 +854,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Adrianna Tomaz as Isis (introduced in 52, 2006); distinguish from Andrea Thomas, the separate 1970s character also called Isis.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/10002/",
+            "description": "Grand Comics Database disambiguates Adrianna Tomaz and publication history"
+          }
+        ],
+        "narrativeEvidence": "The available reference confirms Adrianna Tomaz's identity and traces her appearances through 52, Black Adam: The Dark Age, and Justice Society of America. It also records periods in which she is killed, resurrected, or controlled by Felix Faust. This makes agency and coercion central review issues; the surfaced source is bibliographic rather than a primary narrative account.",
+        "openQuestions": "Read 52 and Black Adam: The Dark Age / Justice Society of America issues. Separate Adrianna's autonomous decisions from periods of magical control; no scores from the Isis name or divine powers.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -877,6 +890,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Jonathan Hart / Jack of Hearts, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "The search did not retrieve a reliable official Marvel profile or substantive plot synopsis for Jonathan Hart. No psychological evidence is added in this pass.",
+        "openQuestions": "Retrieve Jack of Hearts solo appearances and Avengers stories, especially the character's relationship to self-sacrifice and the consequences of his energy condition. Keep all dimensions null until primary evidence is available.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -900,6 +921,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Pixar / Disney, Jack-Jack Parr, The Incredibles film continuity only; do not treat unrelated comics metadata as publisher evidence.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.pixar.com/the-incredibles",
+            "description": "Pixar official film and character page"
+          },
+          {
+            "url": "https://movies.disney.com/the-incredibles/",
+            "description": "Disney official synopsis and character list"
+          }
+        ],
+        "narrativeEvidence": "Pixar's official page describes Jack-Jack as a toddler and provides little interior characterization; Disney's synopsis places him within the Parr family. At this age and with the available source detail, the material is not adequate for meaningful scoring across the eight adult-style personality dimensions.",
+        "openQuestions": "Keep all scores null unless later films provide sustained intentional choices. His age and comic behavior must not be overinterpreted as stable psychological traits.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -923,6 +961,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "James Bond, Ian Fleming literary canon as baseline; exclude film portrayals and later continuation novels unless explicitly noted.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://ianfleming.com/character/james-bond-007/",
+            "description": "Ian Fleming official literary character profile"
+          }
+        ],
+        "narrativeEvidence": "The Ian Fleming estate's profile identifies Bond as a British Secret Service agent and summarizes biographical details, but much of it concerns habits, training, and occupation. Those details are not valid proxies for strategy, control, courage, or ambition. The source offers no sufficient narrative decisions by itself.",
+        "openQuestions": "Review the original Fleming novels, particularly Casino Royale, From Russia with Love, and On Her Majesty's Secret Service, for concrete choices, loyalties, moral compromises, and relationships. Keep film interpretations separate.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -951,6 +1002,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Star Trek, original-series James T. Kirk (William Shatner) as the baseline; exclude Kelvin timeline and alternate Kirk portrayals.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.startrek.com/en-un/news/star-trek-101-james-kirk",
+            "description": "Official StarTrek.com character feature"
+          }
+        ],
+        "narrativeEvidence": "StarTrek.com explicitly describes Kirk as cunning, courageous, and confident, and says he often ignores Starfleet regulations when he believes the ends justify the means. The article also characterizes his approach as 'cowboy diplomacy' and identifies episodes such as The Enemy Within and Court Martial. This is explicit editorial characterization, but the next pass should verify the traits against specific episode decisions.",
+        "openQuestions": "Compare actions in The City on the Edge of Forever, The Enemy Within, Court Martial, and other episodes; do not assume confidence or reputation automatically maps to a numerical score.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -974,6 +1038,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Star Wars canon film/animated continuity for Jar Jar Binks; exclude Legends unless separately identified.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.starwars.com/databank/jar-jar-binks",
+            "description": "Official StarWars.com Databank profile"
+          },
+          {
+            "url": "https://www.disneyplus.com/pt-br/explore/articles/star-wars-characters",
+            "description": "Disney+ official Portuguese-language character overview"
+          }
+        ],
+        "narrativeEvidence": "StarWars.com records Jar Jar risking punishment to help Qui-Gon, helping create the Naboo-Gungan alliance, and serving as a representative for his people. The same profile describes his good intentions and compassion, but also records his consequential decision to propose emergency powers for Palpatine after Padmé's absence. This is useful evidence of helpfulness and loyalty alongside a major political misjudgment; it cautions against treating good intentions as good judgment.",
+        "openQuestions": "Examine The Phantom Menace, Attack of the Clones, Revenge of the Sith, and Clone Wars episodes. Assess the emergency-powers decision in context rather than inferring strategy from political office.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -997,6 +1078,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Jason Bourne, Robert Ludlum's original novel trilogy as baseline; exclude the Matt Damon film continuity and later continuation novels unless separated.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://robertludlum.com/books/the-bourne-identity/",
+            "description": "Robert Ludlum official estate/publisher page for The Bourne Identity"
+          },
+          {
+            "url": "https://robertludlum.com/books/the-bourne-legacy/",
+            "description": "Robert Ludlum official estate/publisher page discussing the character's identity"
+          }
+        ],
+        "narrativeEvidence": "The official Robert Ludlum site describes the novel's protagonist as a man with amnesia, hunted while trying to discover his identity, and notes that Jason Bourne is an identity assumed by David Webb as part of a CIA operation. This establishes identity conflict and coercive conditioning, but the synopsis alone does not provide enough evidence for personality scores.",
+        "openQuestions": "Review the original three Ludlum novels for David Webb's choices and values, separating implanted conditioning from voluntary behavior. Do not merge later novels or films.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1029,6 +1127,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Star Trek, Jean-Luc Picard across The Next Generation and the official Picard series; evaluate developmental change by era rather than flattening the whole life into one snapshot.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.startrek.com/series/star-trek-picard",
+            "description": "Official StarTrek.com series page for Picard's later-life arc"
+          }
+        ],
+        "narrativeEvidence": "The official series page establishes a deliberate later-life continuation roughly 20 years after Picard's command of the Enterprise, with a new mission that reconnects him to his past and brings together allies across generations. It provides an arc frame, but not sufficient evidence of his decisions or personality dimensions by itself.",
+        "openQuestions": "Review key TNG episodes and the Picard series, tracking shifts in duty, loyalty, empathy, and control across life stages. Do not use captaincy or rank as a trait proxy.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1052,6 +1163,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Jennifer Kale, Earth-616 baseline; do not confuse her with similarly named magical characters in adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "The official-source search did not surface a sufficiently detailed Marvel profile or story synopsis for Jennifer Kale. The catalog biography and team affiliations are not enough to infer psychological traits.",
+        "openQuestions": "Retrieve primary issues of Adventure into Fear, Man-Thing, Legion of the Night, and later supernatural Marvel stories. Keep all dimensions null until decisions and relationships can be cited.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1080,6 +1199,31 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Jessica Cruz, main comics continuity; keep the separate graphic-novel reimagining Unearthed distinct.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/jessica-cruz",
+            "description": "DC official character profile"
+          },
+          {
+            "url": "https://www.dc.com/blog/2025/03/10/jessica-cruz-the-people-s-green-lantern",
+            "description": "DC editorial retrospective of Jessica's character arc"
+          },
+          {
+            "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2021-annual-2021-1/1f2f2499-03e2-4696-a362-1dfa712e71cb",
+            "description": "Official synopsis of Green Lantern 2021 Annual #1"
+          },
+          {
+            "url": "https://www.dc.com/blog/2021/05/18/dc-reveals-first-look-at-unearthed-a-jessica-cruz-story",
+            "description": "DC official announcement for the separate reimagined origin"
+          }
+        ],
+        "narrativeEvidence": "DC's profile states that Jessica initially struggled with severe fear and was controlled by the Ring of Volthoom before breaking free, using its power for good, and later receiving a Green Lantern ring after an act of self-sacrifice. DC's 2025 retrospective traces her evolution from agoraphobia to defending the planet and later exploring fear as a source of power. This provides unusually strong evidence of growth, courage, and agency, while also showing that fear is not equivalent to lack of courage.",
+        "openQuestions": "Use the main comics continuity for scores; treat Unearthed as a separate reimagining. Review the exact self-sacrifice and her decisions during the Sinestro Corps arc before assigning numbers.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1582,5 +1726,5 @@
       }
     }
   ],
-  "mediumPassStatus": "first 20 of 50 reviewed; remaining 30 pending"
+  "mediumPassStatus": "first 30 of 50 reviewed; remaining 20 pending"
 }
