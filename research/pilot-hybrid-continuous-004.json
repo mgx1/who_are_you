@@ -1631,6 +1631,27 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Star Trek: Voyager / Star Trek: Prodigy, Kathryn Janeway; use the Prime timeline and distinguish the original captain from holographic training copies.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.startrek.com/en-un-news/how-captain-janeway-became-the-caretaker",
+            "description": "Official StarTrek.com retrospective on Janeway's role as caretaker and leader"
+          },
+          {
+            "url": "https://www.startrek.com/news/the-infallible-janeway",
+            "description": "Official StarTrek.com retrospective on difficult decisions and ethical dilemmas"
+          },
+          {
+            "url": "https://www.startrek.com/en-un-news/to-kathryn-janeway",
+            "description": "Official StarTrek.com discussion of the Caretaker array decision and the Doctor's memory case"
+          }
+        ],
+        "narrativeEvidence": "StarTrek.com discusses Janeway's decision to destroy the Caretaker array, knowingly sacrificing the crew's quickest route home to protect the Ocampa, and her difficult compromise in the Doctor's 'Latent Image' case. The source frames her as a leader responsible for choices with no easy answers. These are strong leads for justice, responsibility, and control, but must be checked against the episodes and competing interpretations.",
+        "openQuestions": "Review Caretaker, Latent Image, Tuvix, Year of Hell, and Endgame. Assess whether her decisions are consistent across circumstances; do not infer strategy from rank.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1654,6 +1675,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "The Hunger Games novels by Suzanne Collins as baseline; film continuity not merged.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+            "description": "Scholastic official press release and novel synopsis"
+          },
+          {
+            "url": "https://www.suzannecollinsbooks.com/attachments/Scholastic-SunriseontheReaping-ReadingGuide.pdf#page=5",
+            "description": "Reading guide with official series synopsis"
+          }
+        ],
+        "narrativeEvidence": "Scholastic's synopsis states that Katniss volunteers in place of her younger sister and must make choices weighing survival against humanity and life against love. This is direct evidence of protective action and moral conflict, but a synopsis does not show how consistently those motives govern her decisions across the trilogy.",
+        "openQuestions": "Read all three original novels; compare choices in the arena, rebellion, and aftermath. Keep the films separate and do not equate the Mockingjay symbol or public leadership with ambition.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1677,6 +1715,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Ben 10 animated franchise, Kevin Ethan Levin; the catalog's publisher field is erroneous. The precise season/version is unresolved.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "The search did not surface an official Ben 10 source with enough narrative detail to validate this character's identity and choices. The name 'Kevin 11' spans different versions and stages, so no trait evidence is carried forward.",
+        "openQuestions": "Confirm which Kevin Levin iteration the catalog ID intends (original series, Alien Force/Ultimate Alien, Omniverse, reboot). Keep scores null until the version is fixed.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1700,6 +1746,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Image Comics, Dave Lizewski / Kick-Ass, original comic series; separate the film adaptation and later new-protagonist series.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://imagecomics.com/comics/releases/kick-ass-compendium-tp",
+            "description": "Image Comics official collection synopsis for the original Dave Lizewski years"
+          },
+          {
+            "url": "https://imagecomics.com/comics/series/kick-ass",
+            "description": "Image Comics official series catalogue and note about later mantle holders"
+          }
+        ],
+        "narrativeEvidence": "Image's official synopsis describes Dave as an ordinary teenager who chooses to put on a costume and patrol the streets to protect the innocent, then discovers the danger is far more real than fiction. This is a clear initial choice to act, but the narrative also interrogates the gap between idealized heroism and consequences; a single origin synopsis is insufficient for numerical scores.",
+        "openQuestions": "Read Kick-Ass: The Dave Lizewski Years, especially his decisions after real injuries and threats. Separate Dave from later people who take the Kick-Ass identity.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1728,6 +1791,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Wallace West as the modern Kid Flash; distinguish him from Wally West, Bart Allen, and TV adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/kid-flash",
+            "description": "DC official character profile"
+          },
+          {
+            "url": "https://www.dc.com/blog/2022/02/23/who-is-wallace-west-a-k-a-why-are-there-two-wally-wests",
+            "description": "DC editorial explanation of Wallace West versus Wally West"
+          }
+        ],
+        "narrativeEvidence": "DC identifies Wallace as the latest Kid Flash and describes his complicated family/timeline history, his early behavioral problems, and Barry's effort to mentor him. The official profile says the mantle makes him question himself. This provides leads for identity development and independence, but no specific sustained choices sufficient for scoring were retrieved.",
+        "openQuestions": "Read Wallace's Rebirth-era Flash and Teen Titans appearances. Keep him separate from Wally West and Bart Allen, and do not infer courage from speed.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1756,6 +1836,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Waylon Jones / Killer Croc; choose a comics continuity and do not mix the Arkham games or film adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/killer-croc",
+            "description": "DC official character profile"
+          }
+        ],
+        "narrativeEvidence": "DC's profile describes Waylon's abusive upbringing, public humiliation as a sideshow attraction, and subsequent movement into a life of crime. This provides context for alienation and adaptation, but it does not establish that his later behavior is inevitable or that all versions share the same motives.",
+        "openQuestions": "Review stories in which Waylon forms relationships or protects others, including Suicide Squad and Batman arcs. Distinguish survival responses from stable empathy or justice.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1784,6 +1877,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Killer Frost mantle; catalog maps to Caitlin Snow, but the mantle has three principal bearers and requires explicit version lock.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/killer-frost",
+            "description": "DC official profile differentiating Crystal Frost, Louise Lincoln, and Caitlin Snow"
+          },
+          {
+            "url": "https://www.dc.com/blog/2022/01/04/presenting-the-just-ice-league",
+            "description": "DC editorial overview of the Caitlin Snow incarnation"
+          }
+        ],
+        "narrativeEvidence": "DC's official profile confirms that Caitlin Snow is the third and current Killer Frost in the comics and describes her shift from inherited villainous legacy toward a desire to be more than that legacy. It also notes her rescue of Martin Stein and Steve Trevor after gaining her powers. This gives a clear redemption arc lead, but specific decisions and the extent of her agency require issue-level review.",
+        "openQuestions": "Fix Caitlin Snow only; do not combine Crystal Frost or Louise Lincoln. Review her origin and Justice League of America / Suicide Squad stories, including how she chooses between self-preservation and helping others.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1812,6 +1922,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Kilowog, Green Lantern Corps; identify his main comics continuity.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/blog/2026-09-03/off-world-warriors-five-essential-alien-green-lanterns",
+            "description": "DC editorial profile of Kilowog"
+          }
+        ],
+        "narrativeEvidence": "DC's profile describes Kilowog as the Corps' drill sergeant and trainer, a scientist from the destroyed planet Bolovax Vik, and a gruff but beloved member of the Corps. This is explicit editorial characterization but relies heavily on role and demeanor; it does not yet establish his personal decisions across contexts.",
+        "openQuestions": "Review Green Lantern Corps stories about Bolovax Vik, his trainees, and his relationships with fellow Lanterns. Do not infer strategy from training expertise or loyalty from team membership.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1835,6 +1958,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "King Kong, cinematic character; exact version unresolved (1933 original, later remakes, MonsterVerse, and other versions differ).",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "No authoritative source with a sufficiently precise narrative account for the catalog's intended Kong version was retrieved. The character is largely nonverbal and changes significantly between adaptations, so the continuity must be fixed before attempting personality interpretation.",
+        "openQuestions": "Ask/decide whether the profile should represent the 1933 film, Peter Jackson's 2005 film, MonsterVerse, or another version. Do not merge them.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1863,8 +1994,25 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Nanaue / King Shark; comics baseline, distinguish the DC animated and film adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/king-shark",
+            "description": "DC official character profile"
+          },
+          {
+            "url": "https://www.dc.com/blog/2020/09/24/whos-who-in-the-suicide-squad-and-how-likely-they-are-to-survive",
+            "description": "DC editorial profile with identity and background"
+          }
+        ],
+        "narrativeEvidence": "DC describes Nanaue as the son of a shark deity, initially feared in Hawaiian waters, and notes that time with the Suicide Squad changed his direction toward maritime crime and later ambitions in Atlantis's underworld. This is a useful lead for changing goals and group influence, but does not establish the content of his motives or a stable pattern of loyalty.",
+        "openQuestions": "Review Superboy, Secret Six, Suicide Squad, and Aquaman stories to distinguish animal appetite, coercion, and deliberate choices. Do not use the shark identity or strength as psychological evidence.",
+        "scoring": "deferred-to-detailed-pass"
       }
     }
   ],
-  "mediumPassStatus": "first 40 of 50 reviewed; remaining 10 pending"
+  "mediumPassStatus": "50 of 50 received an initial medium-pass source review; some profiles remain evidence-limited or continuity-pending"
 }
