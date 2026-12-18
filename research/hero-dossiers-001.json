@@ -487,6 +487,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass9": {
+        "reviewed": true,
+        "decision": "no-score-continuity-and-behavior-insufficient",
+        "sources": [
+          "https://www.youtube.com/watch?v=IadFrdHvpkk",
+          "https://www.youtube.com/watch?v=Eswi6WGCjo0"
+        ],
+        "note": "Cartoon Network Brasil publica um vídeo sobre decisões que Ben precisa tomar para defender o bem; a descrição diz que ele nem sempre tem tempo para ponderar os riscos. O canal oficial de Cartoon Network também descreve Ben em Omniverse com Rook como parceiro e o foco geral em salvar o dia. São indicações promocionais amplas, sem cenas e recorrência suficientes para medir coragem, estratégia ou justiça. A API identifica Benjamin Kirby Tennyson, mas o registro não fixa idade/era (série original, Alien Force, Ultimate Alien, Omniverse ou reboot). Manter todas as dimensões sem nota até fixar uma continuidade e examinar arcos concretos."
       }
     },
     {
@@ -579,6 +588,16 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass9": {
+        "reviewed": true,
+        "decision": "identity-continuity-clarification-no-score",
+        "sources": [
+          "https://www.dc.com/characters/black-canary",
+          "https://www.dc.com/blog/2017/02/01/arrow-mo-metas-mo-problems",
+          "https://www.dc.com/comics/birds-of-prey-2011/birds-of-prey-1-2011"
+        ],
+        "note": "O ID 97 está cadastrado como Laurel Lance. A DC distingue a primeira Black Canary, Dinah Drake, da filha Dinah Laurel Lance, que assume o manto como segunda Canário Negro. A página atual de personagem da DC descreve Dinah Lance de modo geral e não deve ser usada para transferir traços específicos à versão Laurel sem fixar a continuidade. Birds of Prey #1 (2011) situa Dinah Laurel Lance em uma equipe clandestina e sob suspeita de assassinato que não cometeu, mas a sinopse não detalha escolhas repetidas. Não atribuir nota. Identidade recomendada: Dinah Laurel Lance / Laurel Lance, segunda Canário Negro, quadrinhos DC; separar adaptações."
       }
     },
     {
@@ -598,6 +617,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass9": {
+        "reviewed": true,
+        "decision": "identity-mismatch-flag-no-score",
+        "sources": [
+          "https://www.dc.com/blog/2017/02/01/arrow-mo-metas-mo-problems"
+        ],
+        "note": "O campo identity atual, 'Dinah Drake Lance', parece fundir duas pessoas. A retrospectiva oficial da DC distingue Dinah Drake, a Canário Negro original, de sua filha Dinah Laurel Lance, a segunda Canário Negro. Para este ID, a intenção aparente é Dinah Drake (primeira Canário Negro); recomendar corrigir o campo de identidade para 'Dinah Drake' e não usar 'Lance' como sobrenome dela. A fonte descreve que ela decidiu combater o crime e se infiltrava no submundo de Gotham disfarçada de criminosa, mas é resumo editorial de origem, não amostra comportamental recorrente. Nenhuma dimensão recebe nota nesta passagem."
       }
     },
     {
@@ -646,6 +673,16 @@
         "reviewed": true,
         "decision": "retained-with-better-grounding",
         "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      },
+      "researchPass9": {
+        "reviewed": true,
+        "decision": "existing-justice-suggestion-retained-no-new-score",
+        "sources": [
+          "https://www.dc.com/characters/black-lightning",
+          "https://www.dc.com/blog/2022/02/16/house-of-heroes-meet-the-pierce-family",
+          "https://www.dc.com/blog/2021/04/26/how-black-lightning-brings-positive-masculinity-to-primetime-tv"
+        ],
+        "note": "A página oficial da DC descreve Jefferson como alguém que busca fortalecer comunidades em vez de apenas punir criminosos. O artigo editorial sobre a origem nos quadrinhos informa que ele recusou fama esportiva para voltar ao bairro como professor e que aceitou o cargo de secretário da Educação para limitar danos de um presidente corrupto. Isso reforça o contexto da sugestão já existente de justiça (86, nível L2), mas parte do material de estudantes e do episódio 'Black Jesus' pertence à série de TV e não deve ser misturada à continuidade dos quadrinhos. Não acrescentar dimensões nem alterar o número provisório."
       }
     },
     {
@@ -796,6 +833,17 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass9": {
+        "reviewed": true,
+        "decision": "no-score-continuity-separated",
+        "sources": [
+          "https://digital.darkhorse.com/series/108/buffy-the-vampire-slayer-season-8",
+          "https://images.darkhorse.com/common/salestools/catalogs/DH_Backlist_2011.pdf#page=8",
+          "https://www.boom-studios.com/archives/the-vampire-slayer-series-announcement/",
+          "https://www.boom-studios.com/archives/buffy-loses-control-in-buffy-the-vampire-slayer-5-from-boom-studios/"
+        ],
+        "note": "O publisher no registro é Dark Horse, então a continuidade mais coerente a investigar é a linha de quadrinhos Seasons 8–12, que continua a narrativa após a série de TV. O catálogo da Dark Horse descreve Buffy liderando a legião de Slayers, tomando decisões para manter suas combatentes vivas e enfrentando perdas e consequências de guerra. BOOM! publica uma reimaginação separada; suas sinopses sobre o dilema de salvar Xander e equilibrar dever e amizade não podem ser transferidas para a continuidade Dark Horse. A fonte Dark Horse consultada ainda é sinopse de coleção e não apresenta cenas suficientes para pontuação comportamental. Manter null e aprofundar com edições específicas da Season 8–12."
       }
     },
     {
