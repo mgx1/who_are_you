@@ -174,3 +174,30 @@ test("perfis incompletos usam traços das perguntas especiais e perfis completos
   assert.equal(ranked.find(item => item.apiId === "21").shared[0].value, 80);
   assert.equal(ranked.find(item => item.apiId === "21").shared[0].gap, 0);
 });
+
+
+test("perfis-alvo usam traços derivados das perguntas específicas sem afetar os demais", () => {
+  const adam = buildNarrativeProfile({
+    apiId: "8", name: "Adam Strange", sources: ["https://example.com/source"],
+    dimensions: { coragem: evidence(80) }
+  });
+  const animal = buildNarrativeProfile({
+    apiId: "28", name: "Animal Man", sources: ["https://example.com/source"],
+    dimensions: { empatia: evidence(80) }
+  });
+  const ordinary = buildNarrativeProfile({
+    apiId: "999", name: "Outro perfil", sources: ["https://example.com/source"],
+    dimensions: { coragem: evidence(80) }
+  });
+  const base = { ...traits, coragem: 20, empatia: 20 };
+  const byProfile = { "8": { ...base, coragem: 90 }, "28": { ...base, empatia: 90 } };
+  const ranked = rankNarrativeProfiles(traits, [adam, animal, ordinary], {
+    partialUserTraits: base,
+    partialUserTraitsByProfile: byProfile
+  });
+  assert.equal(ranked.find(item => item.apiId === "8").comparisonMode, "character-targeted-questions");
+  assert.equal(ranked.find(item => item.apiId === "28").comparisonMode, "character-targeted-questions");
+  assert.equal(ranked.find(item => item.apiId === "999").comparisonMode, "starred-questions");
+  assert.equal(ranked.find(item => item.apiId === "8").shared[0].value, 90);
+  assert.equal(ranked.find(item => item.apiId === "28").shared[0].value, 90);
+});
