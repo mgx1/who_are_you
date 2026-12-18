@@ -252,21 +252,26 @@
           "lealdade": 50,
           "justica": 50
         },
-        "decision": "provisional-placeholder-not-comparable"
+        "decision": "Initial rapid-pass placeholders retained as raw first-pass data; detailedPass contains a later evidence-backed patch."
       },
       "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
       "mediumPass": {
-        "status": "source-review-pending",
-        "sources": [],
-        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.",
-        "openQuestions": "Localizar fontes primárias/editoriais da continuidade correta; reunir decisões, motivações, vínculos, conflitos, contraexemplos e evolução; então substituir placeholders por estimativas justificadas.",
+        "status": "editorial-source-reviewed-primary-scenes-pending",
+        "sources": [
+          {
+            "url": "https://www.dc.com/graphic-novels/strange-adventures",
+            "description": "sinopse editorial oficial DC para Strange Adventures #1–12; evidência narrativa resumida; validação por cenas primárias ainda pendente."
+          }
+        ],
+        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.\n\nA sinopse oficial de Strange Adventures descreve Adam como um herói conhecido por bravura e honra e, no mesmo arco, mostra decisões de guerra que produzem consequências posteriores para sua família. A caracterização editorial explícita sustenta coragem em nível provisório; não autoriza inferir estratégia, empatia ou justiça.",
+        "openQuestions": "Validar o recorte e a dimensão com leitura de cenas primárias, contraexemplos e evolução do personagem. As outras sete dimensões permanecem placeholders; não inferir traços adicionais.",
         "scoring": "Os oito valores 50 são placeholders explícitos de confiança muito baixa, não avaliações factuais."
       },
       "detailedPass": {
-        "status": "provisional-placeholder-not-comparable",
+        "status": "provisional-profile-complete-low-confidence",
         "scores": {
           "estrategia": 50,
-          "coragem": 50,
+          "coragem": 78,
           "ambicao": 50,
           "empatia": 50,
           "independencia": 50,
@@ -282,10 +287,10 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           },
           "coragem": {
-            "score": 50,
-            "confidence": "very-low",
-            "evidenceLevel": "L3",
-            "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
+            "score": 78,
+            "confidence": "low",
+            "evidenceLevel": "L2",
+            "rationale": "A sinopse oficial de Strange Adventures descreve Adam como um herói conhecido por bravura e honra e, no mesmo arco, mostra decisões de guerra que produzem consequências posteriores para sua família. A caracterização editorial explícita sustenta coragem em nível provisório; não autoriza inferir estratégia, empatia ou justiça."
           },
           "ambicao": {
             "score": 50,
@@ -324,8 +329,8 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           }
         },
-        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.",
-        "decision": "All eight fields are numeric placeholders (50), explicitly not personality scores; research-only."
+        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.\n\nEvidence patch (evidence-expansion-007): A sinopse oficial de Strange Adventures descreve Adam como um herói conhecido por bravura e honra e, no mesmo arco, mostra decisões de guerra que produzem consequências posteriores para sua família. A caracterização editorial explícita sustenta coragem em nível provisório; não autoriza inferir estratégia, empatia ou justiça.",
+        "decision": "Provisional profile with one evidence-backed dimension patch; all other 7 dimensions remain explicit placeholders. Primary-scene validation remains pending."
       }
     },
     {
@@ -348,23 +353,28 @@
           "lealdade": 50,
           "justica": 50
         },
-        "decision": "provisional-placeholder-not-comparable"
+        "decision": "Initial rapid-pass placeholders retained as raw first-pass data; detailedPass contains a later evidence-backed patch."
       },
       "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
       "mediumPass": {
-        "status": "source-review-pending",
-        "sources": [],
-        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.",
-        "openQuestions": "Localizar fontes primárias/editoriais da continuidade correta; reunir decisões, motivações, vínculos, conflitos, contraexemplos e evolução; então substituir placeholders por estimativas justificadas.",
+        "status": "editorial-source-reviewed-primary-scenes-pending",
+        "sources": [
+          {
+            "url": "https://www.dc.com/graphic-novels/animal-man-by-grant-morrison-book-one",
+            "description": "sinopse editorial oficial DC para Animal Man #1–13 e Secret Origins #39; evidência narrativa resumida; validação por cenas primárias ainda pendente."
+          }
+        ],
+        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.\n\nA DC descreve Buddy Baker como marido cuidadoso, pai dedicado e ativista pelos direitos dos animais; o arco também o coloca diante de atos desumanos durante uma investigação. A caracterização editorial sustenta consideração pelos outros seres e vínculos, embora não prove comportamento uniforme em todas as situações.",
+        "openQuestions": "Validar o recorte e a dimensão com leitura de cenas primárias, contraexemplos e evolução do personagem. As outras sete dimensões permanecem placeholders; não inferir traços adicionais.",
         "scoring": "Os oito valores 50 são placeholders explícitos de confiança muito baixa, não avaliações factuais."
       },
       "detailedPass": {
-        "status": "provisional-placeholder-not-comparable",
+        "status": "provisional-profile-complete-low-confidence",
         "scores": {
           "estrategia": 50,
           "coragem": 50,
           "ambicao": 50,
-          "empatia": 50,
+          "empatia": 78,
           "independencia": 50,
           "controle": 50,
           "lealdade": 50,
@@ -390,10 +400,10 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           },
           "empatia": {
-            "score": 50,
-            "confidence": "very-low",
-            "evidenceLevel": "L3",
-            "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
+            "score": 78,
+            "confidence": "low",
+            "evidenceLevel": "L2",
+            "rationale": "A DC descreve Buddy Baker como marido cuidadoso, pai dedicado e ativista pelos direitos dos animais; o arco também o coloca diante de atos desumanos durante uma investigação. A caracterização editorial sustenta consideração pelos outros seres e vínculos, embora não prove comportamento uniforme em todas as situações."
           },
           "independencia": {
             "score": 50,
@@ -420,8 +430,8 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           }
         },
-        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.",
-        "decision": "All eight fields are numeric placeholders (50), explicitly not personality scores; research-only."
+        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.\n\nEvidence patch (evidence-expansion-007): A DC descreve Buddy Baker como marido cuidadoso, pai dedicado e ativista pelos direitos dos animais; o arco também o coloca diante de atos desumanos durante uma investigação. A caracterização editorial sustenta consideração pelos outros seres e vínculos, embora não prove comportamento uniforme em todas as situações.",
+        "decision": "Provisional profile with one evidence-backed dimension patch; all other 7 dimensions remain explicit placeholders. Primary-scene validation remains pending."
       }
     },
     {
@@ -3900,21 +3910,26 @@
           "lealdade": 50,
           "justica": 50
         },
-        "decision": "provisional-placeholder-not-comparable"
+        "decision": "Initial rapid-pass placeholders retained as raw first-pass data; detailedPass contains a later evidence-backed patch."
       },
       "continuity": "Marvel Comics; continuidade-base Earth-616 apenas como hipótese inicial; separar variantes e fases.",
       "mediumPass": {
-        "status": "source-review-pending",
-        "sources": [],
-        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.",
-        "openQuestions": "Localizar fontes primárias/editoriais da continuidade correta; reunir decisões, motivações, vínculos, conflitos, contraexemplos e evolução; então substituir placeholders por estimativas justificadas.",
+        "status": "editorial-source-reviewed-primary-scenes-pending",
+        "sources": [
+          {
+            "url": "https://cdn.marvel.com/u/prod/marvel/i/pdf/FRPGDMARRPG2024001_fullbook_LR.pdf#page=6",
+            "description": "material oficial Marvel — Free RPG Day 2024, sinopse editorial de X-Force; evidência narrativa resumida; validação por cenas primárias ainda pendente."
+          }
+        ],
+        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.\n\nO material oficial da Marvel relata que Cable se sacrificou para salvar Hope e conter o cerco de Nimrod. É uma ação específica de risco extremo em defesa de outra pessoa, suficiente para uma estimativa provisória de coragem. O ato isolado não prova empatia, lealdade universal ou ausência de medo.",
+        "openQuestions": "Validar o recorte e a dimensão com leitura de cenas primárias, contraexemplos e evolução do personagem. As outras sete dimensões permanecem placeholders; não inferir traços adicionais.",
         "scoring": "Os oito valores 50 são placeholders explícitos de confiança muito baixa, não avaliações factuais."
       },
       "detailedPass": {
-        "status": "provisional-placeholder-not-comparable",
+        "status": "provisional-profile-complete-low-confidence",
         "scores": {
           "estrategia": 50,
-          "coragem": 50,
+          "coragem": 86,
           "ambicao": 50,
           "empatia": 50,
           "independencia": 50,
@@ -3930,10 +3945,10 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           },
           "coragem": {
-            "score": 50,
-            "confidence": "very-low",
-            "evidenceLevel": "L3",
-            "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
+            "score": 86,
+            "confidence": "low",
+            "evidenceLevel": "L2",
+            "rationale": "O material oficial da Marvel relata que Cable se sacrificou para salvar Hope e conter o cerco de Nimrod. É uma ação específica de risco extremo em defesa de outra pessoa, suficiente para uma estimativa provisória de coragem. O ato isolado não prova empatia, lealdade universal ou ausência de medo."
           },
           "ambicao": {
             "score": 50,
@@ -3972,8 +3987,8 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           }
         },
-        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.",
-        "decision": "All eight fields are numeric placeholders (50), explicitly not personality scores; research-only."
+        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.\n\nEvidence patch (evidence-expansion-008): O material oficial da Marvel relata que Cable se sacrificou para salvar Hope e conter o cerco de Nimrod. É uma ação específica de risco extremo em defesa de outra pessoa, suficiente para uma estimativa provisória de coragem. O ato isolado não prova empatia, lealdade universal ou ausência de medo.",
+        "decision": "Provisional profile with one evidence-backed dimension patch; all other 7 dimensions remain explicit placeholders. Primary-scene validation remains pending."
       }
     },
     {
@@ -4284,21 +4299,26 @@
           "lealdade": 50,
           "justica": 50
         },
-        "decision": "provisional-placeholder-not-comparable"
+        "decision": "Initial rapid-pass placeholders retained as raw first-pass data; detailedPass contains a later evidence-backed patch."
       },
       "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
       "mediumPass": {
-        "status": "source-review-pending",
-        "sources": [],
-        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.",
-        "openQuestions": "Localizar fontes primárias/editoriais da continuidade correta; reunir decisões, motivações, vínculos, conflitos, contraexemplos e evolução; então substituir placeholders por estimativas justificadas.",
+        "status": "editorial-source-reviewed-primary-scenes-pending",
+        "sources": [
+          {
+            "url": "https://www.dc.com/comics/captain-atom-2011/captain-atom-0",
+            "description": "sinopse oficial DC de Captain Atom #0; evidência narrativa resumida; validação por cenas primárias ainda pendente."
+          }
+        ],
+        "narrativeEvidence": "Ainda não foi reunido nesta rodada um conjunto verificável de cenas ou caracterização editorial específica que permita pontuar as oito dimensões sem recorrer a proxies proibidos.\n\nA DC afirma que Nathaniel Adam se voluntariou para um experimento perigoso que o transformaria em um dos heróis mais poderosos do universo. A disposição explícita de se expor a um risco significativo sustenta coragem provisória; não é base para inferir estratégia, ambição ou controle.",
+        "openQuestions": "Validar o recorte e a dimensão com leitura de cenas primárias, contraexemplos e evolução do personagem. As outras sete dimensões permanecem placeholders; não inferir traços adicionais.",
         "scoring": "Os oito valores 50 são placeholders explícitos de confiança muito baixa, não avaliações factuais."
       },
       "detailedPass": {
-        "status": "provisional-placeholder-not-comparable",
+        "status": "provisional-profile-complete-low-confidence",
         "scores": {
           "estrategia": 50,
-          "coragem": 50,
+          "coragem": 78,
           "ambicao": 50,
           "empatia": 50,
           "independencia": 50,
@@ -4314,10 +4334,10 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           },
           "coragem": {
-            "score": 50,
-            "confidence": "very-low",
-            "evidenceLevel": "L3",
-            "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
+            "score": 78,
+            "confidence": "low",
+            "evidenceLevel": "L2",
+            "rationale": "A DC afirma que Nathaniel Adam se voluntariou para um experimento perigoso que o transformaria em um dos heróis mais poderosos do universo. A disposição explícita de se expor a um risco significativo sustenta coragem provisória; não é base para inferir estratégia, ambição ou controle."
           },
           "ambicao": {
             "score": 50,
@@ -4356,8 +4376,8 @@
             "rationale": "Placeholder neutro 50: a pesquisa desta rodada ainda não reuniu evidência narrativa específica suficiente para sustentar uma estimativa. Não interpretar como traço real nem como neutralidade factual."
           }
         },
-        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.",
-        "decision": "All eight fields are numeric placeholders (50), explicitly not personality scores; research-only."
+        "basis": "Nenhuma evidência narrativa específica validada foi anexada a este registro nesta rodada.\n\nEvidence patch (evidence-expansion-008): A DC afirma que Nathaniel Adam se voluntariou para um experimento perigoso que o transformaria em um dos heróis mais poderosos do universo. A disposição explícita de se expor a um risco significativo sustenta coragem provisória; não é base para inferir estratégia, ambição ou controle.",
+        "decision": "Provisional profile with one evidence-backed dimension patch; all other 7 dimensions remain explicit placeholders. Primary-scene validation remains pending."
       }
     },
     {
