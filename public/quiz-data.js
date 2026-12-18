@@ -106,7 +106,7 @@ for (let qi=10; qi<originalQuestions.length; qi++) {
 }
 
 import { starredQuestions } from "./starred-questions.js";
-if (starredQuestions.length !== 35) throw new Error("O quiz precisa conter exatamente 35 perguntas especiais.");
+if (starredQuestions.length !== 40) throw new Error("O quiz precisa conter exatamente 40 perguntas especiais.");
 export const questions = [];
 let specialIndex = 0;
 for (let index = 0; index < originalQuestions.length; index++) {
@@ -114,6 +114,6 @@ for (let index = 0; index < originalQuestions.length; index++) {
   const targetSpecialCount = Math.floor((index + 1) * starredQuestions.length / originalQuestions.length);
   if (targetSpecialCount > specialIndex) questions.push(starredQuestions[specialIndex++]);
 }
-if (specialIndex !== 35 || questions.length !== 85) throw new Error("O quiz deve misturar 50 perguntas originais e 35 especiais.");
+if (specialIndex !== 40 || questions.length !== 90) throw new Error("O quiz deve misturar 50 perguntas originais e 40 especiais.");
 
 export { starredQuestions };
