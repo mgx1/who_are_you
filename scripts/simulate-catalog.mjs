@@ -51,7 +51,7 @@ if (!Array.isArray(profileData.profiles)) throw new Error("Dataset de perfis nar
 const catalogById = new Map(payload.characters.map(character => [String(character.id), character]));
 const characters = profileData.profiles
   .map(profile => buildNarrativeProfile(profile, catalogById.get(String(profile.apiId)) || null))
-  .filter(profile => profile.validDimensionCount >= 3);
+  .filter(profile => profile.continuityEligible && profile.validDimensionCount >= 3);
 if (!characters.length) throw new Error("Nenhum perfil tem pelo menos três dimensões narrativas válidas.");
 
 const stats = questionStats();
