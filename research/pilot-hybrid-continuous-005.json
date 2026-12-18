@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": "1.1",
+  "pilot": "narrative-profile-hybrid-continuous-005",
+  "status": "research-only-not-integrated",
+  "batchSize": 50,
+  "catalog": {
+    "source": "akabab/superhero-api@0.3.0/api/all.json",
+    "records": 563,
+    "selection": "first 50 unused catalog IDs greater than 390, excluding all IDs in prior research batches and dossiers"
+  },
+  "method": "hybrid-dossier-with-complete-provisional-coverage",
+  "evidenceLevels": {
+    "L1": "specific action/decision in a primary narrative source",
+    "L2": "explicit editorial or official characterization",
+    "L3": "careful inference from multiple narrative signals"
+  },
+  "coverageScoringPolicy": {
+    "goal": "At completion, attempt a provisional 0-100 value for each of the eight dimensions for every character.",
+    "rules": [
+      "Do not leave a profile entirely blank merely because evidence is limited.",
+      "Use specific narrative evidence first; L2 editorial summaries and L3 controlled inference may support provisional estimates when clearly labeled.",
+      "Each dimension must carry its own confidence level and rationale; do not transfer confidence between dimensions.",
+      "If evidence is genuinely absent, use 50 only as an explicitly marked neutral placeholder with very-low confidence, not as a factual trait assessment.",
+      "Never use powerstats, alignment, occupation, powers, name, or reputation as personality evidence.",
+      "Flag continuity, agency, age, non-human cognition, and adaptation issues; a complete provisional record is not the same as a validated production profile."
+    ]
+  },
+  "dimensions": [
+    "estrategia",
+    "coragem",
+    "ambicao",
+    "empatia",
+    "independencia",
+    "controle",
+    "lealdade",
+    "justica"
+  ],
+  "profiles": [
+    {
+      "apiId": "391",
+      "name": "Kingpin",
+      "identity": "Wilson Grant Fisk",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #50 (July, 1967)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "392",
+      "name": "Klaw",
+      "identity": "Ulysses Klaw",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #53 (August, 1966)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "393",
+      "name": "Kool-Aid Man",
+      "identity": "Kool-Aid Man",
+      "apiPublisher": null,
+      "firstAppearance": "As Pitcher-Man in 1954",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Advertising mascot rather than a conventional narrative character; decide whether the current personality instrument applies.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "publisher not identified",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "394",
+      "name": "Kraven II",
+      "identity": "Alyosha Kravinoff",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Spectacular Spider-Man #243 (1997)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "395",
+      "name": "Kraven the Hunter",
+      "identity": "Sergei Kravinoff",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "The Amazing Spider-Man #15 (1964)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "396",
+      "name": "Krypto",
+      "identity": "Krypto the Superdog",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Adventure Comics #210 (March, 1955)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Animal character; assess the eight dimensions only through deliberate narrative choices, not anthropomorphic assumptions.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "397",
+      "name": "Kyle Rayner",
+      "identity": "Kyle Rayner",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Green Lantern Vol 3 #48",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "398",
+      "name": "Kylo Ren",
+      "identity": "Ben Solo",
+      "apiPublisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode VII - The Force Awakens (2015)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Use Ben Solo/Kylo Ren sequel-trilogy canon as baseline; separate comics/Legends if needed.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Star Wars; distinguish canon and Legends; sequel-film canon as preliminary for Kylo Ren.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "400",
+      "name": "Lady Deathstrike",
+      "identity": "Yuriko Oyama",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Alpha Flight Vol. 1 #33 (1985)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "401",
+      "name": "Leader",
+      "identity": "Samuel Sterns",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "402",
+      "name": "Leech",
+      "identity": "Leech",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #179",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "403",
+      "name": "Legion",
+      "identity": "David Haller",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "New Mutants #25 (March, 1985)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "David Haller has multiple alters, identity states, and adaptation variants; do not merge without continuity and agency rules.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "404",
+      "name": "Leonardo",
+      "identity": "Leonardo",
+      "apiPublisher": "IDW Publishing",
+      "firstAppearance": "Teenage Mutant Ninja Turtles #1",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "TMNT characters have multiple publisher/adaptation continuities; use IDW comics only unless decided otherwise.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "IDW Publishing comics; keep separate from other TMNT continuities.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "406",
+      "name": "Light Lass",
+      "identity": "Ayla Ranzz",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Teen Titans/Legion Special #1",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "407",
+      "name": "Lightning Lad",
+      "identity": "Garth Ranzz",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Teen Titans/Legion Special #1",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "408",
+      "name": "Lightning Lord",
+      "identity": "Mekt Ranzz",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Supergirl and the Legion of Super-Heroes #25 (Feb. 2007)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "409",
+      "name": "Living Brain",
+      "identity": "Living Brain",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #8 (1964)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "410",
+      "name": "Living Tribunal",
+      "identity": "Living Tribunal",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Strange Tales #157",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Cosmic/entity character; verify whether the eight human-centered dimensions can be meaningfully applied.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "412",
+      "name": "Lizard",
+      "identity": "Curtis Connors",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #6",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "413",
+      "name": "Lobo",
+      "identity": "Lobo",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Omega Men # 3",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "414",
+      "name": "Loki",
+      "identity": "Loki Laufeyson",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery Vol. 1 #85",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "415",
+      "name": "Longshot",
+      "identity": "Longshot",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Longshot #1 (September, 1985)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "416",
+      "name": "Luke Cage",
+      "identity": "Luke Cage",
+      "apiPublisher": "Power Man",
+      "firstAppearance": "Hero for Hire #1 (1972)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Power Man",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "419",
+      "name": "Luna",
+      "identity": "Luna Maximoff",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Catalog identity Luna Maximoff; distinguish from other characters named Luna and from child/adult depictions.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "421",
+      "name": "Mach-IV",
+      "identity": "Abner Jenkins",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "(Beetle) Strange Tales #123 (1964); (MACH-I) Incredible Hulk #449 (1997); (MACH-II) Thunderbolts #37 (2000); (MACH-III) Thunderbolts #57 (2001); (MACH-IV) New Thunderbolts #1 (2005)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "422",
+      "name": "Machine Man",
+      "identity": "X-51, Aaron Stack",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "First appearance unknown",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "424",
+      "name": "Magog",
+      "identity": "David Reid",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "425",
+      "name": "Magus",
+      "identity": "Magus",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "New Mutants #18 (1984)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Cosmic/entity character; verify whether the eight human-centered dimensions can be meaningfully applied.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "426",
+      "name": "Man of Miracles",
+      "identity": "Man of Miracles",
+      "apiPublisher": "Image Comics",
+      "firstAppearance": "Spawn #75",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Cosmic/entity character; verify whether the eight human-centered dimensions can be meaningfully applied.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Image Comics",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "427",
+      "name": "Man-Bat",
+      "identity": "Robert Kirkland Langstrom",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Detective Comics #400 (June, 1970)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "428",
+      "name": "Man-Thing",
+      "identity": "Dr. Theodore Sallis",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Savage Tales #1 (May, 1971)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Ted Sallis/Man-Thing has limited conventional speech and agency in many stories; assess observable choices carefully.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "429",
+      "name": "Man-Wolf",
+      "identity": "John Jameson",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "AMAZING SPIDER-MAN #1, (as Man-Wolf) AMAZING SPIDER-MAN #124",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "430",
+      "name": "Mandarin",
+      "identity": "Khan",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspense #50 (February, 1964)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "431",
+      "name": "Mantis",
+      "identity": "Mantis",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Avengers #112",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "433",
+      "name": "Marvel Girl",
+      "identity": "Rachel Anne Summers",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "UNCANNY X-MEN #141",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "436",
+      "name": "Match",
+      "identity": "Kent Connor",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Superboy Vol 4 #35 (January, 1997)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "437",
+      "name": "Matt Parkman",
+      "identity": "Matthew Parkman",
+      "apiPublisher": "NBC - Heroes",
+      "firstAppearance": "Heroes S01E02 - Don't Look Back",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Heroes television continuity.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "438",
+      "name": "Maverick",
+      "identity": "Christopher Bradley",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "X-Men Unlimited #8 (1995)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "439",
+      "name": "Maxima",
+      "identity": "Maxima",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "440",
+      "name": "Maya Herrera",
+      "identity": "Maya Herrera",
+      "apiPublisher": "NBC - Heroes",
+      "firstAppearance": "-",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Heroes television continuity.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "441",
+      "name": "Medusa",
+      "identity": "Medusalith Amaquelin Boltagon",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four Vol. 1 #36 (1965)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Medusalith Amaquelin; distinguish Marvel comics from 2017 television adaptation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "442",
+      "name": "Meltdown",
+      "identity": "Tabitha Smith",
+      "apiPublisher": "Boom-Boom",
+      "firstAppearance": "-",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Tabitha Smith has used multiple codenames and appears in different eras; lock the comics continuity.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Boom-Boom",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "443",
+      "name": "Mephisto",
+      "identity": "Mephisto",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "444",
+      "name": "Mera",
+      "identity": "Mera",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Aquaman #11 (October, 1963)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "445",
+      "name": "Metallo",
+      "identity": "John Corben",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Superman Vol 2 #1 (January, 1987)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "448",
+      "name": "Metron",
+      "identity": "Metron",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "New Gods vol. 1 #1 (February-March, 1971)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "449",
+      "name": "Micah Sanders",
+      "identity": "Micah Sanders",
+      "apiPublisher": "NBC - Heroes",
+      "firstAppearance": "-",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Heroes television continuity.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "450",
+      "name": "Michelangelo",
+      "identity": "Michelangelo",
+      "apiPublisher": "IDW Publishing",
+      "firstAppearance": "-",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "TMNT characters have multiple publisher/adaptation continuities; use IDW comics only unless decided otherwise.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "IDW Publishing comics; keep separate from other TMNT continuities.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "451",
+      "name": "Micro Lad",
+      "identity": "Gim Allon",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Teen Titans/Legion Special #1 (2004)",
+      "continuityStatus": "provisional-identity",
+      "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "DC Comics; main comics continuity unless otherwise identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    },
+    {
+      "apiId": "452",
+      "name": "Mimic",
+      "identity": "Calvin Montgomery Rankin",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #19",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Calvin Rankin; distinguish Earth-616 and alternate versions.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "identity-and-continuity-review-started"
+      },
+      "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
+      "mediumPass": {
+        "status": "pending-source-review",
+        "sources": [],
+        "narrativeEvidence": "",
+        "openQuestions": "",
+        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+      },
+      "detailedPass": {
+        "status": "pending-detailed-review",
+        "items": [],
+        "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
+      }
+    }
+  ]
+}
