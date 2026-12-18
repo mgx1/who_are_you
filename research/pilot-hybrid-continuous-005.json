@@ -1540,7 +1540,9 @@
       "firstAppearance": "Superboy Vol 4 #35 (January, 1997)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Match_%28DC_Comics%29"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1556,11 +1558,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Match_%28DC_Comics%29",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "The available secondary account describes Match as a clone of Superboy created by the Agenda, implanted with memories and used to infiltrate Young Justice. This raises serious conditioning and agency questions; it is not enough to infer a coherent autonomous personality.",
+        "openQuestions": "Verify the exact catalog version in Superboy #35-36 and Young Justice; distinguish comic Match from the Young Justice animated clone.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1619,7 +1626,9 @@
       "firstAppearance": "X-Men Unlimited #8 (1995)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://newwarriors.com/team_roster/team_members_i/bolt"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1635,11 +1644,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://newwarriors.com/team_roster/team_members_i/bolt",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "A detailed New Warriors history identifies Christopher Bradley, later Maverick, as initially unsure of his life after learning he had the Legacy Virus, then choosing to use his powers constructively and joining the New Warriors. This is secondary but supplies a concrete decision and motive.",
+        "openQuestions": "Verify X-Men Unlimited #8, Maverick #8, and Weapon X #6-21; distinguish Bolt/Maverick codename periods and his illness-related choices.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1703,7 +1717,9 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://heroes.fandom.com/wiki/Maya_Herrera"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1719,11 +1735,16 @@
       },
       "continuity": "Heroes television continuity.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://heroes.fandom.com/wiki/Maya_Herrera",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "No official source with sufficient narrative detail was retrieved. A fan-maintained reference can help identify Maya Herrera's arc but should not be used as a basis for stable scores.",
+        "openQuestions": "Review Heroes episodes directly, especially her relationship with Alejandro and the consequences of her ability; keep all dimensions provisional.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1931,7 +1952,9 @@
       "firstAppearance": "Superman Vol 2 #1 (January, 1987)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.figurerealm.com/characterprofile?action=view&id=475&mode=2"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1947,11 +1970,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.figurerealm.com/characterprofile?action=view&id=475&mode=2",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "The secondary character profile describes John Corben killing a witness after hearing his story and beginning a criminal career as Metallo. This is a single, secondary account and does not support a full profile.",
+        "openQuestions": "Verify Superman #1 (1987) and subsequent Metallo stories; distinguish Corben's choices from cybernetic coercion and adaptation versions.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1967,7 +1995,9 @@
       "firstAppearance": "New Gods vol. 1 #1 (February-March, 1971)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/blog/2016/03/09/dc-comics-101-who-are-the-new-gods"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1983,11 +2013,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/blog/2016/03/09/dc-comics-101-who-are-the-new-gods",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "DC's editorial overview describes Metron as claiming allegiance to neither New Genesis nor Apokolips, primarily seeking knowledge, and occasionally helping Earth's heroes. This is explicit L2 characterization but strongly role-based.",
+        "openQuestions": "Review New Gods and Fourth World stories for specific choices where knowledge-seeking conflicts with moral responsibility; do not infer strategy from the Mobius Chair.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2003,7 +2038,9 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://heroes.fandom.com/wiki/Micah_Sanders"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -2019,11 +2056,16 @@
       },
       "continuity": "Heroes television continuity.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://heroes.fandom.com/wiki/Micah_Sanders",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "No official source with enough narrative detail was retrieved. The available fan reference is a locator only, not personality evidence.",
+        "openQuestions": "Review Heroes episodes for Micah's decisions involving family, secrecy, and use of technopathy; his age requires age-sensitive interpretation.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2039,7 +2081,10 @@
       "firstAppearance": "-",
       "continuityStatus": "needs-delimitation",
       "identityNote": "TMNT characters have multiple publisher/adaptation continuities; use IDW comics only unless decided otherwise.",
-      "sources": [],
+      "sources": [
+        "https://www.nick.com/info-page/hnrdtr/michelangelo",
+        "https://www.youtube.com/watch?v=323WIkjbgFk"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -2055,11 +2100,20 @@
       },
       "continuity": "IDW Publishing comics; keep separate from other TMNT continuities.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.nick.com/info-page/hnrdtr/michelangelo",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=323WIkjbgFk",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "Nickelodeon's official profile for Mutant Mayhem's Michelangelo calls him the youngest and a wild card who prefers fun to training, respects Splinter, and wants to make people happy. This is a specific film-version editorial profile and must not be transferred to IDW comics without a continuity decision.",
+        "openQuestions": "Catalog publisher says IDW; keep IDW separate from Mutant Mayhem, 2012, 2003, and 1987 versions. Review IDW issues if retaining that baseline.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2075,7 +2129,9 @@
       "firstAppearance": "Teen Titans/Legion Special #1 (2004)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.comics.org/character/24727/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -2091,11 +2147,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/24727/",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "Grand Comics Database identifies Gim Allon as Micro Lad/Colossal Boy and records his dislike of the Colossal Boy name. This is identification, not evidence of personality dimensions.",
+        "openQuestions": "Verify the exact Legion continuity and review stories showing Gim's choices, relationships, and leadership; no scores from codename preference alone.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2111,7 +2172,9 @@
       "firstAppearance": "Uncanny X-Men #19",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Calvin Rankin; distinguish Earth-616 and alternate versions.",
-      "sources": [],
+      "sources": [
+        "https://www.marveldirectory.com/profile.php?slug=mimic-616"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -2127,11 +2190,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marveldirectory.com/profile.php?slug=mimic-616",
+            "description": "Official, specialist, or secondary source; limitations noted"
+          }
+        ],
+        "narrativeEvidence": "A specialist profile identifies Calvin Rankin and notes multiple Earth realities and team affiliations, but the retrieved text is mostly biographical metadata and does not yet support narrative scores.",
+        "openQuestions": "Fix Earth-616 or another version and review X-Men #19 and Exiles/Dark X-Men stories; separate Calvin's agency from copied powers and personalities.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2140,5 +2208,5 @@
       }
     }
   ],
-  "mediumPassStatus": "30 of 50 have initial source reviews recorded; remaining 20 are queued. Sources include official publisher material and specialist references; continuity and agency caveats are explicit."
+  "mediumPassStatus": "39 of 50 have initial source reviews recorded; remaining 11 are queued. Sources range from official editorial profiles to specialist and secondary references; adaptation and agency limits are explicitly noted."
 }
