@@ -72,7 +72,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <p class="lead">Heróis, protagonistas, aliados e personagens marcantes de universos diferentes. Responda às perguntas, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
       <button class="btn" id="start">INICIAR TESTE →</button>
-      <div class="note" id="catalogStatus">30 perguntas · formatos variados e situações complexas · comparação com personagens de alinhamento bom ou neutro</div>
+      <div class="note" id="catalogStatus">30 perguntas · formatos variados e situações complexas · comparação com os 102 personagens cadastrados</div>
     </section>
 
     <section id="quiz" class="hidden">
@@ -137,17 +137,13 @@ async function loadCharacterCatalog(){
    const narrativeData=await narrativeResponse.json().catch(()=>({}));
    if(!narrativeResponse.ok||!Array.isArray(narrativeData.profiles))throw new Error("Os perfis narrativos não foram carregados.");
    const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
-   const eligibleProfiles=narrativeData.profiles.filter(profile=>{
-    const alignment=String(catalogById.get(String(profile.apiId))?.biography?.alignment||"").trim().toLowerCase();
-    return alignment==="good"||alignment==="neutral";
-   });
-   characters=eligibleProfiles
-    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))))
-    .filter(profile=>profile.validDimensionCount>0);
+   characters=narrativeData.profiles
+    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))));
    narrativeProfileCount=characters.length;
-   if(characters.length<3)throw new Error("Não há personagens suficientes com alinhamento bom ou neutro e evidências narrativas utilizáveis.");
+   if(characters.length!==narrativeData.profiles.length)throw new Error("Nem todos os perfis cadastrados foram carregados.");
+   if(characters.length<3)throw new Error("Não há personagens suficientes no cadastro.");
    catalogLoaded=true;
-   status.textContent=`${characters.length} personagens comparáveis · alinhamento bom ou neutro · somente dimensões com evidência válida`;
+   status.textContent=`${characters.length} personagens cadastrados · todos participam do ranking · perfis incompletos recebem referência neutra sem inventar dimensões`;
    return true;
   }catch(error){
    characters=[];
@@ -270,7 +266,7 @@ function escapeHtml(value){
 }
 async function showResult(){
  if(!catalogLoaded){
-  $("hint").textContent="Carregando os 400 personagens para calcular seu resultado...";
+  $("hint").textContent="Carregando os 102 personagens cadastrados para calcular seu resultado...";
   const ready=await loadCharacterCatalog();
   if(!ready){
    $("hint").textContent="Não foi possível carregar os personagens. Tente novamente quando a conexão estiver estável.";
