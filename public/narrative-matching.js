@@ -57,11 +57,10 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
 
 /**
  * Ranks every supplied profile. Missing dimensions are unknown, never mismatches.
- * Raw affinity is calculated only from evidenced dimensions. To avoid sparse profiles
- * receiving extreme scores from one lucky match, their raw affinity is shrunk toward
- * the per-answer mean of profiles with at least three comparable dimensions.
- * Coverage is a reliability indicator, not a bonus or penalty: it controls only how
- * far a partial observation may move away from the neutral cohort baseline.
+ * Raw affinity is calculated only from evidenced dimensions. Partial profiles are
+ * normally shrunk toward the per-answer mean of profiles with at least three
+ * comparable dimensions. Profiles with explicit character-targeted questions use
+ * a separately calibrated minimum factor; missing evidence is never fabricated.
  */
 export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
   const dimensionCount = Math.max(1, Object.keys(userTraits || {}).length || PROFILE_DIMENSION_COUNT);
@@ -112,11 +111,9 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
     : 50;
 
   const ranked = scored.map(item => {
-    // Earlier calibration shrank a one-dimension profile to ~35% of its observed
-    // affinity difference. That made partial dossiers almost unable to win.
-    // Moderate calibration: a one-dimension dossier retains ~51.5% of its
-    // observed affinity difference. This gives sparse profiles a real chance
-    // without letting the four partial dossiers dominate the winner pool.
+    // Ordinary one-dimension dossiers retain ~51.5% of their observed affinity
+    // difference. A profile with questions written specifically for it receives
+    // a 75% minimum, calibrated in a 50,000-response simulation.
     const standardCoverageFactor = item.coverage === 0
       ? 0
       : 0.25 + 0.75 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
