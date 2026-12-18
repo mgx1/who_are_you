@@ -1070,7 +1070,9 @@
       "firstAppearance": "(Beetle) Strange Tales #123 (1964); (MACH-I) Incredible Hulk #449 (1997); (MACH-II) Thunderbolts #37 (2000); (MACH-III) Thunderbolts #57 (2001); (MACH-IV) New Thunderbolts #1 (2005)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.comics.org/character/4542/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1086,11 +1088,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/4542/",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Grand Comics Database confirms Abner Jenkins' progression from Beetle through MACH-I to MACH-IV and later armor identities. This establishes identity and chronology, not personality; the long arc suggests possible change from criminal to reformed Thunderbolt, pending issue-level validation.",
+        "openQuestions": "Review Thunderbolts (1997) #1 onward and New Thunderbolts; track the character's choices across aliases without treating the suit identity as separate people.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1106,7 +1113,10 @@
       "firstAppearance": "First appearance unknown",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.comics.org/character/4377/",
+        "https://www.marvelcomicsdb.com/characters/1010805"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1122,11 +1132,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/4377/",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.marvelcomicsdb.com/characters/1010805",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Machine Man is identified as Aaron Stack/X-51, a sentient android whose stories center on questions of identity and humanity. This is useful context for independence and control but needs primary-story choices.",
+        "openQuestions": "Review 2001: A Space Odyssey #8-9 and Machine Man (1978); decide how the instrument applies to an artificial person.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1142,7 +1161,10 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/comics/kingdom-come-1996/justice-society-of-america-kingdom-come-special-magog-1",
+        "https://www.dc.com/blog/2025-11-17/everything-you-need-to-know-about-kingdom-come"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1158,11 +1180,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/comics/kingdom-come-1996/justice-society-of-america-kingdom-come-special-magog-1",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.dc.com/blog/2025-11-17/everything-you-need-to-know-about-kingdom-come",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "DC's synopsis frames David Reid/Magog as a resurrected herald who must confront whether he believes in Gog and how far he will go for justice. DC's Kingdom Come retrospective recounts Magog killing the Joker and being acquitted, a choice that triggers the central moral conflict of the story.",
+        "openQuestions": "Lock David Reid from Kingdom Come/Earth-22, not David Sikela or other Magogs. Read Kingdom Come and the JSA special before scoring justice, control, and ambition.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1293,7 +1324,10 @@
       "firstAppearance": "Savage Tales #1 (May, 1971)",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Ted Sallis/Man-Thing has limited conventional speech and agency in many stories; assess observable choices carefully.",
-      "sources": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=3CPBzIGpkj8",
+        "https://www.marveldirectory.com/profile.php?slug=theodore-sallis-616"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1309,11 +1343,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=3CPBzIGpkj8",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.marveldirectory.com/profile.php?slug=theodore-sallis-616",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official featurette synopsis for Man-Thing #1 describes Ted Sallis regaining speech and facing a choice between a new life and the swamp he once called home. A specialist profile notes his limited intellect after transformation, so agency and cognition need careful treatment.",
+        "openQuestions": "Review Man-Thing (2017) #1 and key Savage Tales/Adventure into Fear stories; do not assume human-like motivation in every appearance.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1329,7 +1372,10 @@
       "firstAppearance": "AMAZING SPIDER-MAN #1, (as Man-Wolf) AMAZING SPIDER-MAN #124",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marveldirectory.com/profile.php?slug=john-jameson-616",
+        "https://www.marveldirectory.com/individuals/j/jamesonjohn.htm"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1345,11 +1391,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marveldirectory.com/profile.php?slug=john-jameson-616",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.marveldirectory.com/individuals/j/jamesonjohn.htm",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Specialist Marvel reference material records John Jameson's Man-Wolf transformations as beyond his control in some periods, which creates an agency caveat rather than a personality signal.",
+        "openQuestions": "Review Amazing Spider-Man and Man-Wolf stories; separate John's deliberate decisions from involuntary lunar transformations.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1437,7 +1492,10 @@
       "firstAppearance": "UNCANNY X-MEN #141",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marveldirectory.com/profile.php?slug=rachel-anne-summers-811",
+        "https://www.comics.org/character/4384/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1453,11 +1511,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marveldirectory.com/profile.php?slug=rachel-anne-summers-811",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.comics.org/character/4384/",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The catalog identity is Rachel Summers, not Jean Grey. Specialist sources identify her as a survivor of the Days of Future Past timeline who was forced to serve Ahab as a Hound before escaping and joining Excalibur. This offers leads for autonomy, resilience, and justice, but coercion must not be scored as chosen behavior.",
+        "openQuestions": "Lock Rachel Summers/Earth-811 origin, then follow her choices after liberation in Excalibur and later X-Men stories.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1509,7 +1576,9 @@
       "firstAppearance": "Heroes S01E02 - Don't Look Back",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=tq7l1KE3DeU"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1525,11 +1594,16 @@
       },
       "continuity": "Heroes television continuity.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=tq7l1KE3DeU",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The official Heroes channel synopsis says Matt discovers his ability may have consequences when he finds a missing child. This is too little to score, but points to episode-level decisions around using telepathy and responsibility.",
+        "openQuestions": "Review Heroes Season 1 and later seasons; distinguish voluntary mind-reading from involuntary perception and later coercive uses.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1581,7 +1655,10 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://dcuguide.com/Maxima",
+        "https://www.comics.org/character/24401/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1597,11 +1674,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://dcuguide.com/Maxima",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.comics.org/character/24401/",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "A specialist DC chronology describes Maxima's progression from seeking Superman as a mate and becoming an enemy after rejection, to breaking free of Brainiac's control, joining the Justice League to atone, and sacrificing herself against Imperiex. This is useful for ambition, agency, justice, and change, but must be verified in issues.",
+        "openQuestions": "Review Action Comics #645 onward, Justice League International/Task Force, and Our Worlds at War; separate versions and phases.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1653,7 +1739,10 @@
       "firstAppearance": "Fantastic Four Vol. 1 #36 (1965)",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Medusalith Amaquelin; distinguish Marvel comics from 2017 television adaptation.",
-      "sources": [],
+      "sources": [
+        "https://www.figurerealm.com/characterprofile?action=view&id=617&mode=2",
+        "https://www.comics.org/character/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1669,11 +1758,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.figurerealm.com/characterprofile?action=view&id=617&mode=2",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.comics.org/character/",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The available profile describes Medusa's amnesia-era recruitment into the Frightful Four and later rescue by the Inhumans, after which she returns to the royal family. The episode raises agency and memory caveats, but the source is secondary.",
+        "openQuestions": "Review Fantastic Four #36 onward and Inhumans stories; distinguish her choices during amnesia from choices after memory restoration.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1689,7 +1787,10 @@
       "firstAppearance": "-",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Tabitha Smith has used multiple codenames and appears in different eras; lock the comics continuity.",
-      "sources": [],
+      "sources": [
+        "https://marveldirectory.com/individuals/m/meltdown.htm",
+        "https://www.marvelcomicsdb.com/characters/1009439"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1705,11 +1806,20 @@
       },
       "continuity": "Boom-Boom",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://marveldirectory.com/individuals/m/meltdown.htm",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          },
+          {
+            "url": "https://www.marvelcomicsdb.com/characters/1009439",
+            "description": "Official, specialist, or catalog source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Specialist sources identify Tabitha Smith as Boom-Boom/Meltdown and describe her leaving an abusive home as a young teenager before joining the New Mutants and X-Force. This offers context for independence and adaptation but should not convert trauma into a trait score.",
+        "openQuestions": "Review Secret Wars II #5, New Mutants, X-Terminators, and X-Force; lock Tabitha Smith and account for age/era.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2030,5 +2140,5 @@
       }
     }
   ],
-  "mediumPassStatus": "20 of 50 have initial source reviews recorded; remaining 30 are queued. Some reviews are official/editorial, others specialist secondary references, all explicitly continuity-limited."
+  "mediumPassStatus": "30 of 50 have initial source reviews recorded; remaining 20 are queued. Sources include official publisher material and specialist references; continuity and agency caveats are explicit."
 }
