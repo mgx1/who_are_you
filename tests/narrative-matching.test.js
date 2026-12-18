@@ -103,7 +103,7 @@ test("perfil sem evidência participa com a afinidade neutra da população, sem
 test("cobertura parcial aproxima a nota do baseline em vez de permitir vantagem extrema", () => {
   const complete = buildNarrativeProfile({
     apiId: "11", name: "Completo", sources: ["https://example.com/source"],
-    dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(100)]))
+    dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(50)]))
   });
   const partial = buildNarrativeProfile({
     apiId: "12", name: "Parcial", sources: ["https://example.com/source"],
