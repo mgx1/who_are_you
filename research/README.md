@@ -71,3 +71,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Relatório de Dossiês de Heróis — Passagem 006](./RELATORIO-HERO-DOSSIERS-006.md): revisão documental de cinco perfis; nenhuma nova pontuação foi atribuída.
 
 - [Relatório de Dossiês de Heróis — Passagem 007](./RELATORIO-HERO-DOSSIERS-007.md): revisão documental de cinco perfis, sem novas pontuações.
+
+- [Relatório de Dossiês de Heróis — Passagem 008](./RELATORIO-HERO-DOSSIERS-008.md): revisão de Dick Grayson, Kate Kane e Hank McCoy, sem novas pontuações.
