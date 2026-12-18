@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import { dimensions, questions, originalQuestions, starredQuestions } from "../public/quiz-data.js";
+import { dimensions, questions, originalQuestions, starredQuestions } from "../public/quiz-v2.js";
 import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait, selectFairTopN, topNInclusionProbability } from "../public/narrative-matching.js";
 
 const RUNS = Math.max(1000, Math.min(100000, Number(process.env.SIM_RUNS || 10000)));
@@ -73,14 +73,24 @@ function createLatent(mode, run, random) {
 }
 
 const profileData = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
-if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 400) {
-  throw new Error("O dataset precisa conter exatamente os 400 dossiês esperados.");
+const eligibility = JSON.parse(await readFile(new URL("../research/hero-eligibility-snapshot-001.json", import.meta.url), "utf8"));
+const eligibleIds = new Set(eligibility.heroProfileIds.map(String));
+if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 138) {
+  throw new Error("O catálogo narrativo precisa conter exatamente os 138 perfis atuais.");
 }
-if (originalQuestions.length !== 50 || starredQuestions.length !== 40 || questions.length !== 90) {
-  throw new Error("O quiz precisa conter 50 perguntas originais + 40 especiais = 90.");
+if (eligibility.catalogProfileCount !== profileData.profiles.length || eligibility.eligibleHeroCount !== eligibleIds.size) {
+  throw new Error("O snapshot de elegibilidade não corresponde ao catálogo.");
 }
-const characters = profileData.profiles.map(profile => buildNarrativeProfile(profile));
-if (characters.length !== 400) throw new Error("O ranking deve receber todos os 400 personagens.");
+if (originalQuestions.length !== 22 || starredQuestions.length !== 8 || questions.length !== 30) {
+  throw new Error("O quiz precisa conter exatamente 22 perguntas originais + 8 especiais = 30.");
+}
+const characters = profileData.profiles
+  .filter(profile => eligibleIds.has(String(profile.apiId)))
+  .map(profile => buildNarrativeProfile(profile));
+if (characters.length !== 102) throw new Error(`O ranking deve receber os 102 heróis elegíveis, não ${characters.length}.`);
+if (characters.some(profile => profile.validDimensionCount !== 8)) {
+  throw new Error("Todos os heróis elegíveis precisam ter as oito dimensões utilizáveis.");
+}
 
 const targetIds = [...new Set(starredQuestions.flatMap(question => question.targetProfiles || []))];
 const ordinaryStarred = starredQuestions.filter(question => !question.targetProfiles);
@@ -184,8 +194,8 @@ const scenarios = [
   ["human-trend", 20261219],
   ["personality-coherent", 20261220]
 ];
-console.log("Simulação offline de robustez do WHO ARE YOU? — 400 perfis / 90 perguntas.");
-console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 400).toLocaleString("pt-BR")}`);
+console.log("Simulação offline de robustez do WHO ARE YOU? — 102 heróis / 30 perguntas.");
+console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 102).toLocaleString("pt-BR")}`);
 console.log("Cenários: escolha uniforme; tendências humanas moderadas; respostas coerentes com arquétipos de personalidade.");
 for (const [mode, seed] of scenarios) {
   const result = runScenario(mode, seed);
