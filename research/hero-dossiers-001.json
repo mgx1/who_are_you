@@ -64,6 +64,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass6": {
+        "reviewed": true,
+        "decision": "no-score-continuity-caveat",
+        "sources": [
+          "https://share.marvel.com/comics/discover/188/ultron-the-living-automaton",
+          "https://share.marvel.com/comics/discover/757/shocker"
+        ],
+        "note": "A Marvel lista Avengers #161 como fase em que Hank Pym age de modo errático, gerando preocupação em Janet, e Avengers #228 como ocasião em que o público aguarda seu julgamento. Isso é evidência de uma crise específica, não um retrato estável da personalidade. Como Hank também aparece sob identidades distintas (Ant-Man, Giant-Man, Yellowjacket), fixar recorte narrativo antes de qualquer nota. Manter null."
       }
     },
     {
@@ -108,6 +117,17 @@
         "reviewed": true,
         "decision": "revised",
         "note": "Duas sugestões retiradas por inferência baseada no papel de rei e ponte entre reinos."
+      },
+      "researchPass6": {
+        "reviewed": true,
+        "decision": "no-score-specific-dilemma-identified",
+        "sources": [
+          "https://www.dc.com/comics/dc-universe-rebirth-2016/aquaman-rebirth-1",
+          "https://www.dc.com/comics/aquaman-2011/aquaman-25",
+          "https://www.dc.com/comics/aquaman-2016/aquaman-24",
+          "https://www.dc.com/comics/aquamen-2022/aquamen-1"
+        ],
+        "note": "As sinopses oficiais documentam Arthur tentando integrar Atlântida à comunidade global, enfrentando a responsabilidade do trono, perdendo a coroa após conflito com seu povo e guardando segredos que ameaçam alianças. São dilemas concretos de liderança e confiança, mas as sinopses não permitem concluir uma dimensão psicológica estável nem calibrar uma nota. Manter null."
       }
     },
     {
@@ -125,6 +145,12 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass6": {
+        "reviewed": true,
+        "decision": "no-score-no-primary-narrative-evidence",
+        "sources": [],
+        "note": "Não foi localizada nesta passagem uma fonte editorial oficial suficientemente específica para Warren Worthington III/Archangel que descreva decisões e consequências comportamentais na continuidade principal. Não usar a transformação em Archangel ou a associação com Apocalypse como atalho para ambição, controle ou justiça. Manter null."
       }
     },
     {
@@ -439,6 +465,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass6": {
+        "reviewed": true,
+        "decision": "no-score-contextual-motivation",
+        "sources": [
+          "https://share.marvel.com/comics/discover/2520/marvel-cosmic-invasion"
+        ],
+        "note": "A Marvel descreve Beta Ray Bill cansado de viver à sombra de Thor e partindo em busca de uma nova arma e destino após perder Stormbreaker. Isso aponta um conflito de identidade e autonomia em um arco específico, mas não basta para afirmar ambição ou independência como traços estáveis. Manter null."
       }
     },
     {
@@ -481,6 +515,12 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass6": {
+        "reviewed": true,
+        "decision": "no-score-insufficient-behavioral-evidence",
+        "sources": [],
+        "note": "Nesta passagem não foi localizada fonte editorial oficial específica com escolhas comportamentais suficientes de Black Bolt. Não inferir controle, coragem ou justiça a partir do poder destrutivo da voz, do silêncio ou da posição de rei. Manter null."
       }
     },
     {
