@@ -102,7 +102,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 </div>
 <script type="module">
 import { dimensions, questions } from "/quiz-data.js";
-import { MIN_COMMON_DIMENSIONS, buildNarrativeProfile, rankNarrativeProfiles } from "/narrative-matching.js";
+import { buildNarrativeProfile, rankNarrativeProfiles } from "/narrative-matching.js";
 
 let characters=[];
 let narrativeProfileCount=0;
@@ -168,7 +168,7 @@ function calculate(){
  const stats=Object.fromEntries(dimensions.map(d=>{let mean=0,variance=0;questions.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});return [d,{mean,sd:Math.sqrt(variance)||1}];}));
  const zScores=Object.fromEntries(dimensions.map(d=>[d,(raw[d]-stats[d].mean)/(stats[d].sd||1)]));
  const traits=Object.fromEntries(dimensions.map(d=>[d,Math.round(100/(1+Math.exp(-zScores[d])))]));
- const ranked=rankNarrativeProfiles(traits,characters,MIN_COMMON_DIMENSIONS);
+ const ranked=rankNarrativeProfiles(traits,characters);
  if(ranked.length!==characters.length)throw new Error("O ranking não incluiu todos os personagens do catálogo.");
  const top=ranked[0],pct=Math.round(top.score);
  const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:traits[d],meaning:traitMeaning[d][traits[d]>=60?"high":"low"],evidence:evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
