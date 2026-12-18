@@ -61,3 +61,13 @@ test("confiança baixa e evidência L3 recebem peso menor que L1", () => {
   });
   assert.ok(high.dimensions.estrategia.weight > low.dimensions.estrategia.weight);
 });
+
+test("continuidade não delimitada não entra no ranking", () => {
+  const profile = buildNarrativeProfile({
+    apiId: "7", name: "Ambíguo", continuityStatus: "needs-delimitation",
+    sources: ["https://example.com/source"],
+    dimensions: { estrategia: evidence(70), coragem: evidence(75), empatia: evidence(50) }
+  });
+  assert.equal(profile.continuityEligible, false);
+  assert.equal(rankNarrativeProfiles({ estrategia: 70, coragem: 75, empatia: 50 }, [profile]).length, 0);
+});
