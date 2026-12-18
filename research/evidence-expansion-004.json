@@ -1,0 +1,12 @@
+{
+  "schemaVersion":"1.0",
+  "researchBatch":"evidence-expansion-004",
+  "baseFile":"public/character-profiles.json",
+  "reviewedProfiles":[
+    {"apiId":38,"name":"Aquaman","addedTrait":"independencia","value":76,"knownDimensions":3,"eligible":false,"source":"https://www.dc.com/blog/2017/01/13/three-reasons-why-you-really-need-to-be-reading-aquaman","rationale":"Mantém a busca por paz entre Atlantis e a superfície apesar da pressão de grupos favoráveis à guerra; leitura circunscrita ao arco Aquaman (2016)."},
+    {"apiId":194,"name":"Cyborg (Victor Stone)","addedTrait":"coragem","value":82,"knownDimensions":3,"eligible":false,"source":"https://www.dc.com/characters/cyborg","rationale":"A DC afirma que Victor deixa as dificuldades internas de lado para salvar vidas inocentes e proteger a Terra."}
+  ],
+  "recheckedWithoutNewScores":["Animal Man","Astro Boy","Bane","Black Panther (T’Challa)","Black Widow (Natasha Romanoff)","Blink (Clarice Ferguson)","Blue Beetle III (Jaime Reyes)","Brainiac (Vril Dox)","Bumblebee (Karen Beecher-Duncan)","Captain Cold (Leonard Snart)","Captain Marvel / Shazam (Billy Batson)","Captain Marvel (Carol Danvers)","Catwoman (Selina Kyle)","Crystal (Crystalia Amaquelin)","Daredevil (Matt Murdock)","Darkseid (Uxas)","Deadman (Boston Brand)","Deadshot (Floyd Lawton)","Domino (Neena Thurman)","Flash (Jay Garrick)"],
+  "totals":{"reviewedInThisBatch":20,"newDimensions":2,"profilesWithAnyNarrativeScores":56,"eligibleProfiles":17,"profilesWithoutNarrativeScores":507,"catalogRecords":563},
+  "methodNote":"Não foram usados powerstats, alinhamento, profissão ou filiação como substitutos de evidência psicológica. Notas são interpretações editoriais provisórias."
+}
