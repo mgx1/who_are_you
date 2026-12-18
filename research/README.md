@@ -8,6 +8,11 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - [Lote 005 — dados](./evidence-expansion-005.json) · [relatório](./evidence-expansion-005.md)
 - [Lote 006 — dados](./evidence-expansion-006.json) · [relatório](./evidence-expansion-006.md)
 
+## Novo método híbrido — piloto
+- [Dados do piloto com 20 personagens](./pilot-hybrid-001.json)
+- [Relatório do piloto](./RELATORIO-PILOTO-HIBRIDO-001.md)
+- [Método híbrido de perfis](./METODO-HIBRIDO-PERFIS.md)
+
 ## Cobertura acumulada registrada
 - Catálogo: 563 registros.
 - Perfis com alguma pontuação narrativa: 56.
@@ -15,4 +20,4 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - Perfis pontuados abaixo do limiar: 39.
 - Sem perfil narrativo: 507.
 
-Os patches são incrementais e ainda precisam ser integrados e validados no banco principal antes de qualquer deploy. Não fazer merge automático nem deploy sem autorização.
+O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
