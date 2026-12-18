@@ -108,7 +108,7 @@ import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait, s
 let characters=[];
 let narrativeProfileCount=0;
 let catalogLoaded=false;
-let current=0,answers=Array(questions.length).fill(null),lastResult=null;
+let current=0,answers=Array(questions.length).fill(null),lastResult=null,advanceTimer=null;
 
 function statValue(stats,key){const raw=stats?.[key];if(raw===null||raw===undefined||raw===""||raw==="null")return null;const n=Number(raw);return Number.isFinite(n)?Math.max(0,Math.min(100,n)):null;}
 function average(values){return values.length?values.reduce((a,b)=>a+b,0)/values.length:50;}
@@ -156,7 +156,7 @@ function renderQuestion(){
  $("qnum").textContent=q.star?"★ PERGUNTA ESPECIAL":"DOSSIÊ";$("qnum").classList.toggle("starred",Boolean(q.star));$("prompt").textContent=q.q;
  $("progress").style.width=`${current/questions.length*100}%`;
  $("answers").innerHTML="";
- q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{if(answers[current]!==null)return;answers[current]=i;renderQuestion();const answeredAt=current;window.setTimeout(()=>{if(current!==answeredAt)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();},140);};$("answers").appendChild(b);});
+ q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{window.clearTimeout(advanceTimer);answers[current]=i;renderQuestion();const answeredAt=current;advanceTimer=window.setTimeout(()=>{if(current!==answeredAt)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();},140);};$("answers").appendChild(b);});
  $("back").style.visibility=current===0?"hidden":"visible";
  $("next").disabled=answers[current]===null;$("next").textContent=current===questions.length-1?"REVELAR RESULTADO →":"PRÓXIMA →";
  $("progress").style.width=`${(current+(answers[current]!==null?1:0))/questions.length*100}%`;
@@ -287,7 +287,7 @@ function showResult(){
 }
 $("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert("Não foi possível carregar o catálogo completo de personagens. Verifique a conexão e tente novamente.");return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
 $("next").onclick=()=>{};
-$("back").onclick=()=>{if(current>0){current--;renderQuestion();}};
+$("back").onclick=()=>{window.clearTimeout(advanceTimer);if(current>0){current--;renderQuestion();}};
 $("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
 $("share").onclick=async()=>{const text=`Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}% de afinidade estimada; ${lastResult.top.coverage}/8 dimensões comparadas) — ${lastResult.top.universe}. Minhas maiores afinidades: ${lastResult.userTraits.slice(0,3).map(t=>t.label).join(", ")}. Qual personagem combina com você?`;try{if(navigator.share)await navigator.share({title:"WHO ARE YOU?",text});else{await navigator.clipboard.writeText(text);$("share").textContent="COPIADO!";}}catch(e){}};
 </script>
