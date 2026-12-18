@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "pilot": "narrative-profile-hybrid-continuous-004",
-  "status": "research-only-rapid-pass-not-integrated",
+  "status": "detailed-pass-complete; research batch remains unscored pending issue/episode-level validation and joint methodological decisions",
   "batchSize": 50,
   "catalog": {
     "source": "akabab/superhero-api@0.3.0/api/all.json",
@@ -1693,6 +1693,21 @@
         "narrativeEvidence": "ABC's official synopsis establishes that Jim takes the family on a trip to strengthen family bonds, and that the resulting plane crash and new abilities affect family dynamics. This provides a starting point for examining family motivation, but it does not give enough detail about Jim's individual decisions after the accident.",
         "openQuestions": "Review the series episodes, particularly Jim's work/family conflict and decisions as a newly powered parent. Avoid using his police-related job or super-strength as personality evidence.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "ABC's series synopsis establishes Jim's decision to take his family on a trip to strengthen family bonds; it does not document his subsequent choices in enough detail.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "empatia"
+            ],
+            "caution": "Family motivation in a series synopsis is only a lead, not proof of stable traits."
+          }
+        ],
+        "decision": "No score. Review episodes for concrete decisions balancing family safety, work, and responsibility after the accident."
       }
     },
     {
@@ -1733,6 +1748,22 @@
         "narrativeEvidence": "The official series synopsis establishes JJ as one of the two teenage children in the Powell family and frames the family's new abilities as a test of whether they come closer together or further apart. The available official summaries do not describe JJ's choices in enough detail to support personality scores.",
         "openQuestions": "Review episodes showing how JJ handles school, family expectations, secrecy, and his abilities. Keep all scores null until the actions themselves are sourced.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "The official series synopsis identifies JJ as a teenage member of the Powell family and frames the new abilities as a test of family cohesion, but does not describe his own choices.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "controle",
+              "lealdade"
+            ],
+            "caution": "Do not transfer Jim's motives to JJ or infer traits from his abilities."
+          }
+        ],
+        "decision": "No score. Needs episode-level review of school, secrecy, family relationships, and decisions."
       }
     },
     {
@@ -1769,6 +1800,11 @@
         "narrativeEvidence": "The search surfaced only a fan-maintained reference describing Wraith's participation in Team X and Weapon X. These affiliations are not evidence of loyalty, strategy, or control, and no primary narrative source was retrieved.",
         "openQuestions": "Retrieve Wolverine vol. 2 #60 onward and Weapon X stories; examine his specific choices regarding teammates and the program. Keep all dimensions null.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. The available material remains secondary and does not verify concrete choices by John Wraith/Kestrel. Retrieve primary Wolverine and Weapon X issues; keep all dimensions null."
       }
     },
     {
@@ -1800,6 +1836,11 @@
         "narrativeEvidence": "No sufficiently reliable official or detailed source for Helen Takahama was retrieved in this pass. Team affiliations alone cannot establish personality traits.",
         "openQuestions": "Retrieve Thunderbolts (1997) and later Young Allies/Redeemers appearances; inspect her decisions, loyalties, and response to loss before scoring.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. No reliable issue-level narrative evidence located for Helen Takahama/Jolt. Team membership is not evidence of loyalty or courage."
       }
     },
     {
@@ -1836,6 +1877,22 @@
         "narrativeEvidence": "Marvel's official X-Men '97 profile describes Jubilee as initially rebellious and immature, later maturing through her place in the X-Men, treating the team as the family she lacked, and protecting children during a cave-in. It also records her resisting exclusion from adult operations and preventing Apocalypse from using her as a host. These are concrete leads for loyalty, courage, and growth, but are limited to X-Men '97.",
         "openQuestions": "Do not transfer this adaptation's characterization to Earth-616 without checking. Decide whether this entry should be comics Jubilee or X-Men '97 Jubilee; until then, no final score.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-continuity-pending",
+        "items": [
+          {
+            "claim": "Marvel's official X-Men '97 roleplaying profile describes Jubilee's growth from rebellious outsider to someone who treats the X-Men as family, protects children during a cave-in, and resists being excluded from missions.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "coragem",
+              "independencia"
+            ],
+            "caution": "This evidence belongs to the X-Men '97 adaptation only; it cannot be assigned to Earth-616 comics Jubilee without a continuity decision."
+          }
+        ],
+        "decision": "No score. Decide whether the catalog entry means Earth-616 Jubilee or X-Men '97 Jubilee, then review the matching scenes/issues."
       }
     },
     {
@@ -1881,6 +1938,22 @@
         "narrativeEvidence": "2000 AD's profile frames Dredd as a lawman empowered to act as judge, jury, and executioner, with a preference for solitary patrols but occasional partnerships. The publisher's primer situates him in a dystopian police state and emphasizes the extreme powers of Judges. This is useful context but not enough to equate obedience to law with justice or cruelty with lack of empathy; specific stories are essential.",
         "openQuestions": "Read America, The Apocalypse War, Letter from a Democrat, and key stories that challenge Dredd's view of the system. Do not treat his job or slogan as a trait score.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-context",
+        "items": [
+          {
+            "claim": "The official 2000 AD profile frames Dredd as an enforcement figure with broad judicial powers and a preference for solitary patrols; the story America explicitly challenges the justice system and citizens' powerlessness.",
+            "level": "L2",
+            "dimensions": [
+              "justica",
+              "controle",
+              "independencia"
+            ],
+            "caution": "The institutional role is not a personality score. America centers America Jara and the system's consequences; do not attribute its critique automatically to Dredd."
+          }
+        ],
+        "decision": "No score. Review America, The Apocalypse War, Letter from a Democrat, and Cadet at story level to identify Dredd's own choices and any change in judgment."
       }
     },
     {
@@ -1912,6 +1985,11 @@
         "narrativeEvidence": "The official-source search did not surface a sufficiently detailed Marvel profile or story synopsis for Cain Marko in this pass. Origin labels, power descriptions, and reputation are insufficient for psychological scoring.",
         "openQuestions": "Review X-Men stories, Uncanny X-Men, Juggernaut solo material, and the redemption/heroic periods; examine changes in his relationship with Charles Xavier and allies. Keep all scores null.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. No sufficiently specific primary narrative evidence retrieved for Cain Marko. Review stories depicting his relationship with Charles Xavier, alliances, and redemption; distinguish Earth-616 from adaptations."
       }
     },
     {
@@ -1948,6 +2026,11 @@
         "narrativeEvidence": "A secondary profile identifies Junkpile as an X-Men 2099 character who turns against former teammates and helps arrange an assassination attempt against their leader. This is a useful lead for betrayal and conflict, but the source is not primary and does not establish the motivations or broader pattern.",
         "openQuestions": "Verify the character in X-Men 2099 #1 and subsequent issues, including the exact issue of the betrayal and his motives. No scores until confirmed.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient-identity",
+        "items": [],
+        "decision": "No score. Identity and betrayal claims remain based on a secondary source. Verify Junkpile's identity and motives in X-Men 2099 issues before assigning any dimension."
       }
     },
     {
@@ -1988,6 +2071,22 @@
         "narrativeEvidence": "The available New Warriors history describes Vance's abusive childhood, his father's death after Vance retaliates with his powers, his imprisonment, release for good behavior, and later adoption of the Justice identity and leadership roles. This provides substantial leads for accountability, remorse, independence, and change, but the specific issues should be checked before scoring.",
         "openQuestions": "Review New Warriors #s around the father’s death, trial/imprisonment, and later Justice leadership. Avoid reducing the character to a single violent event or the codename 'Justice'.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "A detailed New Warriors history records Vance retaliating against his abusive father, causing his death, being prosecuted and imprisoned, then later adopting the Justice identity after release for good behavior and returning to hero work.",
+            "level": "L2",
+            "dimensions": [
+              "controle",
+              "justica",
+              "independencia"
+            ],
+            "caution": "The account is secondary. The killing, accountability, remorse, and later conduct must be checked against the original issues; one event cannot define the whole profile."
+          }
+        ],
+        "decision": "No score. Strong candidate for issue-level review of the incident, trial, imprisonment, and later leadership; avoid reducing Vance to either the act or the codename."
       }
     },
     {
@@ -2028,6 +2127,18 @@
         "narrativeEvidence": "Marvel's official timeline explicitly notes countless Kang variations and traces identities including Rama-Tut, Kang, Scarlet Centurion, and the time-divergent duplicates central to Avengers stories. This confirms the continuity issue but does not support one unified personality profile across all variants.",
         "openQuestions": "Keep this as a flagged methodological case. Do not consolidate Iron Lad, Immortus, Rama-Tut, Victor Timely, and other variants into one score without a jointly agreed rule.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-continuity-pending",
+        "items": [
+          {
+            "claim": "Marvel's official timeline describes numerous Kang variants and temporal identities, including Rama-Tut, Kang, and divergent counterparts.",
+            "level": "L2",
+            "dimensions": [],
+            "caution": "This confirms an identity/continuity problem, not a unified personality."
+          }
+        ],
+        "decision": "Flag for joint methodological decision. Do not merge Iron Lad, Immortus, Rama-Tut, Victor Timely, and other counterparts into one score."
       }
     },
     {
@@ -2081,6 +2192,23 @@
         "narrativeEvidence": "StarTrek.com discusses Janeway's decision to destroy the Caretaker array, knowingly sacrificing the crew's quickest route home to protect the Ocampa, and her difficult compromise in the Doctor's 'Latent Image' case. The source frames her as a leader responsible for choices with no easy answers. These are strong leads for justice, responsibility, and control, but must be checked against the episodes and competing interpretations.",
         "openQuestions": "Review Caretaker, Latent Image, Tuvix, Year of Hell, and Endgame. Assess whether her decisions are consistent across circumstances; do not infer strategy from rank.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "StarTrek.com retrospectives describe Janeway's decision to destroy the Caretaker array, sacrificing the crew's fastest route home to protect the Ocampa, and discuss difficult ethical choices in 'Latent Image'.",
+            "level": "L2",
+            "dimensions": [
+              "justica",
+              "empatia",
+              "controle",
+              "estrategia"
+            ],
+            "caution": "Editorial summaries identify dilemmas but do not fully establish the episode context, alternatives, or consistency across her career."
+          }
+        ],
+        "decision": "No score. Review Caretaker, Latent Image, Tuvix, Year of Hell, and Endgame directly; distinguish original Janeway from holographic copies."
       }
     },
     {
@@ -2121,6 +2249,22 @@
         "narrativeEvidence": "Scholastic's synopsis states that Katniss volunteers in place of her younger sister and must make choices weighing survival against humanity and life against love. This is direct evidence of protective action and moral conflict, but a synopsis does not show how consistently those motives govern her decisions across the trilogy.",
         "openQuestions": "Read all three original novels; compare choices in the arena, rebellion, and aftermath. Keep the films separate and do not equate the Mockingjay symbol or public leadership with ambition.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "Scholastic's official synopsis states that Katniss volunteers in place of her younger sister and faces choices weighing survival against humanity and life against love.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "empatia",
+              "coragem"
+            ],
+            "caution": "The synopsis supports a specific protective action but not a stable pattern across the trilogy."
+          }
+        ],
+        "decision": "No score. Read the three novels as baseline and keep film adaptations separate; examine the arena, rebellion, and aftermath."
       }
     },
     {
@@ -2152,6 +2296,18 @@
         "narrativeEvidence": "The search did not surface an official Ben 10 source with enough narrative detail to validate this character's identity and choices. The name 'Kevin 11' spans different versions and stages, so no trait evidence is carried forward.",
         "openQuestions": "Confirm which Kevin Levin iteration the catalog ID intends (original series, Alien Force/Ultimate Alien, Omniverse, reboot). Keep scores null until the version is fixed.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-continuity-pending",
+        "items": [
+          {
+            "claim": "Cartoon Network's official Kevin 11 video identifies the original-series premise: Kevin takes a collectible and Ben must recover it while confronting Kevin's additional alien form.",
+            "level": "L2",
+            "dimensions": [],
+            "caution": "The source establishes an episode premise, not a stable character profile; the catalog's publisher metadata is erroneous and Kevin's later incarnations differ."
+          }
+        ],
+        "decision": "No score. Confirm which Kevin Levin iteration the catalog intends (original series, Alien Force/Ultimate Alien, Omniverse, or reboot)."
       }
     },
     {
@@ -2192,6 +2348,22 @@
         "narrativeEvidence": "Image's official synopsis describes Dave as an ordinary teenager who chooses to put on a costume and patrol the streets to protect the innocent, then discovers the danger is far more real than fiction. This is a clear initial choice to act, but the narrative also interrogates the gap between idealized heroism and consequences; a single origin synopsis is insufficient for numerical scores.",
         "openQuestions": "Read Kick-Ass: The Dave Lizewski Years, especially his decisions after real injuries and threats. Separate Dave from later people who take the Kick-Ass identity.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "Image Comics' official compendium synopsis says Dave Lizewski chooses to don a costume and patrol the city to protect the innocent, then discovers the danger is real.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "justica",
+              "independencia"
+            ],
+            "caution": "An origin synopsis establishes an initial choice but does not resolve the later consequences, motives, or consistency."
+          }
+        ],
+        "decision": "No score. Review the Dave Lizewski Years and separate Dave from later holders of the Kick-Ass identity."
       }
     },
     {
@@ -2237,6 +2409,21 @@
         "narrativeEvidence": "DC identifies Wallace as the latest Kid Flash and describes his complicated family/timeline history, his early behavioral problems, and Barry's effort to mentor him. The official profile says the mantle makes him question himself. This provides leads for identity development and independence, but no specific sustained choices sufficient for scoring were retrieved.",
         "openQuestions": "Read Wallace's Rebirth-era Flash and Teen Titans appearances. Keep him separate from Wally West and Bart Allen, and do not infer courage from speed.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-context",
+        "items": [
+          {
+            "claim": "DC's official profile identifies Wallace West as the modern Kid Flash and says he struggles with the responsibility of the mantle; DC's editorial history describes his troubled early behavior and Barry's mentorship.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "controle"
+            ],
+            "caution": "Character framing and mentorship are leads, not evidence of a stable score. Keep Wallace distinct from Wally West and Bart Allen."
+          }
+        ],
+        "decision": "No score. Review Wallace's Rebirth-era Flash and Teen Titans stories; do not infer courage from speed or mantle."
       }
     },
     {
@@ -2278,6 +2465,21 @@
         "narrativeEvidence": "DC's profile describes Waylon's abusive upbringing, public humiliation as a sideshow attraction, and subsequent movement into a life of crime. This provides context for alienation and adaptation, but it does not establish that his later behavior is inevitable or that all versions share the same motives.",
         "openQuestions": "Review stories in which Waylon forms relationships or protects others, including Suicide Squad and Batman arcs. Distinguish survival responses from stable empathy or justice.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-context",
+        "items": [
+          {
+            "claim": "DC's official profile describes Waylon Jones's abusive upbringing, public humiliation as a sideshow attraction, and later move into crime.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "controle"
+            ],
+            "caution": "Biographical context does not determine his motives or later empathy; avoid treating appearance or criminal role as personality."
+          }
+        ],
+        "decision": "No score. Review stories where Waylon forms relationships or protects others, and distinguish survival responses from stable traits."
       }
     },
     {
@@ -2323,6 +2525,22 @@
         "narrativeEvidence": "DC's official profile confirms that Caitlin Snow is the third and current Killer Frost in the comics and describes her shift from inherited villainous legacy toward a desire to be more than that legacy. It also notes her rescue of Martin Stein and Steve Trevor after gaining her powers. This gives a clear redemption arc lead, but specific decisions and the extent of her agency require issue-level review.",
         "openQuestions": "Fix Caitlin Snow only; do not combine Crystal Frost or Louise Lincoln. Review her origin and Justice League of America / Suicide Squad stories, including how she chooses between self-preservation and helping others.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "DC confirms Caitlin Snow is the third Killer Frost and says she used her new abilities to help Martin Stein and Steve Trevor rescue the Justice League, later seeking to be more than the villainous legacy she inherited.",
+            "level": "L2",
+            "dimensions": [
+              "empatia",
+              "independencia",
+              "justica"
+            ],
+            "caution": "This is Caitlin-specific editorial framing; do not merge Crystal Frost or Louise Lincoln. Validate the rescue and later choices in the relevant issues."
+          }
+        ],
+        "decision": "No score. Lock Caitlin Snow only if this is the intended catalog identity, then review her origin and Justice League of America/Suicide Squad appearances."
       }
     },
     {
@@ -2364,6 +2582,20 @@
         "narrativeEvidence": "DC's profile describes Kilowog as the Corps' drill sergeant and trainer, a scientist from the destroyed planet Bolovax Vik, and a gruff but beloved member of the Corps. This is explicit editorial characterization but relies heavily on role and demeanor; it does not yet establish his personal decisions across contexts.",
         "openQuestions": "Review Green Lantern Corps stories about Bolovax Vik, his trainees, and his relationships with fellow Lanterns. Do not infer strategy from training expertise or loyalty from team membership.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "DC's 2026 editorial profile describes Kilowog as a Green Lantern Corps trainer, a scientist from destroyed Bolovax Vik, and a gruff but beloved member of the Corps.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade"
+            ],
+            "caution": "Role and demeanor are not evidence of strategy, empathy, or loyalty; no specific personal decision is given."
+          }
+        ],
+        "decision": "No score. Review stories about Bolovax Vik, his trainees, and relationships with fellow Lanterns."
       }
     },
     {
@@ -2395,6 +2627,11 @@
         "narrativeEvidence": "No authoritative source with a sufficiently precise narrative account for the catalog's intended Kong version was retrieved. The character is largely nonverbal and changes significantly between adaptations, so the continuity must be fixed before attempting personality interpretation.",
         "openQuestions": "Ask/decide whether the profile should represent the 1933 film, Peter Jackson's 2005 film, MonsterVerse, or another version. Do not merge them.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-continuity-pending",
+        "items": [],
+        "decision": "No score. Exact version remains unresolved (1933 original, 1976/2005 remakes, MonsterVerse, or another version). King Kong is largely nonverbal and adaptation-specific; decide the continuity before interpretation."
       }
     },
     {
@@ -2440,9 +2677,24 @@
         "narrativeEvidence": "DC describes Nanaue as the son of a shark deity, initially feared in Hawaiian waters, and notes that time with the Suicide Squad changed his direction toward maritime crime and later ambitions in Atlantis's underworld. This is a useful lead for changing goals and group influence, but does not establish the content of his motives or a stable pattern of loyalty.",
         "openQuestions": "Review Superboy, Secret Six, Suicide Squad, and Aquaman stories to distinguish animal appetite, coercion, and deliberate choices. Do not use the shark identity or strength as psychological evidence.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "DC's official profile identifies Nanaue and summarizes his changing affiliations and direction toward the criminal underworld, but does not supply enough specific choices or motives to assess stable traits.",
+            "level": "L2",
+            "dimensions": [
+              "ambicao",
+              "lealdade"
+            ],
+            "caution": "Do not infer traits from shark identity, appetite, strength, or team membership; separate comics from film/animation."
+          }
+        ],
+        "decision": "No score. Review Superboy, Secret Six, Suicide Squad, and Aquaman stories to distinguish coercion, instinct, and deliberate choices."
       }
     }
   ],
   "mediumPassStatus": "50 of 50 received an initial medium-pass source review; some profiles remain evidence-limited or continuity-pending",
-  "detailedPassStatus": "first 30 examined; partial editorial/action evidence for Impulse, Indiana Jones, Kirk, Jar Jar Binks, and Jessica Cruz; several cases remain continuity-, agency-, or evidence-limited; no numeric scores assigned"
+  "detailedPassStatus": "50 of 50 examined in the detailed pass; partial narrative/editorial evidence recorded for selected profiles, with continuity-, identity-, agency-, and evidence-limited cases explicitly flagged; no numeric scores assigned."
 }
