@@ -182,7 +182,21 @@ function deriveTraits(questionSet){
 function deriveFocusedTraits(){
  const traits={};
  for(const dimension of dimensions){
-  const set=starredQuestions.filter(q=>q.focus===dimension);
+  const set=starredQuestions.filter(q=>q.focus===dimension&&!q.targetProfiles);
+  const raw=set.reduce((sum,q)=>{const idx=answers[questions.indexOf(q)];return sum+(idx===null||idx===undefined?0:Number(q.a[idx][1][dimension]||0));},0);
+  let mean=0,variance=0;
+  for(const q of set){const values=q.a.map(a=>Number(a[1][dimension]||0));const m=average(values);mean+=m;variance+=average(values.map(v=>(v-m)**2));}
+  const z=(raw-mean)/(Math.sqrt(variance)||1);
+  traits[dimension]=Math.round(100/(1+Math.exp(-z)));
+ }
+ return traits;
+}
+function deriveCharacterFocusedTraits(profileId){
+ const traits=deriveFocusedTraits();
+ const focused=starredQuestions.filter(q=>Array.isArray(q.targetProfiles)&&q.targetProfiles.includes(String(profileId)));
+ const focusGroups=[...new Set(focused.map(q=>q.focus))];
+ for(const dimension of focusGroups){
+  const set=focused.filter(q=>q.focus===dimension);
   const raw=set.reduce((sum,q)=>{const idx=answers[questions.indexOf(q)];return sum+(idx===null||idx===undefined?0:Number(q.a[idx][1][dimension]||0));},0);
   let mean=0,variance=0;
   for(const q of set){const values=q.a.map(a=>Number(a[1][dimension]||0));const m=average(values);mean+=m;variance+=average(values.map(v=>(v-m)**2));}
@@ -195,7 +209,9 @@ function calculate(){
  if(!catalogLoaded||characters.length<3)throw new Error("Não há perfis narrativos suficientes para comparar.");
  const standard=deriveTraits(originalQuestions);
  const targeted=deriveFocusedTraits();
- const ranked=rankNarrativeProfiles(standard.traits,characters,{partialUserTraits:targeted});
+ const targetedProfileIds=[...new Set(starredQuestions.flatMap(q=>q.targetProfiles||[]))];
+ const partialUserTraitsByProfile=Object.fromEntries(targetedProfileIds.map(id=>[id,deriveCharacterFocusedTraits(id)]));
+ const ranked=rankNarrativeProfiles(standard.traits,characters,{partialUserTraits:targeted,partialUserTraitsByProfile});
  if(ranked.length!==characters.length)throw new Error("O ranking não incluiu todos os personagens do catálogo.");
  const top=ranked[0],pct=Math.round(top.score);
  const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:standard.traits[d],meaning:traitMeaning[d][standard.traits[d]>=60?"high":"low"],evidence:standard.evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
