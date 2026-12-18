@@ -122,7 +122,7 @@ test("cobertura parcial continua competitiva sem receber a mesma confiança de u
   assert.ok(ranked.find(item => item.apiId === "11").score > partialResult.score);
 });
 
-test("empate de afinidade usa evidência disponível apenas como desempate", () => {
+test("empate numérico favorece maior cobertura antes da confiança média", () => {
   const three = buildNarrativeProfile({
     apiId: "14", name: "A - três dimensões", sources: ["https://example.com/source"],
     dimensions: { estrategia: evidence(60), coragem: evidence(60), empatia: evidence(60) }
