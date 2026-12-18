@@ -67,7 +67,10 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
   const dimensionCount = Math.max(1, Object.keys(userTraits || {}).length || PROFILE_DIMENSION_COUNT);
   const scored = profiles.map(profile => {
     const isPartial = Object.keys(profile.dimensions || {}).length < dimensionCount;
-    const comparisonTraits = isPartial && options.partialUserTraits ? options.partialUserTraits : userTraits;
+    const profileSpecificTraits = options.partialUserTraitsByProfile?.[String(profile.apiId)];
+    const comparisonTraits = isPartial && profileSpecificTraits
+      ? profileSpecificTraits
+      : isPartial && options.partialUserTraits ? options.partialUserTraits : userTraits;
     const shared = Object.entries(profile.dimensions || {})
       .filter(([key, dimension]) => Number.isFinite(comparisonTraits[key]) && isUsableDimension(dimension, profile.sources || []))
       .map(([key, dimension]) => ({
@@ -90,7 +93,7 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
       : 100 * Math.exp(-0.5 * (weightedMeanAbsoluteGap / 25) ** 2);
     return {
       ...profile,
-      comparisonMode: isPartial && options.partialUserTraits ? "starred-questions" : "original-questions",
+      comparisonMode: isPartial && profileSpecificTraits ? "character-targeted-questions" : isPartial && options.partialUserTraits ? "starred-questions" : "original-questions",
       coverage: shared.length,
       coverageLabel: `${shared.length}/${dimensionCount} dimensões`,
       evidenceConfidence: shared.length ? totalWeight / shared.length : 0,
