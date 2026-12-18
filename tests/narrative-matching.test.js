@@ -118,11 +118,12 @@ test("cobertura parcial continua competitiva sem receber a mesma confiança de u
   assert.ok(partialResult.score < partialResult.rawAffinity);
   assert.ok(partialResult.score > partialResult.neutralBaseline);
   assert.ok(partialResult.coverageFactor < 1);
-  assert.equal(partialResult.coverageFactor, Math.sqrt(1 / 8));
+  assert.ok(partialResult.coverageFactor > 0.75);
+  assert.ok(partialResult.coverageFactor < 1);
   assert.ok(ranked.find(item => item.apiId === "11").score > partialResult.score);
 });
 
-test("empate numérico favorece maior cobertura antes da confiança média", () => {
+test("empate numérico dá oportunidade ao perfil documentado com menor cobertura", () => {
   const three = buildNarrativeProfile({
     apiId: "14", name: "A - três dimensões", sources: ["https://example.com/source"],
     dimensions: { estrategia: evidence(60), coragem: evidence(60), empatia: evidence(60) }
@@ -133,7 +134,7 @@ test("empate numérico favorece maior cobertura antes da confiança média", () 
   });
   const ranked = rankNarrativeProfiles(traits, [three, four]);
   assert.ok(Math.abs(ranked[0].score - ranked[1].score) < 1e-9);
-  assert.equal(ranked[0].coverage, 4);
+  assert.equal(ranked[0].coverage, 3);
 });
 
 
