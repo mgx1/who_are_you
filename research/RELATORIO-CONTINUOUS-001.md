@@ -71,7 +71,7 @@ Foram estruturados 20 dossiês por personagem, com continuidade identificada qua
   - Ressalva: Sem nota nova. Não inferir controle emocional ou coragem de poderes, raiva, transformação ou situações de combate.
 
 ## Integridade e limitações
-1. Os IDs foram conferidos na API bruta da Akabab (731 registros). A inspeção de src/index.js na main mostra que o Worker carrega all.json e devolve o array inteiro, sem filtro ou truncamento: a contagem esperada pelo código atual é 731, não 563. O endpoint de diagnóstico publicado não pôde ser lido diretamente nesta rodada; portanto, 731 é a contagem esperada pelo código-fonte e pelo arquivo upstream, não uma confirmação ao vivo do Worker.
+1. Os IDs foram conferidos na API bruta da Akabab (563 registros). A inspeção de src/index.js na main mostra que o Worker carrega all.json e devolve o array inteiro, sem filtro ou truncamento: a contagem real da API é 563; o maior ID é 731. O endpoint de diagnóstico publicado não pôde ser lido diretamente nesta rodada; portanto, 563 é a contagem esperada pelo código-fonte e pelo arquivo upstream, não uma confirmação ao vivo do Worker.
 2. Não houve sobreposição com os dois pilotos híbridos nem com os arquivos de expansão 003–006 disponíveis nesta branch. Os arquivos nominais dos lotes históricos 001–002 não estavam disponíveis aqui; a deduplicação com eles continua pendente.
 3. Perfis com identidades/continuidades compartilhadas (Hawkgirl, Captain America, Hawkeye, Spider-Man e Hulk) foram mantidos sem nota quando a fonte misturava versões ou não oferecia sinais específicos.
 4. Notas L3 são inferências editoriais controladas e precisam de revisão antes de qualquer integração.
@@ -87,3 +87,8 @@ Foram estruturados 20 dossiês por personagem, com continuidade identificada qua
 
 ## Status de produção
 Pesquisa em branch separada. Não altera `main`, banco de produção, ranking, algoritmo ou Worker; não há merge nem deploy.
+
+
+## Correção de contagem do catálogo
+
+A versão `0.3.0` da API contém **563 registros únicos** e o maior identificador é **731**. O Worker devolve o array integral; não há 731 personagens. A afirmação anterior que confundiu quantidade com maior ID foi corrigida.
