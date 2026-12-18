@@ -23,6 +23,8 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - [Lote contínuo 006 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-006.json) · [relatório](./RELATORIO-CONTINUOUS-006.md)
 - [Lote contínuo 007 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-007.json) · [relatório](./RELATORIO-CONTINUOUS-007.md)
 - [Lote contínuo 008 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-008.json) · [relatório](./RELATORIO-CONTINUOUS-008.md)
+- [Lote contínuo 009 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-009.json) · [relatório](./RELATORIO-CONTINUOUS-009.md)
+- [Lote contínuo 008 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-008.json) · [relatório](./RELATORIO-CONTINUOUS-008.md)
 - [Lote contínuo 007 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-007.json) · [relatório](./RELATORIO-CONTINUOUS-007.md)
 - [Lote contínuo 006 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-006.json) · [relatório](./RELATORIO-CONTINUOUS-006.md)
 
@@ -33,6 +35,6 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - Perfis pontuados abaixo do limiar: 39.
 - Sem perfil narrativo: 507.
 
-O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 concluiu a primeira cobertura provisória (400/400 campos, quatro placeholders). O lote 006 concluiu 50/50 perfis e 400/400 campos numéricos, com três placeholders explícitos. O lote 007 concluiu 50/50 perfis e 400/400 campos numéricos, com cinco placeholders explícitos. O lote 008 também concluiu 50/50 perfis e 400/400 campos numéricos, com quatro placeholders explícitos. Todos os valores permanecem em pesquisa e exigem validação antes de integração.
+O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 concluiu a primeira cobertura provisória (400/400 campos, quatro placeholders). O lote 006 concluiu 50/50 perfis e 400/400 campos numéricos, com três placeholders explícitos. O lote 007 concluiu 50/50 perfis e 400/400 campos numéricos, com cinco placeholders explícitos. O lote 008 concluiu 50/50 perfis e 400/400 campos numéricos, com quatro placeholders explícitos. O lote 009 também concluiu 50/50 perfis e 400/400 campos numéricos, com cinco placeholders explícitos. Todos os valores permanecem em pesquisa e exigem validação antes de integração.
 
 O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
