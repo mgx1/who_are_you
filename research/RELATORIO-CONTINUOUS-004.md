@@ -32,7 +32,7 @@ As referências associadas no JSON servem para identificação, continuidade ou 
 
 ## Atualização da passagem média
 
-Foram examinados os primeiros 20 personagens. O levantamento já identificou fontes editoriais úteis para Hellboy, Huntress, Hope Summers, Impulse, Human Torch, Iron Monger e outros; em diversos casos, porém, as sinopses oficiais ainda não bastam para sustentar notas psicológicas. Os registros do JSON separam evidência narrativa, lacunas e questões de continuidade. Nenhuma nota foi atribuída nesta etapa.
+Os 50 personagens receberam uma primeira revisão de fontes e continuidade. O JSON separa evidência narrativa, lacunas e questões que exigem leitura de histórias específicas. Algumas entradas têm fontes oficiais com evidência editorial mais clara (por exemplo, Huntress, Jessica Cruz, Jar Jar Binks, Janeway, Katniss, Impulse, Jubilee e Kid Flash); outras continuam sem fonte primária suficiente. Nenhuma nota foi atribuída nesta passagem.
 
 ## Próximas passagens
 
