@@ -6,9 +6,10 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "simulate": "node scripts/simulate-catalog.mjs"
+    "simulate": "node scripts/simulate-catalog.mjs",
+    "test": "node --test"
   },
   "devDependencies": {
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.176.0"
   }
 }
