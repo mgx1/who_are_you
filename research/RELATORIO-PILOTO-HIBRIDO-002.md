@@ -5,7 +5,7 @@ Foram estruturados 20 personagens com busca orientada a dossiê, em vez de pesqu
 
 - 16 perfis têm pelo menos uma sugestão de dimensão baseada em evidência recuperada.
 - 4 ficaram sem novas notas por insuficiência de evidência narrativa na pesquisa desta rodada.
-- 38 valores são sugestões preliminares, não integradas ao banco.
+- 39 valores são sugestões preliminares, não integradas ao banco. (Contagem conferida no JSON estruturado.)
 - Evidências classificadas L2/L3; nenhuma nota baseada em powerstats, alinhamento ou profissão.
 
 ## Personagens sem sugestão nova
