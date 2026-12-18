@@ -1,0 +1,1262 @@
+{
+  "schemaVersion": "1.0",
+  "pilot": "narrative-profile-hybrid-continuous-004",
+  "status": "research-only-rapid-pass-not-integrated",
+  "batchSize": 50,
+  "catalog": {
+    "source": "akabab/superhero-api@0.3.0/api/all.json",
+    "records": 563,
+    "uniqueIds": 563
+  },
+  "selection": {
+    "idRange": "greater than 320",
+    "excludedPriorHybridBatches": true,
+    "reason": "Avoid the prior global audit of IDs 1–320 and the 130 previously documented hybrid dossiers."
+  },
+  "method": "Three passes: rapid identity screening, medium narrative evidence review, detailed dimension-by-dimension validation.",
+  "evidenceLevels": {
+    "L1": "Specific narrated action or decision.",
+    "L2": "Explicit editorial characterization with identified continuity.",
+    "L3": "Controlled editorial inference; never used to fill evidence gaps."
+  },
+  "nullPolicy": "null means unknown, not neutral. Do not use powerstats, alignment, profession, powers, reputation, role, or name as psychological proxies.",
+  "profiles": [
+    {
+      "apiId": "321",
+      "name": "Hela",
+      "identity": null,
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery #102",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://latency.marvel.com/comics/discover/499/hela",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "322",
+      "name": "Hellboy",
+      "identity": "Anung Un Rama",
+      "apiPublisher": "Dark Horse Comics",
+      "firstAppearance": "Dime Press #4 (May 1, 1993)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://digital.darkhorse.com/books/42a4e9691e684a5d9c441d449cb604ac/hellboy-universe-essentials-bprd",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        },
+        {
+          "url": "https://images.darkhorse.com/darkhorse/index_images/blog/hellboy_timeline.pdf",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "323",
+      "name": "Hellcat",
+      "identity": "Patricia Walker",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Avengers #144 (February, 1976)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "325",
+      "name": "Hercules",
+      "identity": "Heracles",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "327",
+      "name": "Hit-Girl",
+      "identity": "Mindy McCready",
+      "apiPublisher": "Icon Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "330",
+      "name": "Hope Summers",
+      "identity": "Hope Summers",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "X-Men Vol 2 #205 (2008)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "333",
+      "name": "Human Torch",
+      "identity": "Johnny Storm",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Fantastic Four #1 (1961)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "334",
+      "name": "Huntress",
+      "identity": "Helena Rosa Bertinelli",
+      "apiPublisher": "Batgirl III",
+      "firstAppearance": "Huntress #1 (April 1989)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "O campo publisher da API está incorreto (Batgirl III); identidade é Helena Rosa Bertinelli/Huntress. Não confundir com Helena Wayne.",
+      "sources": [
+        {
+          "url": "https://www.dc.com/characters/huntress",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "335",
+      "name": "Husk",
+      "identity": "Paige Elisabeth Guthrie",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Rom Annual #3 (November, 1984)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "336",
+      "name": "Hybrid",
+      "identity": "Scott Washington",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Venom Along Came A Spider #2 (as Hybrid)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "337",
+      "name": "Hydro-Man",
+      "identity": "Morris Bench",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Amazing Spider-Man #212 (January, 1981)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "338",
+      "name": "Hyperion",
+      "identity": "Mark Milton",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Avengers #85",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "339",
+      "name": "Iceman",
+      "identity": "Bobby Drake",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "X-Men #1",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "340",
+      "name": "Impulse",
+      "identity": "Bartholomew Allen II",
+      "apiPublisher": "Flash IV",
+      "firstAppearance": "Flash Vol 2 #92 (July, 1994)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "A API usa publisher Flash IV; identidade registrada é Bart Allen, também Kid Flash II. Delimitar a versão principal.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "341",
+      "name": "Indiana Jones",
+      "identity": "Indiana Jones",
+      "apiPublisher": "George Lucas",
+      "firstAppearance": "Raiders of the Lost Ark (1981)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "342",
+      "name": "Indigo",
+      "identity": "Iroque",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Green Lantern Vol 4 #25 (January, 2008)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Indigo/Iroque: a continuidade e as fases da personagem precisam ser delimitadas.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "343",
+      "name": "Ink",
+      "identity": "Eric Gitter",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Young X-Men #1 (May, 2008)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "344",
+      "name": "Invisible Woman",
+      "identity": "Susan Storm Richards",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "FANTASTIC FOUR #1",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "345",
+      "name": "Iron Fist",
+      "identity": "Danny Rand",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Marvel Premiere #15 (May 1974)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "A fonte oficial recente encontrada sobre Iron Fist trata Lin Lie/Sword Master; o ID pode corresponder a Danny Rand. Não transferir evidência entre portadores do manto.",
+      "sources": [
+        {
+          "url": "https://cdn.marvel.com/u/prod/marvel/i/pdf/MARVEL_SNAP_x_MMRPG_20260105.pdf",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "347",
+      "name": "Iron Monger",
+      "identity": "Obadiah Stane",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "-",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://share.marvel.com/comics/discover/2505/iron-monger",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "348",
+      "name": "Isis",
+      "identity": "Adrianna Tomaz",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "(as Adrianna) 52 Week Three; (as Isis) 52 Week Twelve",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Isis: a API indica DC Comics, mas há colisão com personagem/robô de outras franquias. Confirmar identidade antes de pontuar.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "350",
+      "name": "Jack of Hearts",
+      "identity": "Jonathan Hart",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Deadly Hands of Kung Fu #22 (March, 1976)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "351",
+      "name": "Jack-Jack",
+      "identity": "Jack-Jack Parr",
+      "apiPublisher": "Dark Horse Comics",
+      "firstAppearance": "The Incredibles (Movie, 2004)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Jack-Jack é de Os Incríveis/Pixar; publisher Dark Horse na API é metadado incorreto.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "352",
+      "name": "James Bond",
+      "identity": "James Bond",
+      "apiPublisher": "Titan Books",
+      "firstAppearance": "Casino Royale, 1953 novel",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "James Bond: várias continuidades literárias, cinematográficas e de jogos; fixar uma antes de pontuar.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "353",
+      "name": "James T. Kirk",
+      "identity": "James T. Kirk",
+      "apiPublisher": "Star Trek",
+      "firstAppearance": "Star Trek S01E01: The Man Trap",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "James T. Kirk: separar a continuidade da série clássica das linhas Kelvin e versões posteriores.",
+      "sources": [
+        {
+          "url": "https://www.startrek.com/en-un/news/star-trek-101-james-kirk",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "354",
+      "name": "Jar Jar Binks",
+      "identity": "Jar Jar Binks",
+      "apiPublisher": "George Lucas",
+      "firstAppearance": "-",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Jar Jar Binks: personagem de Star Wars; não usar alinhamento da API como traço psicológico.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "355",
+      "name": "Jason Bourne",
+      "identity": "Jason Bourne",
+      "apiPublisher": null,
+      "firstAppearance": "-",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Jason Bourne: franquia literária e cinematográfica com diferenças; definir continuidade.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "357",
+      "name": "Jean-Luc Picard",
+      "identity": "Jean-Luc Picard",
+      "apiPublisher": "Star Trek",
+      "firstAppearance": "Star Trek: The Next Generation (1987)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Jean-Luc Picard: série principal e fases posteriores; delimitar período narrativo.",
+      "sources": [
+        {
+          "url": "https://www.startrek.com/series/star-trek-the-next-generation",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        },
+        {
+          "url": "https://www.startrek.com/series/star-trek-picard",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "358",
+      "name": "Jennifer Kale",
+      "identity": "Jennifer Kale",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "(Adventures into) Fear#11 (1972)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "360",
+      "name": "Jessica Cruz",
+      "identity": "Jessica Cruz",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Green Lantern Vol 5 #20 (July, 2013)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://www.dc.com/characters/jessica-cruz",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "364",
+      "name": "Jim Powell",
+      "identity": "Jim Powell",
+      "apiPublisher": "ABC Studios",
+      "firstAppearance": "No Ordinary Family S01E01 (2010)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Jim Powell e 365 JJ Powell são da série No Ordinary Family; avaliar na mesma continuidade televisiva.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "365",
+      "name": "JJ Powell",
+      "identity": "JJ Powell",
+      "apiPublisher": "ABC Studios",
+      "firstAppearance": "No Ordinary Family S01E01 (2010)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "JJ Powell: manter a continuidade No Ordinary Family e distinguir de personagens homônimos.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "369",
+      "name": "John Wraith",
+      "identity": "John Wraith",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Wolverine Vol 2 #60 (September, 1992)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "371",
+      "name": "Jolt",
+      "identity": "Helen Takahama",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Thunderbolts #1 (1997)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "372",
+      "name": "Jubilee",
+      "identity": "Jubilation Lee",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Uncanny X-Men #244 (May, 1989)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "373",
+      "name": "Judge Dredd",
+      "identity": "Joseph Dredd",
+      "apiPublisher": "Rebellion",
+      "firstAppearance": "2000 AD no. 2 (5 March 1977)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Judge Dredd: manter os quadrinhos 2000 AD como continuidade-base; adaptações não serão misturadas.",
+      "sources": [
+        {
+          "url": "https://www.2000ad.org/?choice=dredd&page=profiles&zone=thrill",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "374",
+      "name": "Juggernaut",
+      "identity": "Cain Marko",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "X-Men #12 (July, 1965)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "375",
+      "name": "Junkpile",
+      "identity": null,
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "X-Men 2099 #1 (October, 1993)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "376",
+      "name": "Justice",
+      "identity": "Vance Astrovik",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "Giant-Size Defenders #5 (July, 1975)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "379",
+      "name": "Kang",
+      "identity": "Nathaniel Richards",
+      "apiPublisher": "Iron Lad",
+      "firstAppearance": "(As Rama-Tut) Fantastic Four #19 (1963); (as Kang) Avengers #8 (1964)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Kang/Nathaniel Richards tem múltiplas identidades temporais e variantes; caso de continuidade múltipla para decisão metodológica.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "380",
+      "name": "Kathryn Janeway",
+      "identity": "Kathryn Janeway",
+      "apiPublisher": "Star Trek",
+      "firstAppearance": "-",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://www.startrek.com/series/star-trek-voyager",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        },
+        {
+          "url": "https://www.startrek.com/news/exo-6-unveils-new-16-captain-janeway-figure",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "381",
+      "name": "Katniss Everdeen",
+      "identity": "Katniss Everdeen",
+      "apiPublisher": null,
+      "firstAppearance": "-",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Katniss Everdeen: personagem literária e adaptações cinematográficas; definir se a base será os livros.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "382",
+      "name": "Kevin 11",
+      "identity": "Kevin Ethan Levin",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Ben 10 S01",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Kevin 11 é de Ben 10, não DC Comics; metadado publisher incorreto. Definir versão/temporada.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "383",
+      "name": "Kick-Ass",
+      "identity": "Dave Lizewski",
+      "apiPublisher": "Icon Comics",
+      "firstAppearance": "Kick Ass #1",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "384",
+      "name": "Kid Flash",
+      "identity": "Wallace Rudolph West",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Flash #110 (January, 1960)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Kid Flash: API identifica Wallace West; não confundir com Wally West (outro portador do codinome).",
+      "sources": [
+        {
+          "url": "https://www.dc.com/characters/kid-flash",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "386",
+      "name": "Killer Croc",
+      "identity": "Waylon Jones",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Batman #357 (March, 1983)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://www.dc.com/characters/killer-croc",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "387",
+      "name": "Killer Frost",
+      "identity": "Caitlin Snow",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Fury of Firestorm: The Nuclear Men #19",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "Killer Frost é um manto com pelo menos três portadoras principais (Crystal Frost, Louise Lincoln e Caitlin Snow); fixar qual identidade corresponde ao registro.",
+      "sources": [
+        {
+          "url": "https://www.dc.com/characters/killer-frost",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "388",
+      "name": "Kilowog",
+      "identity": null,
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Green Lantern Corps #201 (June, 1986)",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://www.dc.com/blog/2026-09-03/off-world-warriors-five-essential-alien-green-lanterns",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "389",
+      "name": "King Kong",
+      "identity": "King Kong",
+      "apiPublisher": null,
+      "firstAppearance": "King Kong (1933)",
+      "continuityStatus": "needs-delimitation",
+      "identityNote": "King Kong possui várias continuidades e versões cinematográficas; definir a versão antes de pontuar.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    },
+    {
+      "apiId": "390",
+      "name": "King Shark",
+      "identity": "Nanaue",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Superboy Vol 4 #0",
+      "continuityStatus": "catalog-metadata-only",
+      "identityNote": "Identidade preliminar extraída apenas dos metadados do catálogo; ainda não constitui validação narrativa.",
+      "sources": [
+        {
+          "url": "https://www.dc.com/characters/king-shark",
+          "role": "identity-or-editorial-reference; not psychological evidence"
+        }
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": null,
+          "coragem": null,
+          "ambicao": null,
+          "empatia": null,
+          "independencia": null,
+          "controle": null,
+          "lealdade": null,
+          "justica": null
+        },
+        "decision": "pending-medium-and-detailed-review"
+      }
+    }
+  ]
+}
