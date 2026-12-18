@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { dimensions, questions, originalQuestions, starredQuestions } from "../public/quiz-data.js";
-import { buildNarrativeProfile, rankNarrativeProfiles } from "../public/narrative-matching.js";
+import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait } from "../public/narrative-matching.js";
 
 const RUNS = Math.max(1000, Math.min(100000, Number(process.env.SIM_RUNS || 10000)));
 const average = values => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0;
@@ -85,29 +85,17 @@ if (characters.length !== 400) throw new Error("O ranking deve receber todos os 
 const targetIds = [...new Set(starredQuestions.flatMap(question => question.targetProfiles || []))];
 const ordinaryStarred = starredQuestions.filter(question => !question.targetProfiles);
 const originalStats = buildStats(originalQuestions);
-const starredStats = buildStats(ordinaryStarred);
 const targetedQuestionsById = Object.fromEntries(targetIds.map(id => [
   id, starredQuestions.filter(question => question.targetProfiles?.includes(String(id)))
 ]));
-const targetedStatsById = Object.fromEntries(targetIds.map(id => [
-  id, buildStats(targetedQuestionsById[id])
-]));
 
-function focusedTraits(selected, questionsForProfile, stats) {
+function focusedTraits(selected, questionsForProfile) {
   const result = {};
   for (const dimension of dimensions) {
     const subset = questionsForProfile.filter(question => question.focus === dimension);
     if (!subset.length) continue;
-    const raw = subset.reduce((sum, question) => sum + Number(question.a[selected.get(question)][1][dimension] || 0), 0);
-    if (subset.length === 1) {
-      const values = subset[0].a.map(answer => Number(answer[1][dimension] || 0));
-      const min = Math.min(...values), max = Math.max(...values);
-      result[dimension] = max === min ? 50 : Math.round((raw - min) / (max - min) * 100);
-    } else {
-      const focusedStats = questionStats(subset, dimension);
-      const z = (raw - focusedStats.mean) / focusedStats.sd;
-      result[dimension] = Math.round(100 / (1 + Math.exp(-z)));
-    }
+    const selectedIndices = subset.map(question => selected.get(question));
+    result[dimension] = normalizeTargetedTrait(subset, selectedIndices, dimension);
   }
   return result;
 }
@@ -126,9 +114,9 @@ function runScenario(mode, scenarioSeed) {
       mode === "random" ? Math.floor(random() * question.a.length) : softmaxChoice(question, latent, temperature, random)
     ]));
     const traits = getTraits(selected, originalQuestions, originalStats);
-    const partialTraits = focusedTraits(selected, ordinaryStarred, starredStats);
+    const partialTraits = focusedTraits(selected, ordinaryStarred);
     const partialUserTraitsByProfile = Object.fromEntries(targetIds.map(id => {
-      const targeted = focusedTraits(selected, targetedQuestionsById[id], targetedStatsById[id]);
+      const targeted = focusedTraits(selected, targetedQuestionsById[id]);
       return [String(id), { ...partialTraits, ...targeted }];
     }));
     const ranking = rankNarrativeProfiles(traits, characters, {
@@ -142,17 +130,29 @@ function runScenario(mode, scenarioSeed) {
     for (const item of ranking.slice(0, 3)) topThree.set(item.name, (topThree.get(item.name) || 0) + 1);
     if (targetIds.includes(String(winner.apiId))) targetWins.set(winner.name, (targetWins.get(winner.name) || 0) + 1);
   }
-  const sorted = [...wins.entries()].sort((a, b) => b[1] - a[1]);
+  const sorted = characters
+    .map(profile => [profile.name, wins.get(profile.name) || 0, profile.validDimensionCount])
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const sortedTopThree = characters
+    .map(profile => [profile.name, topThree.get(profile.name) || 0, profile.validDimensionCount])
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const zeroWinProfiles = sorted.filter(([, count]) => count === 0).map(([name]) => name);
+  const topThreeConcentration = sortedTopThree.slice(0, 3).reduce((sum, [, count]) => sum + count, 0) / (RUNS * 3) * 100;
+  const coverageBuckets = {};
+  for (const profile of characters) {
+    const count = profile.validDimensionCount;
+    const bucket = count === 0 ? "0" : count <= 2 ? "1-2" : count <= 4 ? "3-4" : count <= 6 ? "5-6" : "7-8";
+    coverageBuckets[bucket] ||= { profiles: 0, wins: 0 };
+    coverageBuckets[bucket].profiles++;
+    coverageBuckets[bucket].wins += wins.get(profile.name) || 0;
+  }
   const targetSummary = targetIds.map(id => {
     const profile = characters.find(item => item.apiId === String(id));
     return [profile?.name || id, targetWins.get(profile?.name) || 0];
   });
   return {
-    mode,
-    sorted,
-    targetSummary,
-    topThreeShare: sorted.slice(0, 3).reduce((sum, [, count]) => sum + count, 0) / RUNS * 100,
-    coverageWins
+    mode, sorted, sortedTopThree, zeroWinProfiles, targetSummary,
+    topThreeConcentration, coverageWins, coverageBuckets
   };
 }
 
@@ -168,10 +168,17 @@ for (const [mode, seed] of scenarios) {
   const result = runScenario(mode, seed);
   const label = mode === "random" ? "ALEATÓRIO" : mode === "human-trend" ? "TENDÊNCIA HUMANA" : "PERFIL COERENTE";
   console.log(`\n=== ${label} ===`);
-  console.log(`Personagens distintos vencedores: ${result.sorted.length}/400`);
-  console.log(`Concentração média do top 3 (presença nas três primeiras posições): ${result.topThreeShare.toFixed(2)}%`);
+  const distinctWinners = result.sorted.filter(([, count]) => count > 0).length;
+  console.log(`Personagens distintos vencedores: ${distinctWinners}/400`);
+  console.log(`Perfis sem nenhuma vitória: ${result.zeroWinProfiles.length}/400`);
+  console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
+  console.log("Cobertura dos dossiês (perfis / vitórias):");
+  for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
   console.log("Quatro perfis com perguntas direcionadas:");
-  for (const [name, count] of result.targetSummary) console.log(`${name}: ${(count / RUNS * 100).toFixed(2)}% de vitórias`);
-  console.log("Top 5:");
-  for (const [name, count] of result.sorted.slice(0, 5)) console.log(`${name}: ${(count / RUNS * 100).toFixed(2)}%`);
+  for (const [name, count] of result.targetSummary) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% de vitórias`);
+  console.log("Top 10 vencedores:");
+  for (const [name, count] of result.sorted.slice(0, 10)) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% (${count} vitórias)`);
+  console.log("Perfis sem vitória (primeiros 40): " + (result.zeroWinProfiles.slice(0, 40).join("; ") || "nenhum"));
+  console.log("Três nomes mais frequentes no top 3:");
+  for (const [name, count] of result.sortedTopThree.slice(0, 3)) console.log(`  ${name}: ${(count / (RUNS * 3) * 100).toFixed(2)}% das vagas`);
 }

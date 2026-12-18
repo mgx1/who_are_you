@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildNarrativeProfile, isUsableDimension, rankNarrativeProfiles } from "../public/narrative-matching.js";
+import { buildNarrativeProfile, isUsableDimension, normalizeTargetedTrait, rankNarrativeProfiles } from "../public/narrative-matching.js";
 
 const evidence = (score, confidence = "low", evidenceLevel = "L2", rationale = "Ações narrativas documentadas sustentam esta estimativa.") => ({
   score, confidence, evidenceLevel, rationale, sources: ["https://example.com/source"]
@@ -247,4 +247,14 @@ test("empates exatos são resolvidos deterministicamente pelo nome e ID", () => 
   }));
   assert.equal(rankNarrativeProfiles(traits, profiles)[0].name, "Alpha");
   assert.equal(rankNarrativeProfiles(traits, [...profiles].reverse())[0].name, "Alpha");
+});
+
+test("normalização das perguntas direcionadas usa escala comparável de 0 a 100", () => {
+  const q1 = { a: [["mínimo", { coragem: 0 }], ["médio", { coragem: 1 }], ["máximo", { coragem: 3 }]] };
+  const q2 = { a: [["mínimo", { coragem: 0 }], ["médio", { coragem: 2 }], ["máximo", { coragem: 4 }]] };
+  assert.equal(normalizeTargetedTrait([q1], [0], "coragem"), 0);
+  assert.equal(normalizeTargetedTrait([q1], [2], "coragem"), 100);
+  assert.equal(normalizeTargetedTrait([q1, q2], [0, 0], "coragem"), 0);
+  assert.equal(normalizeTargetedTrait([q1, q2], [2, 2], "coragem"), 100);
+  assert.equal(normalizeTargetedTrait([q1, q2], [2, 0], "coragem"), 50);
 });

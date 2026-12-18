@@ -103,7 +103,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 </div>
 <script type="module">
 import { dimensions, questions, originalQuestions, starredQuestions } from "/quiz-data.js";
-import { buildNarrativeProfile, rankNarrativeProfiles } from "/narrative-matching.js";
+import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait } from "/narrative-matching.js";
 
 let characters=[];
 let narrativeProfileCount=0;
@@ -203,11 +203,9 @@ function deriveCharacterFocusedTraits(profileId){
  const focusGroups=[...new Set(focused.map(q=>q.focus))];
  for(const dimension of focusGroups){
   const set=focused.filter(q=>q.focus===dimension);
-  const raw=set.reduce((sum,q)=>{const idx=answers[questions.indexOf(q)];return sum+(idx===null||idx===undefined?0:Number(q.a[idx][1][dimension]||0));},0);
-  let mean=0,variance=0;
-  for(const q of set){const values=q.a.map(a=>Number(a[1][dimension]||0));const m=average(values);mean+=m;variance+=average(values.map(v=>(v-m)**2));}
-  const z=(raw-mean)/(Math.sqrt(variance)||1);
-  traits[dimension]=Math.round(100/(1+Math.exp(-z)));
+  const selectedIndices=set.map(q=>answers[questions.indexOf(q)]);
+  const normalized=normalizeTargetedTrait(set,selectedIndices,dimension);
+  if(normalized!==null)traits[dimension]=normalized;
  }
  return traits;
 }

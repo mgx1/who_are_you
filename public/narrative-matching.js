@@ -56,6 +56,30 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
 }
 
 /**
+ * Converts answers to profile-targeted questions into a comparable 0–100 trait.
+ * Uses the full attainable score range, so one- and multi-question targets share
+ * the same scale without giving extra questions a larger maximum influence.
+ */
+export function normalizeTargetedTrait(questionSet, selectedAnswerIndices, dimension) {
+  if (!Array.isArray(questionSet) || !questionSet.length) return null;
+  let raw = 0;
+  let minimum = 0;
+  let maximum = 0;
+  questionSet.forEach((question, index) => {
+    const answers = Array.isArray(question?.a) ? question.a : [];
+    if (!answers.length) return;
+    const values = answers.map(answer => Number(answer?.[1]?.[dimension] || 0));
+    const selectedIndex = Number.isInteger(selectedAnswerIndices?.[index])
+      ? Math.max(0, Math.min(answers.length - 1, selectedAnswerIndices[index]))
+      : 0;
+    raw += values[selectedIndex] ?? 0;
+    minimum += Math.min(...values);
+    maximum += Math.max(...values);
+  });
+  return maximum === minimum ? 50 : Math.round((raw - minimum) / (maximum - minimum) * 100);
+}
+
+/**
  * Ranks every supplied profile. Missing dimensions are unknown, never mismatches.
  * Raw affinity is calculated only from evidenced dimensions. Partial profiles are
  * normally shrunk toward the per-answer mean of profiles with at least three
@@ -117,8 +141,7 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
     const standardCoverageFactor = item.coverage === 0
       ? 0
       : 0.25 + 0.75 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
-    // Character-targeted questions are intentionally more influential for the
-    // exact profile they were written for. Simulation calibrated this at 0.75.
+    // Character-targeted questions receive a calibrated 50% coverage floor.
     const coverageFactor = item.comparisonMode === "character-targeted-questions"
       ? Math.max(standardCoverageFactor, 0.5)
       : standardCoverageFactor;
