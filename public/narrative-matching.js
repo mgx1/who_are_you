@@ -75,14 +75,13 @@ export function rankNarrativeProfiles(userTraits, profiles, minimum = MIN_COMMON
     if (shared.length < minimum) continue;
     const totalWeight = shared.reduce((sum, item) => sum + item.weight, 0);
     if (!totalWeight) continue;
-    const weightedSquaredError = shared.reduce((sum, item) => sum + item.weight * item.gap ** 2, 0) / totalWeight;
-    const rmsDistance = Math.sqrt(weightedSquaredError);
-    const affinity = 100 * Math.exp(-0.5 * (rmsDistance / 25) ** 2);
+    const weightedMeanAbsoluteGap = shared.reduce((sum, item) => sum + item.weight * item.gap, 0) / totalWeight;
+    const affinity = 100 * Math.exp(-0.5 * (weightedMeanAbsoluteGap / 25) ** 2);
     const evidenceConfidence = totalWeight / shared.length;
     ranked.push({
       ...profile,
       score: affinity,
-      rmsDistance,
+      meanAbsoluteGap: weightedMeanAbsoluteGap,
       coverage: shared.length,
       coverageLabel: `${shared.length}/8 dimensões`,
       evidenceConfidence,
