@@ -810,6 +810,21 @@
           "https://www.dc.com/blog/2021/04/26/how-black-lightning-brings-positive-masculinity-to-primetime-tv"
         ],
         "note": "A página oficial da DC descreve Jefferson como alguém que busca fortalecer comunidades em vez de apenas punir criminosos. O artigo editorial sobre a origem nos quadrinhos informa que ele recusou fama esportiva para voltar ao bairro como professor e que aceitou o cargo de secretário da Educação para limitar danos de um presidente corrupto. Isso reforça o contexto da sugestão já existente de justiça (86, nível L2), mas parte do material de estudantes e do episódio 'Black Jesus' pertence à série de TV e não deve ser misturada à continuidade dos quadrinhos. Não acrescentar dimensões nem alterar o número provisório."
+      },
+      "calibrationPass12": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "justica"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/black-lightning",
+          "https://www.dc.com/graphic-novels/black-lightning-year-one-2009/black-lightning-year-one-new-edition",
+          "https://www.dc.com/comics/black-lightning-cold-dead-hands-2017/black-lightning-cold-dead-hands-2",
+          "https://www.dc.com/comics/black-lightning-2024/black-lightning-1",
+          "https://www.dc.com/blog/2022/02/16/house-of-heroes-meet-the-pierce-family"
+        ],
+        "note": "O material editorial da DC mostra Jefferson escolhendo voltar ao bairro como professor em vez de seguir carreira esportiva lucrativa; Black Lightning: Year One o coloca enfrentando corrupção e tentando oferecer esperança à comunidade. Em Cold Dead Hands #2, mesmo acusado injustamente de matar assaltantes, ele continua tentando retirar armas perigosas das ruas e proteger estudantes. A fase de 2024 o coloca orientando jovens metahumanos, inclusive sua filha, para evitar danos. Isso dá suporte contextual consistente à hipótese de justiça, mas a descrição oficial usa formulações gerais e as sinopses não permitem verificar todas as decisões, limites e contraprovas. O artigo da DC mistura fatos dos quadrinhos com comentários explícitos sobre a série de TV; somente os fatos claramente identificados como quadrinhos foram considerados. Manter 86 como hipótese, não validar nota final."
       }
     },
     {
@@ -979,12 +994,8 @@
       "identity": "Karen Beecher",
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
-      "suggested": {
-        "lealdade": 82
-      },
-      "levels": {
-        "lealdade": "L2"
-      },
+      "suggested": {},
+      "levels": {},
       "sources": [
         "https://www.dc.com/characters/bumblebee"
       ],
@@ -994,6 +1005,21 @@
         "reviewed": true,
         "decision": "retained-with-better-grounding",
         "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      },
+      "calibrationPass12": {
+        "reviewed": true,
+        "decision": "remove-loyalty-score-hypothesis-insufficient",
+        "candidateDimensions": [
+          "lealdade"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/bumblebee",
+          "https://www.dc.com/blog/2021/02/01/the-history-of-bumblebee-d-cs-first-african-american-superheroine",
+          "https://www.dc.com/comics/teen-titans-2003/teen-titans-45",
+          "https://www.dc.com/comics/the-other-history-of-the-dc-universe-2020/the-other-history-of-the-dc-universe-2",
+          "https://www.dc.com/blog/2023/05/18/six-things-the-titans-would-like-you-to-forget"
+        ],
+        "note": "A página oficial da DC chama Karen de 'unflinchingly loyal', mas essa é uma descrição adjetival e não substitui decisões observáveis sob custo. A retrospectiva de origem conta que Karen se disfarçou de Bumblebee e atacou os Titãs para demonstrar que eles não valorizavam Mal Duncan; o grupo depois a aceitou. Esse episódio sugere compromisso com Mal, mas também é uma ação de confronto/engano que não permite inferir lealdade geral ou compromisso equilibrado. The Other History of the DC Universe #2 situa Karen e Mal lutando por espaço e contra injustiça, mas a sinopse não documenta escolhas específicas suficientes. Remover a hipótese numérica 82 de lealdade: não há três evidências independentes em dois arcos, nem avaliação de contraexemplos. Não substituir por outra dimensão."
       }
     },
     {
@@ -1117,6 +1143,21 @@
         "reviewed": true,
         "decision": "revised",
         "note": "Empatia removida por falta de comportamento específico; justiça mantida."
+      },
+      "calibrationPass12": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "justica"
+        ],
+        "sources": [
+          "https://www.dc.com/graphic-novels/justice-league-2011/shazam-origins",
+          "https://www.dc.com/comics/shazam-2018/shazam-2018-14",
+          "https://www.dc.com/comics/shazam-2021/shazam-1-2021",
+          "https://www.dc.com/comics/future-state-shazam-2021/future-state-shazam-1",
+          "https://www.dc.com/comics/shazam-2023/shazam-14"
+        ],
+        "note": "Shazam: Origins explicita que Billy precisa aprender a fazer escolhas corretas com poderes extraordinários, enquanto Shazam! (2018) #14 põe em debate a ética do poder e do privilégio depois de uma noite de combate a robôs. Future State: Shazam! #1 situa Billy fazendo um sacrifício para aprisionar uma ameaça que não conseguia destruir; Shazam! (2023) #14 mostra Billy recusando transformar-se no Capitão enquanto Mary e Freddy enfrentam monstros, um episódio que exige contexto e não pode ser automaticamente classificado como covardia ou injustiça. O conjunto revela dilemas morais e possíveis contraexemplos, mas as fontes são sinopses de fases diferentes e não estabelecem recorrência estável na continuidade única. Manter 86 como hipótese provisória; não validar nota final."
       }
     },
     {
@@ -1209,12 +1250,8 @@
       "identity": "Victor Stone",
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
-      "suggested": {
-        "justica": 84
-      },
-      "levels": {
-        "justica": "L2"
-      },
+      "suggested": {},
+      "levels": {},
       "sources": [
         "https://www.dc.com/characters/cyborg"
       ],
@@ -1224,6 +1261,19 @@
         "reviewed": true,
         "decision": "revised",
         "note": "Empatia removida; ação de salvar inocentes sustenta apenas justiça/proteção."
+      },
+      "calibrationPass12": {
+        "reviewed": true,
+        "decision": "remove-justice-score-hypothesis-insufficient",
+        "candidateDimensions": [
+          "justica"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/cyborg",
+          "https://www.dc.com/comics/dc-universe-rebirth-2016/cyborg-rebirth-1",
+          "https://www.dc.com/comics/cyborg/cyborg-1"
+        ],
+        "note": "A página oficial diz que Vic põe suas lutas internas de lado para salvar vidas inocentes e proteger a Terra, mas essa é uma descrição ampla de papel heroico, não três decisões observáveis. Cyborg: Rebirth #1 apresenta conflito sobre humanidade e identidade; Cyborg (2023) #1 situa Victor voltando a Detroit por uma emergência familiar e investigando o custo humano de uma transformação tecnológica. Esses dilemas poderiam apoiar dimensões como empatia, controle ou justiça se examinados em cenas, mas as sinopses não demonstram padrão de justiça com contraprovas. Remover a hipótese numérica 84 de justiça até existir evidência comportamental direta e recorrente. Não converter salvar inocentes em nota automática."
       }
     },
     {
@@ -1272,6 +1322,21 @@
         "reviewed": true,
         "decision": "revised",
         "note": "Lealdade removida por inferência comunitária; justiça mantida."
+      },
+      "calibrationPass12": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "justica"
+        ],
+        "sources": [
+          "https://latency.marvel.com/comics/discover/877/daredevil-legacy",
+          "https://share.marvel.com/comics/discover/796/defenders",
+          "https://share.marvel.com/comics/discover/2479/foggy-nelson",
+          "https://share.marvel.com/comics/discover/896/klaw",
+          "https://share.marvel.com/comics/discover/692/essential-reading"
+        ],
+        "note": "A Marvel documenta Matt como advogado e vigilante, com atuação em defesa de réus e como promotor distrital, o que oferece evidência de compromisso com vias legais e proteção comunitária em diferentes fases. O arco do julgamento de White Tiger (Daredevil 1998 #38–40) mostra Matt defendendo um acusado de assassinato e enfrentando um resultado trágico; a sinopse de Daredevil (2015) #1 registra sua passagem ao gabinete do promotor. Como contraevidência, Marvel também descreve fases em que sua vida sai do controle, amigos se afastam e a violência/identidade vigilante complicam sua relação com justiça; material de Daredevil (2019) #28 refere-se a Matt como assassino enquanto cumpre pena, embora a sinopse não explique o contexto. Isso impede aceitar 94 como polo alto muito consistente sem leitura detalhada das histórias, análise de responsabilidade e contraprovas. Manter 94 apenas como hipótese; não validar."
       }
     },
     {
