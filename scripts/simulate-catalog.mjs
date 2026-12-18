@@ -206,7 +206,7 @@ for (const [mode, seed] of scenarios) {
   console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/400`);
   console.log(`Menor frequência observada no top 10: ${result.minimumTopTenRate.toFixed(2)}%`);
   console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/400`);
-  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(400,4,6)*100).toFixed(3)}%`);
+  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(102,4,6)*100).toFixed(3)}%`);
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
   for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
