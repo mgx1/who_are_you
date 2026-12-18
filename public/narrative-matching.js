@@ -109,7 +109,12 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
     : 50;
 
   const ranked = scored.map(item => {
-    const coverageFactor = Math.sqrt(Math.min(1, item.coverage / dimensionCount));
+    // Earlier calibration shrank a one-dimension profile to ~35% of its observed
+    // affinity difference. That made partial dossiers almost unable to win.
+    // Keep a 75% floor while retaining a small reliability distinction by coverage.
+    const coverageFactor = item.coverage === 0
+      ? 0
+      : 0.75 + 0.25 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
     const score = item.rawAffinity === null
       ? priorScore
       : priorScore + (item.rawAffinity - priorScore) * coverageFactor;
@@ -124,7 +129,10 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
   return ranked.sort((a, b) => {
     const scoreDifference = b.score - a.score;
     if (Math.abs(scoreDifference) > 1e-9) return scoreDifference;
-    return b.coverage - a.coverage ||
+    // In a true numerical tie, prefer a profile with actual evidence, then give
+    // the less-covered documented profile the opportunity it previously lacked.
+    return Number(b.coverage > 0) - Number(a.coverage > 0) ||
+      a.coverage - b.coverage ||
       b.evidenceConfidence - a.evidenceConfidence ||
       a.name.localeCompare(b.name) ||
       a.apiId.localeCompare(b.apiId);
