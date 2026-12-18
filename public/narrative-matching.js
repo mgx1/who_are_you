@@ -74,7 +74,7 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
         key,
         value: comparisonTraits[key],
         characterValue: dimension.score,
-        gap: Math.abs(userTraits[key] - dimension.score),
+        gap: Math.abs(comparisonTraits[key] - dimension.score),
         weight: dimension.weight ?? dimensionEvidenceWeight(dimension),
         confidence: dimension.confidence,
         evidenceLevel: dimension.evidenceLevel,
