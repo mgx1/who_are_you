@@ -106,7 +106,7 @@ export function rankNarrativeProfiles(userTraits, profiles) {
     : 50;
 
   const ranked = scored.map(item => {
-    const coverageFactor = Math.min(1, item.coverage / dimensionCount);
+    const coverageFactor = Math.sqrt(Math.min(1, item.coverage / dimensionCount));
     const score = item.rawAffinity === null
       ? priorScore
       : priorScore + (item.rawAffinity - priorScore) * coverageFactor;
