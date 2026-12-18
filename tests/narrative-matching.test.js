@@ -100,7 +100,7 @@ test("perfil sem evidência participa com a afinidade neutra da população, sem
   assert.equal(unknownResult.score, (100 + 13.53352832366127) / 2);
 });
 
-test("cobertura parcial aproxima a nota do baseline em vez de permitir vantagem extrema", () => {
+test("cobertura parcial continua competitiva sem receber a mesma confiança de um perfil completo", () => {
   const complete = buildNarrativeProfile({
     apiId: "11", name: "Completo", sources: ["https://example.com/source"],
     dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(50)]))
@@ -118,6 +118,7 @@ test("cobertura parcial aproxima a nota do baseline em vez de permitir vantagem 
   assert.ok(partialResult.score < partialResult.rawAffinity);
   assert.ok(partialResult.score > partialResult.neutralBaseline);
   assert.ok(partialResult.coverageFactor < 1);
+  assert.equal(partialResult.coverageFactor, Math.sqrt(1 / 8));
   assert.ok(ranked.find(item => item.apiId === "11").score > partialResult.score);
 });
 
@@ -133,4 +134,25 @@ test("empate de afinidade usa evidência disponível apenas como desempate", () 
   const ranked = rankNarrativeProfiles(traits, [three, four]);
   assert.equal(ranked[0].score, ranked[1].score);
   assert.equal(ranked[0].coverage, 4);
+});
+
+
+test("os 400 perfis permanecem no ranking e os sem evidência não recebem traços inventados", () => {
+  const profiles = Array.from({ length: 400 }, (_, index) => buildNarrativeProfile({
+    apiId: String(index + 1),
+    name: `Personagem ${index + 1}`,
+    sources: index % 2 ? ["https://example.com/source"] : [],
+    dimensions: index % 5 === 0
+      ? { estrategia: evidence(70) }
+      : index % 5 === 1
+        ? Object.fromEntries(Object.keys(traits).map(key => [key, evidence(50)]))
+        : {}
+  }));
+  const ranked = rankNarrativeProfiles(traits, profiles);
+  assert.equal(ranked.length, 400);
+  const unknown = ranked.filter(item => item.coverage === 0);
+  assert.ok(unknown.length > 0);
+  assert.ok(unknown.every(item => item.rawAffinity === null));
+  assert.ok(unknown.every(item => Object.keys(item.dimensions).length === 0));
+  assert.ok(unknown.every(item => item.score === item.neutralBaseline));
 });
