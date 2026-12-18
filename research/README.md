@@ -88,3 +88,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Calibração de Dossiês de Heróis — Passagem 012](./RELATORIO-HERO-DOSSIERS-012.md): segunda rodada com Jefferson Pierce, Karen Beecher, Billy Batson, Victor Stone e Matt Murdock; duas hipóteses numéricas removidas por insuficiência de evidência.
 
 - [Comparação Cruzada das Dez Recalibrações — Passagem 013](./RELATORIO-HERO-DOSSIERS-013.md): comparação das dez sugestões antigas; nove números permanecem apenas como hipóteses e quatro foram removidos, sem pontuações finais validadas.
+
+- [Preenchimento Integral por Estimativas Interpretativas — 001](./ESTIMATIVAS-INTERPRETATIVAS-001.md): completa as oito dimensões dos 104 perfis que estavam vazios; as notas são estimativas lúdicas, explicitamente identificadas e com peso reduzido no quiz.
