@@ -47,6 +47,16 @@
           "https://www.dc.com/graphic-novels/alan-scott-the-green-lantern-2023/alan-scott-the-green-lantern"
         ],
         "note": "A sinopse oficial de Alan Scott: The Green Lantern (2023) fala em força de vontade, espírito resoluto e serviço altruísta, mas não descreve decisões recorrentes suficientes para converter essas expressões em uma das oito dimensões. Manter null."
+      },
+      "researchPass10": {
+        "reviewed": true,
+        "decision": "no-score-single-arc-not-recurrent",
+        "sources": [
+          "https://www.dc.com/characters/alan-scott",
+          "https://www.dc.com/blog/2023/05/05/the-new-golden-age-adds-three-new-series",
+          "https://www.dcuniverseinfinite.com/comics/book/alan-scott-the-green-lantern/829761ed-c190-4cbd-962e-9fa4907c5e92/c"
+        ],
+        "note": "A minissérie Alan Scott: The Green Lantern (2023) recontextualiza a origem do personagem nos anos 1930 e trata do conflito entre vida pessoal e profissional. A sinopse da coleção destaca serviço altruísta e força de vontade, mas são descrições promocionais, não comportamento mensurável. A narrativa do volume inclui a decisão de Alan de se internar voluntariamente em Arkham por não compreender sua sexualidade e, após sofrer eletrochoque forçado, liderar outros pacientes numa fuga. É um episódio com possível relevância para coragem e justiça, mas um episódio isolado, em contexto extremo, não sustenta padrão recorrente nem pontuação 0–100. Manter null; continuidade de referência deve ser a linha principal moderna da DC, com a minissérie de 2023 como estudo de caso."
       }
     },
     {
@@ -73,6 +83,16 @@
           "https://share.marvel.com/comics/discover/757/shocker"
         ],
         "note": "A Marvel lista Avengers #161 como fase em que Hank Pym age de modo errático, gerando preocupação em Janet, e Avengers #228 como ocasião em que o público aguarda seu julgamento. Isso é evidência de uma crise específica, não um retrato estável da personalidade. Como Hank também aparece sob identidades distintas (Ant-Man, Giant-Man, Yellowjacket), fixar recorte narrativo antes de qualquer nota. Manter null."
+      },
+      "researchPass10": {
+        "reviewed": true,
+        "decision": "no-score-crisis-not-stable-profile-continuity-split",
+        "sources": [
+          "https://share.marvel.com/comics/discover/188/ultron-the-living-automaton",
+          "https://share.marvel.com/comics/discover/757/shocker",
+          "https://thecosmiccircus.com/ant-man-and-the-wasp-reading-guide/"
+        ],
+        "note": "A Marvel confirma que Avengers (1963) #161 mostra Hank agindo de modo errático e preocupando Janet, e Avengers #228 coloca o personagem diante de julgamento. A cronologia editorial também mostra fases distintas como Ant-Man, Giant-Man e Yellowjacket. O material secundário sobre Avengers #213–214 descreve consequências graves da crise e agressão contra Janet; não é apropriado converter uma fase de crise em traço estável nem resumir Hank a ela. Antes de pontuar, separar os períodos/identidades e examinar recuperação, responsabilidade e contraprovas em histórias posteriores. Manter todas as dimensões null."
       }
     },
     {
@@ -98,6 +118,14 @@
           "https://share.marvel.com/comics/discover/2359/scott-and-cassie-lang"
         ],
         "note": "A lista editorial confirma o arco de Scott Lang como pai de Cassie e sua origem como ex-condenado que volta a roubar as partículas de Pym. A fonte não apresenta ainda o conjunto de decisões posteriores necessário para avaliar mudança, responsabilidade ou justiça. Manter null."
+      },
+      "researchPass10": {
+        "reviewed": true,
+        "decision": "no-score-role-and-origin-not-enough",
+        "sources": [
+          "https://share.marvel.com/comics/discover/2359/scott-and-cassie-lang"
+        ],
+        "note": "A lista oficial da Marvel confirma a origem de Scott como ex-condenado que rouba as partículas de Hank para assumir o manto de Ant-Man, além de destacar sua relação pai-filha com Cassie. Esses fatos localizam motivações e vínculos, mas não demonstram por si sós um padrão estável de empatia, lealdade, justiça ou coragem. Ser pai não é evidência automática de empatia/lealdade; ter sido condenado não prova ambição ou independência. Manter null até analisar arcos concretos de Scott como pai e herói."
       }
     },
     {
@@ -128,6 +156,17 @@
           "https://www.dc.com/comics/aquamen-2022/aquamen-1"
         ],
         "note": "As sinopses oficiais documentam Arthur tentando integrar Atlântida à comunidade global, enfrentando a responsabilidade do trono, perdendo a coroa após conflito com seu povo e guardando segredos que ameaçam alianças. São dilemas concretos de liderança e confiança, mas as sinopses não permitem concluir uma dimensão psicológica estável nem calibrar uma nota. Manter null."
+      },
+      "researchPass10": {
+        "reviewed": true,
+        "decision": "no-score-diplomatic-theme-not-dimension",
+        "sources": [
+          "https://www.dc.com/characters/aquaman",
+          "https://www.dc.com/blog/2017/01/13/three-reasons-why-you-really-need-to-be-reading-aquaman",
+          "https://www.dc.com/blog/2023/12/11/discovering-aquaman-through-geoff-johns-iconic-run",
+          "https://www.dc.com/blog/2026-03-11/aquaman-all-hail-the-emperor"
+        ],
+        "note": "A DC descreve Arthur tentando preservar a paz quando facções de Atlântida pressionam pela guerra; o texto editorial sobre a fase New 52 destaca o conflito de identidade e o fato de ele não se reconhecer plenamente como parte do povo atlante. Em material mais recente, Arthur decide abdicar do trono e abolir a monarquia. Isso oferece dilemas recorrentes de liderança, identidade e diplomacia, mas 'buscar paz' ou ocupar o trono não equivale automaticamente a empatia, justiça ou estratégia. Sem leitura de decisões em cenas e contraprovas suficientes para calibrar uma dimensão estável; manter null."
       }
     },
     {
@@ -151,6 +190,15 @@
         "decision": "no-score-no-primary-narrative-evidence",
         "sources": [],
         "note": "Não foi localizada nesta passagem uma fonte editorial oficial suficientemente específica para Warren Worthington III/Archangel que descreva decisões e consequências comportamentais na continuidade principal. Não usar a transformação em Archangel ou a associação com Apocalypse como atalho para ambição, controle ou justiça. Manter null."
+      },
+      "researchPass10": {
+        "reviewed": true,
+        "decision": "no-score-identity-fragmentation-and-agency",
+        "sources": [
+          "https://cdn.marvel.com/u/prod/marvel/i/pdf/FRPGDMARRPG2024001_fullbook_LR.pdf",
+          "https://marveldirectory.com/profile.php?slug=warren-worthington-iii-616"
+        ],
+        "note": "Material oficial da Marvel sobre X-Force situa Warren/Archangel em equipes de operações clandestinas, incluindo a fase Uncanny X-Force, mas não descreve suficientemente suas decisões individuais. A biografia de referência secundária registra condicionamento por Apocalypse, períodos de perda de agência e posterior esforço para reconciliar as identidades Angel e Archangel; esse material ajuda a identificar o risco metodológico, mas não serve como base única para pontuação. Não inferir ambição, controle ou justiça da transformação em Death nem das missões da equipe. Fixar recorte de continuidade e separar ações voluntárias de períodos sob controle externo. Manter null."
       }
     },
     {
