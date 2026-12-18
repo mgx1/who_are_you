@@ -141,10 +141,15 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
     const standardCoverageFactor = item.coverage === 0
       ? 0
       : 0.25 + 0.75 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
-    // Character-targeted questions receive a calibrated 50% coverage floor.
+    // Confidence is a reliability adjustment, not only a weight inside the
+    // distance calculation. Weakly sourced traits therefore pull less strongly
+    // away from the answer-specific neutral baseline.
+    const confidenceAdjustedFactor = standardCoverageFactor * item.evidenceConfidence;
+    // Character-targeted questions retain a modest floor, but still respect
+    // the reliability of the underlying character evidence.
     const coverageFactor = item.comparisonMode === "character-targeted-questions"
-      ? Math.max(standardCoverageFactor, 0.5)
-      : standardCoverageFactor;
+      ? Math.max(confidenceAdjustedFactor, 0.5 * item.evidenceConfidence)
+      : confidenceAdjustedFactor;
     const score = item.rawAffinity === null
       ? priorScore
       : priorScore + (item.rawAffinity - priorScore) * coverageFactor;
@@ -152,17 +157,20 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
       ...item,
       score: Math.max(0, Math.min(100, score)),
       neutralBaseline: priorScore,
-      coverageFactor
+      coverageFactor,
+      scoreStatus: item.coverage === 0 ? "neutral-no-evidence" : item.coverage < Math.min(3, dimensionCount) ? "limited-evidence" : "evidence-based"
     };
   });
 
   return ranked.sort((a, b) => {
+    // A profile with no usable evidence cannot outrank a documented profile
+    // merely because its neutral estimate happens to be higher.
+    const evidenceTier = Number(b.coverage > 0) - Number(a.coverage > 0);
+    if (evidenceTier) return evidenceTier;
     const scoreDifference = b.score - a.score;
     if (Math.abs(scoreDifference) > 1e-9) return scoreDifference;
-    // In a true numerical tie, prefer a profile with actual evidence, then give
-    // the less-covered documented profile the opportunity it previously lacked.
-    return Number(b.coverage > 0) - Number(a.coverage > 0) ||
-      a.coverage - b.coverage ||
+    // In a true numerical tie, prefer stronger coverage and evidence.
+    return a.coverage - b.coverage ||
       b.evidenceConfidence - a.evidenceConfidence ||
       a.name.localeCompare(b.name) ||
       a.apiId.localeCompare(b.apiId);
