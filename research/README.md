@@ -90,3 +90,12 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Comparação Cruzada das Dez Recalibrações — Passagem 013](./RELATORIO-HERO-DOSSIERS-013.md): comparação das dez sugestões antigas; nove números permanecem apenas como hipóteses e quatro foram removidos, sem pontuações finais validadas.
 
 - [Preenchimento Integral por Estimativas Interpretativas — 001](./ESTIMATIVAS-INTERPRETATIVAS-001.md): completa as oito dimensões dos 104 perfis que estavam vazios; as notas são estimativas lúdicas, explicitamente identificadas e com peso reduzido no quiz.
+
+- [Elegibilidade Heroica do Quiz — Snapshot 001](./hero-eligibility-snapshot-001.md): registra a regra de alinhamento heroico e os 102 IDs elegíveis no catálogo atual.
+
+- [Auditoria da Seleção Heroica do Quiz — Snapshot 001](./hero-eligibility-snapshot-001.md): compara a shortlist editorial (141) com os 75 perfis disponíveis e registra os 66 perfis ausentes.
+
+
+## Seleção editorial de 141 heróis
+
+A fonte única de elegibilidade do runtime é `public/data/hero-profile-ids.json`, derivada de `SELECAO-HEROIS-CONSOLIDADA-002.md`. O catálogo contém exatamente os 141 IDs dessa seleção; perfis fora dela não participam do ranking. A rodada `ESTIMATIVAS-INTERPRETATIVAS-002.md` documenta os 66 perfis completados por estimativa não validada.

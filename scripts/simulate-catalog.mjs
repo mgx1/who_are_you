@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import { dimensions, questions, originalQuestions, starredQuestions } from "../public/quiz-data.js";
+import { dimensions, questions, originalQuestions, starredQuestions } from "../public/quiz-v2.js";
 import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait, selectFairTopN, topNInclusionProbability } from "../public/narrative-matching.js";
 
 const RUNS = Math.max(1000, Math.min(100000, Number(process.env.SIM_RUNS || 10000)));
@@ -73,14 +73,18 @@ function createLatent(mode, run, random) {
 }
 
 const profileData = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
-if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 400) {
-  throw new Error("O dataset precisa conter exatamente os 400 dossiês esperados.");
+const selection = JSON.parse(await readFile(new URL("../public/data/hero-profile-ids.json", import.meta.url), "utf8"));
+const selectedIds = selection.selectedHeroIds.map(String);
+const selectedSet = new Set(selectedIds);
+if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 141) throw new Error("O catálogo narrativo precisa conter exatamente os 141 heróis selecionados.");
+if (selectedIds.length !== 141 || selectedSet.size !== 141 || profileData.profiles.some(p => !selectedSet.has(String(p.apiId))) || selectedIds.some(id => !profileData.profiles.some(p => String(p.apiId) === id))) throw new Error("O catálogo precisa corresponder exatamente à seleção editorial de 141 IDs.");
+if (originalQuestions.length !== 22 || starredQuestions.length !== 8 || questions.length !== 30) throw new Error("O quiz precisa conter exatamente 22 perguntas originais + 8 especiais = 30.");
+const profilesById = new Map(profileData.profiles.map(p => [String(p.apiId), p]));
+const characters = selectedIds.map(id => buildNarrativeProfile(profilesById.get(id)));
+if (characters.length !== 141) throw new Error(`O ranking precisa receber os 141 heróis selecionados, não ${characters.length}.`);
+if (characters.some(profile => profile.validDimensionCount !== 8)) {
+  throw new Error("Todos os heróis elegíveis precisam ter as oito dimensões utilizáveis.");
 }
-if (originalQuestions.length !== 50 || starredQuestions.length !== 40 || questions.length !== 90) {
-  throw new Error("O quiz precisa conter 50 perguntas originais + 40 especiais = 90.");
-}
-const characters = profileData.profiles.map(profile => buildNarrativeProfile(profile));
-if (characters.length !== 400) throw new Error("O ranking deve receber todos os 400 personagens.");
 
 const targetIds = [...new Set(starredQuestions.flatMap(question => question.targetProfiles || []))];
 const ordinaryStarred = starredQuestions.filter(question => !question.targetProfiles);
@@ -135,7 +139,7 @@ function runScenario(mode, scenarioSeed) {
       partialUserTraits: partialTraits,
       partialUserTraitsByProfile
     });
-    if (ranking.length !== 400) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/400`);
+    if (ranking.length !== 141) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/141`);
     const winner = ranking[0];
     wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
     const fairTopTen = selectFairTopN(ranking, { topN: 10, relevanceSlots: 4, random });
@@ -184,19 +188,19 @@ const scenarios = [
   ["human-trend", 20261219],
   ["personality-coherent", 20261220]
 ];
-console.log("Simulação offline de robustez do WHO ARE YOU? — 400 perfis / 90 perguntas.");
-console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 400).toLocaleString("pt-BR")}`);
+console.log("Simulação offline de robustez do WHO ARE YOU? — 141 heróis selecionados / 30 perguntas.");
+console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 141).toLocaleString("pt-BR")}`);
 console.log("Cenários: escolha uniforme; tendências humanas moderadas; respostas coerentes com arquétipos de personalidade.");
 for (const [mode, seed] of scenarios) {
   const result = runScenario(mode, seed);
   const label = mode === "random" ? "ALEATÓRIO" : mode === "human-trend" ? "TENDÊNCIA HUMANA" : "PERFIL COERENTE";
   console.log(`\n=== ${label} ===`);
   const distinctWinners = result.sorted.filter(([, count]) => count > 0).length;
-  console.log(`Personagens distintos vencedores: ${distinctWinners}/400`);
-  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/400`);
+  console.log(`Personagens distintos vencedores: ${distinctWinners}/141`);
+  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/141`);
   console.log(`Menor frequência observada no top 10: ${result.minimumTopTenRate.toFixed(2)}%`);
-  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/400`);
-  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(400,4,6)*100).toFixed(3)}%`);
+  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/141`);
+  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(141,4,6,4)*100).toFixed(3)}%`);
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
   for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
