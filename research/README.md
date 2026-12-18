@@ -13,6 +13,11 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - [Relatório do piloto](./RELATORIO-PILOTO-HIBRIDO-001.md)
 - [Método híbrido de perfis](./METODO-HIBRIDO-PERFIS.md)
 
+
+## Revisão híbrida contínua — lotes de 50
+- [Lote contínuo 003 — dados (50 dossiês)](./pilot-hybrid-continuous-003.json)
+- [Lote contínuo 003 — relatório](./RELATORIO-CONTINUOUS-003.md)
+
 ## Cobertura acumulada registrada
 - Catálogo: 563 registros.
 - Perfis com alguma pontuação narrativa: 56.
