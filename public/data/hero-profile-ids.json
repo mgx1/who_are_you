@@ -1,0 +1,856 @@
+{
+  "schemaVersion": "1.0",
+  "selection": "SELEÇÃO PRINCIPAL",
+  "source": "research/SELECAO-HEROIS-CONSOLIDADA-002.md",
+  "selectedHeroCount": 141,
+  "selectedHeroIds": [
+    14,
+    23,
+    30,
+    31,
+    38,
+    40,
+    53,
+    63,
+    66,
+    68,
+    69,
+    70,
+    71,
+    73,
+    75,
+    76,
+    78,
+    79,
+    92,
+    96,
+    97,
+    98,
+    102,
+    103,
+    106,
+    107,
+    115,
+    126,
+    137,
+    140,
+    142,
+    148,
+    149,
+    150,
+    151,
+    156,
+    157,
+    160,
+    180,
+    185,
+    194,
+    196,
+    201,
+    209,
+    224,
+    226,
+    228,
+    234,
+    236,
+    251,
+    259,
+    260,
+    261,
+    263,
+    265,
+    266,
+    267,
+    274,
+    275,
+    289,
+    298,
+    303,
+    306,
+    311,
+    313,
+    314,
+    315,
+    322,
+    325,
+    332,
+    333,
+    334,
+    339,
+    344,
+    345,
+    346,
+    351,
+    356,
+    360,
+    361,
+    372,
+    384,
+    396,
+    397,
+    404,
+    416,
+    431,
+    432,
+    441,
+    444,
+    450,
+    455,
+    456,
+    462,
+    476,
+    478,
+    485,
+    488,
+    489,
+    490,
+    496,
+    520,
+    523,
+    524,
+    527,
+    529,
+    536,
+    541,
+    545,
+    549,
+    551,
+    566,
+    586,
+    587,
+    589,
+    594,
+    595,
+    598,
+    611,
+    618,
+    619,
+    620,
+    623,
+    630,
+    632,
+    633,
+    634,
+    635,
+    638,
+    640,
+    643,
+    644,
+    658,
+    659,
+    703,
+    717,
+    718,
+    720,
+    723,
+    729,
+    730
+  ],
+  "characters": [
+    {
+      "id": "14",
+      "name": "Alan Scott",
+      "identity": "Alan Ladd Wellington Scott"
+    },
+    {
+      "id": "23",
+      "name": "Angel",
+      "identity": "Liam"
+    },
+    {
+      "id": "30",
+      "name": "Ant-Man",
+      "identity": "Hank Pym"
+    },
+    {
+      "id": "31",
+      "name": "Ant-Man II",
+      "identity": "Scott Lang"
+    },
+    {
+      "id": "38",
+      "name": "Aquaman",
+      "identity": "Orin"
+    },
+    {
+      "id": "40",
+      "name": "Archangel",
+      "identity": "Warren Kenneth Worthington III"
+    },
+    {
+      "id": "53",
+      "name": "Atom II",
+      "identity": "Ray Palmer"
+    },
+    {
+      "id": "63",
+      "name": "Batgirl",
+      "identity": "Barbara Gordon"
+    },
+    {
+      "id": "66",
+      "name": "Batgirl IV",
+      "identity": "Cassandra Cain"
+    },
+    {
+      "id": "68",
+      "name": "Batgirl VI",
+      "identity": "Stephanie Brown"
+    },
+    {
+      "id": "69",
+      "name": "Batman",
+      "identity": "Terry McGinnis"
+    },
+    {
+      "id": "70",
+      "name": "Batman",
+      "identity": "Bruce Wayne"
+    },
+    {
+      "id": "71",
+      "name": "Batman II",
+      "identity": "Dick Grayson"
+    },
+    {
+      "id": "73",
+      "name": "Batwoman V",
+      "identity": "Katherine Rebecca Kane"
+    },
+    {
+      "id": "75",
+      "name": "Beast",
+      "identity": "Henry Philip McCoy"
+    },
+    {
+      "id": "76",
+      "name": "Beast Boy",
+      "identity": "Garfield Mark Logan"
+    },
+    {
+      "id": "78",
+      "name": "Ben 10",
+      "identity": "Benjamin Kirby Tennyson"
+    },
+    {
+      "id": "79",
+      "name": "Beta Ray Bill",
+      "identity": "Beta Ray Bill (translation of his Korbinite name)"
+    },
+    {
+      "id": "92",
+      "name": "Bishop",
+      "identity": "Lucas Bishop"
+    },
+    {
+      "id": "96",
+      "name": "Black Bolt",
+      "identity": "Blackagar Boltagon"
+    },
+    {
+      "id": "97",
+      "name": "Black Canary",
+      "identity": "Laurel Lance"
+    },
+    {
+      "id": "98",
+      "name": "Black Canary",
+      "identity": "Dinah Drake Lance"
+    },
+    {
+      "id": "102",
+      "name": "Black Knight III",
+      "identity": "Dane Whitman"
+    },
+    {
+      "id": "103",
+      "name": "Black Lightning",
+      "identity": "Jefferson Pierce"
+    },
+    {
+      "id": "106",
+      "name": "Black Panther",
+      "identity": "T'Challa"
+    },
+    {
+      "id": "107",
+      "name": "Black Widow",
+      "identity": "Natasha Romanoff"
+    },
+    {
+      "id": "115",
+      "name": "Blink",
+      "identity": "Clarice Ferguson"
+    },
+    {
+      "id": "126",
+      "name": "Blue Beetle III",
+      "identity": "Jaime Reyes"
+    },
+    {
+      "id": "137",
+      "name": "Brainiac 5",
+      "identity": "Querl Dox"
+    },
+    {
+      "id": "140",
+      "name": "Buffy",
+      "identity": "Buffy Anne Summers"
+    },
+    {
+      "id": "142",
+      "name": "Bumblebee",
+      "identity": "Karen Beecher"
+    },
+    {
+      "id": "148",
+      "name": "Cannonball",
+      "identity": "Samuel Zachery Guthrie"
+    },
+    {
+      "id": "149",
+      "name": "Captain America",
+      "identity": "Steve Rogers"
+    },
+    {
+      "id": "150",
+      "name": "Captain Atom",
+      "identity": "Nathaniel Adam"
+    },
+    {
+      "id": "151",
+      "name": "Captain Britain",
+      "identity": "Brian Braddock"
+    },
+    {
+      "id": "156",
+      "name": "Captain Marvel",
+      "identity": "Billy Batson"
+    },
+    {
+      "id": "157",
+      "name": "Captain Marvel",
+      "identity": "Carol Danvers"
+    },
+    {
+      "id": "160",
+      "name": "Captain Planet",
+      "identity": "—"
+    },
+    {
+      "id": "180",
+      "name": "Cloak",
+      "identity": "Tyrone Johnson"
+    },
+    {
+      "id": "185",
+      "name": "Colossus",
+      "identity": "Piotr Nikolaievitch Rasputin"
+    },
+    {
+      "id": "194",
+      "name": "Cyborg",
+      "identity": "Victor Stone"
+    },
+    {
+      "id": "196",
+      "name": "Cyclops",
+      "identity": "Scott Summers"
+    },
+    {
+      "id": "201",
+      "name": "Daredevil",
+      "identity": "Matt Murdock"
+    },
+    {
+      "id": "209",
+      "name": "Dash",
+      "identity": "Dashiell Robert Parr"
+    },
+    {
+      "id": "224",
+      "name": "Doctor Fate",
+      "identity": "Kent Nelson"
+    },
+    {
+      "id": "226",
+      "name": "Doctor Strange",
+      "identity": "Stephen Strange"
+    },
+    {
+      "id": "228",
+      "name": "Donatello",
+      "identity": "—"
+    },
+    {
+      "id": "234",
+      "name": "Drax the Destroyer",
+      "identity": "Arthur Sampson Douglas"
+    },
+    {
+      "id": "236",
+      "name": "Elastigirl",
+      "identity": "Helen Parr"
+    },
+    {
+      "id": "251",
+      "name": "Falcon",
+      "identity": "Sam Wilson"
+    },
+    {
+      "id": "259",
+      "name": "Firestar",
+      "identity": "Angelica Jones"
+    },
+    {
+      "id": "260",
+      "name": "Firestorm",
+      "identity": "Jason Rusch"
+    },
+    {
+      "id": "261",
+      "name": "Firestorm",
+      "identity": "Ronald Raymond"
+    },
+    {
+      "id": "263",
+      "name": "Flash",
+      "identity": "Jay Garrick"
+    },
+    {
+      "id": "265",
+      "name": "Flash II",
+      "identity": "Barry Allen"
+    },
+    {
+      "id": "266",
+      "name": "Flash III",
+      "identity": "Wally West"
+    },
+    {
+      "id": "267",
+      "name": "Flash IV",
+      "identity": "Bartholomew Allen II"
+    },
+    {
+      "id": "274",
+      "name": "Gambit",
+      "identity": "Remy Etienne LeBeau"
+    },
+    {
+      "id": "275",
+      "name": "Gamora",
+      "identity": "Gamora Zen Whoberi Ben Titan"
+    },
+    {
+      "id": "289",
+      "name": "Goku",
+      "identity": "Kakarot"
+    },
+    {
+      "id": "298",
+      "name": "Green Arrow",
+      "identity": "Oliver Queen"
+    },
+    {
+      "id": "303",
+      "name": "Groot",
+      "identity": "Groot"
+    },
+    {
+      "id": "306",
+      "name": "Hal Jordan",
+      "identity": "Hal Jordan"
+    },
+    {
+      "id": "311",
+      "name": "Havok",
+      "identity": "Alexander Summers"
+    },
+    {
+      "id": "313",
+      "name": "Hawkeye",
+      "identity": "Clint Barton"
+    },
+    {
+      "id": "314",
+      "name": "Hawkeye II",
+      "identity": "Katherine Elizabeth Bishop"
+    },
+    {
+      "id": "315",
+      "name": "Hawkgirl",
+      "identity": "Kendra Saunders"
+    },
+    {
+      "id": "322",
+      "name": "Hellboy",
+      "identity": "Anung Un Rama"
+    },
+    {
+      "id": "325",
+      "name": "Hercules",
+      "identity": "Heracles"
+    },
+    {
+      "id": "332",
+      "name": "Hulk",
+      "identity": "Bruce Banner"
+    },
+    {
+      "id": "333",
+      "name": "Human Torch",
+      "identity": "Johnny Storm"
+    },
+    {
+      "id": "334",
+      "name": "Huntress",
+      "identity": "Helena Rosa Bertinelli"
+    },
+    {
+      "id": "339",
+      "name": "Iceman",
+      "identity": "Bobby Drake"
+    },
+    {
+      "id": "344",
+      "name": "Invisible Woman",
+      "identity": "Susan Storm Richards"
+    },
+    {
+      "id": "345",
+      "name": "Iron Fist",
+      "identity": "Danny Rand"
+    },
+    {
+      "id": "346",
+      "name": "Iron Man",
+      "identity": "Tony Stark"
+    },
+    {
+      "id": "351",
+      "name": "Jack-Jack",
+      "identity": "Jack-Jack Parr"
+    },
+    {
+      "id": "356",
+      "name": "Jean Grey",
+      "identity": "Jean Grey"
+    },
+    {
+      "id": "360",
+      "name": "Jessica Cruz",
+      "identity": "Jessica Cruz"
+    },
+    {
+      "id": "361",
+      "name": "Jessica Jones",
+      "identity": "Jessica Campbell Jones Cage"
+    },
+    {
+      "id": "372",
+      "name": "Jubilee",
+      "identity": "Jubilation Lee"
+    },
+    {
+      "id": "384",
+      "name": "Kid Flash",
+      "identity": "Wallace Rudolph West"
+    },
+    {
+      "id": "396",
+      "name": "Krypto",
+      "identity": "Krypto the Superdog"
+    },
+    {
+      "id": "397",
+      "name": "Kyle Rayner",
+      "identity": "Kyle Rayner"
+    },
+    {
+      "id": "404",
+      "name": "Leonardo",
+      "identity": "Leonardo"
+    },
+    {
+      "id": "416",
+      "name": "Luke Cage",
+      "identity": "Luke Cage"
+    },
+    {
+      "id": "431",
+      "name": "Mantis",
+      "identity": "—"
+    },
+    {
+      "id": "432",
+      "name": "Martian Manhunter",
+      "identity": "J'onn J'onzz"
+    },
+    {
+      "id": "441",
+      "name": "Medusa",
+      "identity": "Medusalith Amaquelin Boltagon"
+    },
+    {
+      "id": "444",
+      "name": "Mera",
+      "identity": "Mera"
+    },
+    {
+      "id": "450",
+      "name": "Michelangelo",
+      "identity": "—"
+    },
+    {
+      "id": "455",
+      "name": "Miss Martian",
+      "identity": "M'gann M'orzz"
+    },
+    {
+      "id": "456",
+      "name": "Mister Fantastic",
+      "identity": "Reed Richards"
+    },
+    {
+      "id": "462",
+      "name": "Mockingbird",
+      "identity": "Barbara Morse"
+    },
+    {
+      "id": "476",
+      "name": "Mr Incredible",
+      "identity": "Robert Parr"
+    },
+    {
+      "id": "478",
+      "name": "Multiple Man",
+      "identity": "James Arthur"
+    },
+    {
+      "id": "485",
+      "name": "Naruto Uzumaki",
+      "identity": "—"
+    },
+    {
+      "id": "488",
+      "name": "Negasonic Teenage Warhead",
+      "identity": "Ellie Phimister"
+    },
+    {
+      "id": "489",
+      "name": "Nick Fury",
+      "identity": "Nicholas Joseph Fury"
+    },
+    {
+      "id": "490",
+      "name": "Nightcrawler",
+      "identity": "Kurt Wagner"
+    },
+    {
+      "id": "496",
+      "name": "Nova",
+      "identity": "Richard Rider"
+    },
+    {
+      "id": "520",
+      "name": "Plastic Man",
+      "identity": "Patrick O'Brian"
+    },
+    {
+      "id": "523",
+      "name": "Polaris",
+      "identity": "Lorna Dane"
+    },
+    {
+      "id": "524",
+      "name": "Power Girl",
+      "identity": "Kara Zor-L"
+    },
+    {
+      "id": "527",
+      "name": "Professor X",
+      "identity": "Charles Francis Xavier"
+    },
+    {
+      "id": "529",
+      "name": "Psylocke",
+      "identity": "Elizabeth Braddock"
+    },
+    {
+      "id": "536",
+      "name": "Quicksilver",
+      "identity": "Pietro Django Maximoff"
+    },
+    {
+      "id": "541",
+      "name": "Raphael",
+      "identity": "—"
+    },
+    {
+      "id": "545",
+      "name": "Red Arrow",
+      "identity": "Roy Harper"
+    },
+    {
+      "id": "549",
+      "name": "Red Robin",
+      "identity": "Tim Drake"
+    },
+    {
+      "id": "551",
+      "name": "Red Tornado",
+      "identity": "John Smith"
+    },
+    {
+      "id": "566",
+      "name": "Rocket Raccoon",
+      "identity": "Rocket Raccoon"
+    },
+    {
+      "id": "586",
+      "name": "Shadowcat",
+      "identity": "Kitty Pryde"
+    },
+    {
+      "id": "587",
+      "name": "Shang-Chi",
+      "identity": "Shang-Chi"
+    },
+    {
+      "id": "589",
+      "name": "She-Hulk",
+      "identity": "Jennifer Walters"
+    },
+    {
+      "id": "594",
+      "name": "Sif",
+      "identity": "Sif"
+    },
+    {
+      "id": "595",
+      "name": "Silk",
+      "identity": "Cindy Moon"
+    },
+    {
+      "id": "598",
+      "name": "Silver Surfer",
+      "identity": "Norrin Radd"
+    },
+    {
+      "id": "611",
+      "name": "Space Ghost",
+      "identity": "—"
+    },
+    {
+      "id": "618",
+      "name": "Spider-Girl",
+      "identity": "May 'Mayday' Parker"
+    },
+    {
+      "id": "619",
+      "name": "Spider-Gwen",
+      "identity": "Gwen Stacy"
+    },
+    {
+      "id": "620",
+      "name": "Spider-Man",
+      "identity": "Peter Parker"
+    },
+    {
+      "id": "623",
+      "name": "Spider-Woman",
+      "identity": "Jessica Drew"
+    },
+    {
+      "id": "630",
+      "name": "Star-Lord",
+      "identity": "Peter Jason Quill"
+    },
+    {
+      "id": "632",
+      "name": "Starfire",
+      "identity": "Koriand'r"
+    },
+    {
+      "id": "633",
+      "name": "Stargirl",
+      "identity": "Courtney Whitmore"
+    },
+    {
+      "id": "634",
+      "name": "Static",
+      "identity": "Virgil Hawkins"
+    },
+    {
+      "id": "635",
+      "name": "Steel",
+      "identity": "John Henry Irons"
+    },
+    {
+      "id": "638",
+      "name": "Storm",
+      "identity": "Ororo Munroe"
+    },
+    {
+      "id": "640",
+      "name": "Sunspot",
+      "identity": "Roberto DaCosta"
+    },
+    {
+      "id": "643",
+      "name": "Supergirl",
+      "identity": "Kara Zor-El"
+    },
+    {
+      "id": "644",
+      "name": "Superman",
+      "identity": "Clark Kent"
+    },
+    {
+      "id": "658",
+      "name": "Thing",
+      "identity": "Ben Grimm"
+    },
+    {
+      "id": "659",
+      "name": "Thor",
+      "identity": "Thor Odinson"
+    },
+    {
+      "id": "703",
+      "name": "War Machine",
+      "identity": "James Rupert Rhodes"
+    },
+    {
+      "id": "717",
+      "name": "Wolverine",
+      "identity": "Logan"
+    },
+    {
+      "id": "718",
+      "name": "Wonder Girl",
+      "identity": "Cassandra Elizabeth Sandsmark"
+    },
+    {
+      "id": "720",
+      "name": "Wonder Woman",
+      "identity": "Diana Prince"
+    },
+    {
+      "id": "723",
+      "name": "X-23",
+      "identity": "Laura Kinney"
+    },
+    {
+      "id": "729",
+      "name": "Yoda",
+      "identity": "Yoda"
+    },
+    {
+      "id": "730",
+      "name": "Zatanna",
+      "identity": "Zatanna Zatara"
+    }
+  ]
+}
