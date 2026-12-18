@@ -5,7 +5,7 @@ Foram estruturados 20 dossiês por personagem, com continuidade identificada qua
 
 - 12 personagens têm pelo menos uma sugestão de dimensão.
 - 8 permaneceram sem nota nova por evidência insuficiente ou por ambiguidade de identidade.
-- 16 valores são sugestões editoriais provisórias; nenhum foi integrado ao banco.
+- 15 valores são sugestões editoriais provisórias; nenhum foi integrado ao banco.
 - As dimensões foram avaliadas por evidência narrativa ou caracterização oficial, não por atributos de jogo.
 
 ## Personagens e encaminhamento
@@ -71,7 +71,7 @@ Foram estruturados 20 dossiês por personagem, com continuidade identificada qua
   - Ressalva: Sem nota nova. Não inferir controle emocional ou coragem de poderes, raiva, transformação ou situações de combate.
 
 ## Integridade e limitações
-1. Os IDs foram conferidos na API bruta da Akabab (731 registros). A presença de cada um no catálogo filtrado de 563 personagens do aplicativo ainda precisa ser reconciliada. O ID upstream não deve ser tratado automaticamente como posição no catálogo filtrado.
+1. Os IDs foram conferidos na API bruta da Akabab (731 registros). A inspeção de src/index.js na main mostra que o Worker carrega all.json e devolve o array inteiro, sem filtro ou truncamento: a contagem esperada pelo código atual é 731, não 563. O endpoint de diagnóstico publicado não pôde ser lido diretamente nesta rodada; portanto, 731 é a contagem esperada pelo código-fonte e pelo arquivo upstream, não uma confirmação ao vivo do Worker.
 2. Não houve sobreposição com os dois pilotos híbridos nem com os arquivos de expansão 003–006 disponíveis nesta branch. Os arquivos nominais dos lotes históricos 001–002 não estavam disponíveis aqui; a deduplicação com eles continua pendente.
 3. Perfis com identidades/continuidades compartilhadas (Hawkgirl, Captain America, Hawkeye, Spider-Man e Hulk) foram mantidos sem nota quando a fonte misturava versões ou não oferecia sinais específicos.
 4. Notas L3 são inferências editoriais controladas e precisam de revisão antes de qualquer integração.
