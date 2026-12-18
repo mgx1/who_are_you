@@ -48,19 +48,18 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .universe{font:800 13px 'Barlow Condensed';letter-spacing:2px;background:var(--yellow);display:inline-block;padding:7px 10px;border:2px solid var(--ink)}
 .match{font:clamp(42px,8vw,64px) Bangers;color:var(--red);white-space:nowrap}
 .result-desc{font-size:15px;line-height:1.7;max-width:700px;color:#393346;margin:22px 0}
-.insight{background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 #d8d0c3;padding:17px;margin:18px 0;color:#393346;line-height:1.7}.insight h3{font:26px Bangers;color:var(--red);margin:0 0 8px}.insight p{margin:8px 0}.insight strong{color:var(--ink)}.trait-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.trait-tag{background:var(--yellow);border:2px solid var(--ink);padding:5px 9px;font:800 12px 'Barlow Condensed';text-transform:uppercase}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:22px 0}
-.stat{background:#eee6d8;padding:12px;border:2px solid var(--ink)}
+.result-panels{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.insight{background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 #d8d0c3;padding:17px;margin:0;color:#393346;line-height:1.65;min-width:0}.insight h3{font:26px Bangers;color:var(--red);margin:0 0 8px}.insight p{margin:8px 0}.insight strong{color:var(--ink)}.trait-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.trait-tag{background:var(--yellow);border:2px solid var(--ink);padding:5px 9px;font:800 12px 'Barlow Condensed';text-transform:uppercase}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
+.stat{background:#eee6d8;padding:10px;border:2px solid var(--ink)}
 .stat-head{display:flex;justify-content:space-between;font:800 12px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.5px}
 .bar{height:9px;background:#cfc5b5;margin-top:8px;border:1px solid var(--ink)}.bar i{display:block;height:100%;background:var(--purple)}
-.alt-results{margin-top:25px;border-top:3px dashed #c9beae;padding-top:18px}
-.alt-results h3{font:28px Bangers;margin:0 0 12px}
+.alt-results{margin:0}.alt-results h3{font:28px Bangers;margin:0 0 12px}
 .alt{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #d8d0c3;font-weight:700;font-size:14px}
 .alt small{color:#6f6879;font-weight:500}
 .result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
 .secondary{background:var(--yellow);color:var(--ink)}
 .footer{text-align:center;color:#8e879e;font-size:11px;margin-top:30px;line-height:1.6}
-@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{height:88px;min-height:88px;max-height:88px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
+@media(max-width:700px){.result-panels{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{height:88px;min-height:88px;max-height:88px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr 1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
 </style>
 </head>
 <body>
@@ -90,12 +89,12 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
     <section id="result" class="panel result hidden">
       <div class="result-top"><div><div class="result-label">MAIOR AFINIDADE NARRATIVA ENCONTRADA</div><div class="character" id="charName"></div><div class="universe" id="universe"></div></div><div><div class="match" id="match"></div><div class="result-label" style="text-align:right">AFINIDADE ESTIMADA · NÃO É PROBABILIDADE · <span id="matchContext">PERFIS COM EVIDÊNCIA</span></div></div></div>
       <div id="apiProfile" class="hidden" style="display:flex;gap:18px;align-items:flex-start;margin:20px 0;flex-wrap:wrap"><div id="apiImageFrame" style="width:150px;height:190px;flex:0 0 150px;border:4px solid #171326;box-shadow:5px 5px 0 #ffe14a;background:#e8e1d5;display:flex;align-items:center;justify-content:center;overflow:hidden"><img id="apiPortrait" alt="" style="width:100%;height:100%;object-fit:cover;display:none"></div><div style="flex:1;min-width:180px"><div class="result-label">ARQUIVO DO PERSONAGEM · SUPERHERO API</div><div id="apiIdentity" style="font-weight:800;margin:8px 0;color:#171326"></div><div id="apiMeta" style="font-size:13px;line-height:1.6;color:#393346"></div><div id="apiStatus" style="font-size:12px;line-height:1.5;color:#6f6879;margin-top:8px"></div></div></div><p class="result-desc" id="description"></p>
-      <section class="insight"><h3>POR QUE ESSE PERSONAGEM?</h3><div id="whyMatch"></div></section>
-      <section class="insight"><h3>O QUE SUAS RESPOSTAS REVELAM</h3><div id="answerReading"></div></section>
-      <section class="insight"><h3>O PERFIL DO PERSONAGEM</h3><div id="characterReading"></div></section>
-      <div class="stats" id="stats"></div>
-      <div class="alt-results"><h3>OUTRAS VERSÕES DO SEU DESTINO</h3><p style="font-size:13px;line-height:1.5;color:#393346">As quatro primeiras posições priorizam compatibilidade. Seis vagas adicionais exploram outros personagens para que todos tenham oportunidade real de aparecer; isso não altera a afinidade calculada.</p><div id="alternatives"></div></div>
-      <div class="alt-results"><details id="fullCatalog"><summary style="cursor:pointer;font-weight:800">VER OS 400 PERSONAGENS DO CATÁLOGO</summary><p id="catalogExplanation" style="font-size:13px;line-height:1.6;color:#393346">Todos os personagens permanecem no catálogo. Perfis sem evidência aparecem identificados como não estimáveis, sem receber notas inventadas.</p><div id="allCharacters" style="max-height:520px;overflow:auto"></div></details></div>
+      <div class="result-panels">
+        <section class="insight"><h3>1. POR QUE ESSE PERSONAGEM?</h3><div id="whyMatch"></div></section>
+        <section class="insight"><h3>2. VOCÊ E O PERSONAGEM</h3><div id="answerReading"></div><div id="characterReading"></div></section>
+        <section class="insight"><h3>3. SEU PERFIL EM DADOS</h3><p style="font-size:12px;color:#6f6879;margin-top:0">Indicadores das oito dimensões avaliadas nas suas respostas.</p><div class="stats" id="stats"></div></section>
+        <section class="insight alt-results"><h3>4. OUTRAS COMPATIBILIDADES</h3><p style="font-size:13px;line-height:1.5;color:#393346">As quatro primeiras posições priorizam compatibilidade. As seis vagas seguintes são de descoberta e não representam maior afinidade.</p><div id="alternatives"></div></section>
+      </div>
       <div class="result-actions"><button class="btn" id="restart">REFAZER TESTE ↻</button><button class="btn secondary" id="share">COMPARTILHAR RESULTADO</button></div>
     </section>
   </main>
@@ -270,19 +269,12 @@ function showResult(){
  const matchExplanation=best.length?`<p>O cálculo comparou somente dimensões com evidência narrativa válida em comum. As aproximações mais próximas foram:</p><div class="trait-tags">${best.map(t=>`<span class="trait-tag">${escapeHtml(t.label)}</span>`).join("")}</div><p>${best.map(t=>`<strong>${escapeHtml(t.label)}:</strong> suas respostas indicaram ${t.value}/100 e o dossiê registra ${t.characterValue}/100.`).join(" ")}</p>`:`<p>Este dossiê ainda não contém dimensões narrativas válidas. Por isso, ele recebe apenas a referência neutra do conjunto nesta rodada; nenhuma característica foi presumida.</p>`;
  $("whyMatch").innerHTML=`${matchExplanation}<p><strong>Cobertura:</strong> ${c.coverage}/8 dimensões. <strong>Confiança média da evidência:</strong> ${Math.round(c.evidenceConfidence*100)}%. <strong>Referência neutra:</strong> ${Math.round(c.neutralBaseline)}%. ${c.coverage<8?"Este dossiê é incompleto: as respostas ★ foram usadas para refinar somente as dimensões documentadas nele.":"Este dossiê completo foi comparado com seu perfil formado pelas 50 perguntas originais."}</p>`;
  const strongest=r.userTraits.slice(0,3);
- $("answerReading").innerHTML=strongest.map(t=>{const ex=t.evidence[0];return `<p><strong>${escapeHtml(t.label[0].toUpperCase()+t.label.slice(1))} (${t.value}/100):</strong> ${escapeHtml(t.meaning)}${ex?` Uma resposta que contribuiu para esse traço foi: “${escapeHtml(ex.answer)}”`:""}</p>`;}).join("");
- const evidenceHtml=r.shared.length?r.shared.map(item=>{
-  const links=(item.sources||[]).map(url=>`<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">fonte</a>`).join(" · ");
-  return `<p><strong>${escapeHtml(item.label)} (${item.characterValue}/100)</strong> — ${escapeHtml(item.rationale)} <small>Confiança: ${escapeHtml(item.confidence)} · evidência: ${escapeHtml(item.evidenceLevel)}</small> ${links}</p>`;
- }).join(""):"<p>Não há dimensões narrativas válidas neste dossiê. A ausência de informação não foi convertida em uma nota de personalidade.</p>";
- $("characterReading").innerHTML=`<p><strong>Identidade:</strong> ${escapeHtml(c.identity||"Não especificada")}. <strong>Continuidade:</strong> ${escapeHtml(c.continuity)} </p><p><strong>Status do dossiê:</strong> ${escapeHtml(c.continuityStatus)}. ${c.identityNote?`<strong>Observação:</strong> ${escapeHtml(c.identityNote)} `:""}As notas são estimativas narrativas provisórias, não avaliações psicológicas oficiais.</p>${evidenceHtml}`;
- $("apiProfile").classList.add("hidden");enrichResultFromApi(c.name,c.apiId);
- const chosen=r.userTraits.slice(0,4);
- $("stats").innerHTML=chosen.map(t=>`<div class="stat"><div class="stat-head"><span>${escapeHtml(t.label)}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
- $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map(item=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"vaga de descoberta":"alta compatibilidade"}${item.coverage===0?" · sem evidência narrativa":""}</small></span><span>${item.coverage===0?"sem dados":Math.round(item.score)+"%"}</span></div>`).join("");
- const noEvidence=r.ranked.filter(item=>item.coverage===0).length;
- $("catalogExplanation").textContent=`Todos os ${r.ranked.length} personagens continuam disponíveis. ${noEvidence} ainda não têm evidência narrativa suficiente para estimar uma afinidade individual; eles não foram excluídos nem receberam características inventadas.`;
- $("allCharacters").innerHTML=r.ranked.map((item,index)=>`<div class="alt"><span>${index+1}. ${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.coverage===0?"sem evidência — não estimável":item.coverage<8?"evidência parcial":"evidência completa"}</small></span><span>${item.coverage===0?"—":Math.round(item.score)+"%"}</span></div>`).join("");
+ $("answerReading").innerHTML=`<p>O resultado sugere pontos de aproximação entre seu jeito de responder e o perfil narrativo de <strong>${escapeHtml(c.name)}</strong>. Não significa que vocês sejam iguais: é uma leitura de tendências, não um diagnóstico.</p>`+strongest.map(t=>{const item=r.shared.find(x=>x.key===t.key);return `<p><strong>${escapeHtml(t.label[0].toUpperCase()+t.label.slice(1))} (${t.value}/100):</strong> ${escapeHtml(t.meaning)}${item?` No personagem, essa dimensão aparece como ${item.characterValue}/100.`:""}</p>`;}).join("");
+ const evidenceHtml=r.shared.length?r.shared.slice(0,3).map(item=>`<p><strong>${escapeHtml(item.label)}:</strong> ${escapeHtml(item.rationale)} <small>Confiança da evidência: ${escapeHtml(item.confidence)}.</small></p>`).join(""):"<p>O dossiê ainda não tem evidências suficientes para uma comparação detalhada. Nenhuma característica foi presumida.</p>";
+ $("characterReading").innerHTML=`<p><strong>O que aproxima vocês:</strong> ${escapeHtml(c.identity||"Perfil não especificado")}. <strong>Continuidade analisada:</strong> ${escapeHtml(c.continuity)}.</p>${evidenceHtml}<p style="font-size:12px;color:#6f6879">Leitura baseada nas respostas e nas evidências narrativas disponíveis para este personagem.</p>`;
+ $("apiProfile").classList.add("hidden");
+ $("stats").innerHTML=r.userTraits.map(t=>`<div class="stat"><div class="stat-head"><span>${escapeHtml(t.label)}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
+ $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${item.coverage===0?"não estimável":Math.round(item.score)+"%"}</span></div>`).join("");
  $("progress").style.width="100%";show("result");
 }
 $("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert("Não foi possível carregar o catálogo completo de personagens. Verifique a conexão e tente novamente.");return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
