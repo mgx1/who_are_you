@@ -40,10 +40,11 @@ function seededRandom(seed = 20261217) {
 
 const profileData = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
 if (!Array.isArray(profileData.profiles)) throw new Error("Dataset de perfis narrativos inválido.");
-const characters = profileData.profiles
-  .map(profile => buildNarrativeProfile(profile))
-  .filter(profile => profile.continuityEligible && profile.validDimensionCount >= MIN_COMMON_DIMENSIONS);
-if (!characters.length) throw new Error("Nenhum perfil tem pelo menos três dimensões narrativas válidas e continuidade delimitada.");
+const characters = profileData.profiles.map(profile => buildNarrativeProfile(profile));
+const eligibleCharacters = characters.filter(profile => profile.continuityEligible && profile.validDimensionCount >= MIN_COMMON_DIMENSIONS);
+const pendingContinuity = characters.filter(profile => !profile.continuityEligible).length;
+const insufficientEvidence = characters.filter(profile => profile.continuityEligible && profile.validDimensionCount < MIN_COMMON_DIMENSIONS).length;
+if (eligibleCharacters.length < 3) throw new Error("Nenhum conjunto suficiente de perfis narrativos elegíveis.");
 
 const stats = questionStats();
 const random = seededRandom();
@@ -67,7 +68,10 @@ topScores.sort((a, b) => a - b);
 const percentile = p => topScores[Math.floor((topScores.length - 1) * p)];
 console.log("Simulação offline: sem depender da API de catálogo ou de imagens.");
 console.log(`Dossiês narrativos: ${profileData.profiles.length}`);
-console.log(`Perfis elegíveis (mínimo 3 dimensões): ${characters.length}`);
+console.log(`Perfis carregados no teste: ${characters.length}`);
+console.log(`Elegíveis para ranking: ${eligibleCharacters.length}`);
+console.log(`Excluídos por continuidade pendente: ${pendingContinuity}`);
+console.log(`Excluídos por evidência insuficiente: ${insufficientEvidence}`);
 console.log(`Simulações: ${RUNS.toLocaleString("pt-BR")}`);
 console.log(`Personagens diferentes que venceram ao menos uma vez: ${ranking.length}`);
 console.log(`Concentração dos 3 resultados mais frequentes: ${top3Share.toFixed(2)}%`);
