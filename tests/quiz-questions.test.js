@@ -2,10 +2,10 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { dimensions, questions } from "../public/quiz-data.js";
 
-test("quiz contém 50 perguntas originais e exatamente 35 especiais intercaladas", () => {
-  assert.equal(questions.length, 85);
+test("quiz contém 50 perguntas originais e exatamente 40 especiais intercaladas", () => {
+  assert.equal(questions.length, 90);
   const starred = questions.filter(question => question.star === true);
-  assert.equal(starred.length, 35);
+  assert.equal(starred.length, 40);
   assert.equal(questions.filter(question => !question.star).length, 50);
   assert.ok(questions.some((question, index) => question.star && index > 0 && !questions[index - 1].star));
   assert.ok(questions.some((question, index) => question.star && index < questions.length - 1 && !questions[index + 1].star));
@@ -27,7 +27,7 @@ test("todas as perguntas têm quatro alternativas e pontuam apenas dimensões v�
   }
 });
 
-test("as 35 perguntas especiais cobrem as oito dimensões e têm foco declarado", () => {
+test("as 40 perguntas especiais cobrem as oito dimensões e têm foco declarado", () => {
   const starred = questions.filter(question => question.star);
   const focuses = new Set(starred.map(question => question.focus));
   assert.deepEqual([...focuses].sort(), [...dimensions].sort());
