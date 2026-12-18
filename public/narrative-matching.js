@@ -42,7 +42,8 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
     universe: profile.publisher || catalogCharacter?.publisher || "UNIVERSO NÃO IDENTIFICADO",
     identity: profile.identity || null,
     continuity: profile.continuity || "Continuidade não especificada no dossiê.",
-    continuityStatus: profile.continuityStatus || "unreviewed",
+    continuityStatus: profile.continuityStatus || "provisional-identity",
+    continuityEligible: !/needs-delimitation|identity-or-continuity-needs-review|source-review-pending|catalog-metadata-only|continuity-unresolved/i.test(profile.continuityStatus || ""),
     identityNote: profile.identityNote || null,
     dossier: profile.dossier || null,
     sources: profile.sources || [],
@@ -57,6 +58,7 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
 export function rankNarrativeProfiles(userTraits, profiles, minimum = MIN_COMMON_DIMENSIONS) {
   const ranked = [];
   for (const profile of profiles) {
+    if (profile.continuityEligible === false) continue;
     const shared = Object.entries(profile.dimensions || {})
       .filter(([key, dimension]) => Number.isFinite(userTraits[key]) && isUsableDimension(dimension, profile.sources || []))
       .map(([key, dimension]) => ({
