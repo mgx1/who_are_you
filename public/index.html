@@ -32,7 +32,7 @@ h1 span{color:var(--red);text-shadow:4px 4px 0 var(--yellow)}
 .progress{height:12px;background:#393346;border:2px solid #080610;margin-bottom:24px;overflow:hidden}
 .progress>div{height:100%;width:0;background:var(--yellow);transition:width .25s}
 .question-card{padding:clamp(20px,5vw,38px)}
-.qnum{font:800 13px 'Barlow Condensed';letter-spacing:2px;color:var(--red)}
+.qnum{font:800 13px 'Barlow Condensed';letter-spacing:2px;color:var(--red)}.qnum.starred{color:#a66b00;text-shadow:0 1px 0 #ffe14a}
 h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .answers{display:grid;grid-template-columns:1fr 1fr;gap:13px}
 .answer{min-height:100px;text-align:left;padding:16px;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 #d8d0c3;color:var(--ink);cursor:pointer;font:700 15px/1.45 Inter;transition:.12s;position:relative}
@@ -73,7 +73,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <p class="lead">Heróis, vilões, anti-heróis e lendas de universos diferentes. Responda às situações, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
       <button class="btn" id="start">INICIAR TESTE →</button>
-      <div class="note" id="catalogStatus">50 perguntas · aproximadamente 10 a 15 minutos · comparação com perfis narrativos documentados</div>
+      <div class="note" id="catalogStatus">85 perguntas · 35 perguntas especiais marcadas com ★ · aproximadamente 15 a 20 minutos · comparação com perfis narrativos documentados</div>
     </section>
 
     <section id="quiz" class="hidden">
@@ -153,7 +153,7 @@ const $=id=>document.getElementById(id);
 function show(id){["home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id));window.scrollTo({top:0,behavior:"smooth"});}
 function renderQuestion(){
  const q=questions[current];$("counter").textContent=`PERGUNTA ${String(current+1).padStart(2,"0")} / ${questions.length}`;
- $("qnum").textContent=`DOSSIÊ ${String(current+1).padStart(2,"0")}`;$("prompt").textContent=q.q;
+ $("qnum").textContent=q.star?"★ PERGUNTA ESPECIAL":"DOSSIÊ";$("qnum").classList.toggle("starred",Boolean(q.star));$("prompt").textContent=q.q;
  $("progress").style.width=`${current/questions.length*100}%`;
  $("answers").innerHTML="";
  q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{answers[current]=i;renderQuestion();};$("answers").appendChild(b);});
