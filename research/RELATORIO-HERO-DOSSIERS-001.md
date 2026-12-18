@@ -25,7 +25,6 @@ A rodada mantém 50 registros. O JSON registra os IDs exatos da Superhero API, i
 | 38 | Aquaman (Arthur Curry) | Lealdade 82; Independência 78 | L2/L3; independência é inferência editorial. |
 | 66 | Batgirl (Cassandra Cain) | Independência 88; Justiça 82; Empatia 84 | L1/L2; ações específicas e caracterização editorial. |
 | 68 | Batgirl (Stephanie Brown) | Independência 86; Justiça 82 | L1; decisão de enfrentar os crimes do pai. |
-| 69 | Batman (Terry McGinnis) | Sem nota | Continuidade Batman Beyond/Earth-12 identificada; evidência psicológica insuficiente. |
 | 70 | Batman (Bruce Wayne) | Justiça 88; Estratégia 86 | L2; motivação protetiva e preparação descritas pela DC; requer validação em histórias. |
 | 71 | Batman II (Dick Grayson) | Independência 88 | L2; decisão de construir identidade própria distinta de Bruce. |
 | 73 | Batwoman (Kate Kane) | Independência 86; Justiça 84 | L1/L2; manter a continuidade de Kate Kane. |
@@ -35,7 +34,7 @@ A rodada mantém 50 registros. O JSON registra os IDs exatos da Superhero API, i
 | 194 | Cyborg (Victor Stone) | Empatia 82; Justiça 84 | L2; escolha de salvar inocentes e proteger a Terra. |
 | 201 | Daredevil (Matt Murdock) | Justiça 94; Lealdade 76 | L2/L3; lealdade é inferência mais fraca. |
 
-Observação: o ID 69 aparece na tabela de notas apenas para registrar explicitamente a ausência de pontuação; não conta entre os 11 perfis com sugestões. O total correto de perfis com sugestões é **10**.
+Observação: Terry McGinnis (ID 69) permanece sem nota no JSON. O total de perfis com sugestões é **11**.
 
 ## Casos deliberadamente sem pontuação nesta rodada
 
