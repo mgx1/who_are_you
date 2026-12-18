@@ -100,6 +100,31 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .secondary{background:var(--yellow);color:var(--ink)}
 .footer{text-align:center;color:#8e879e;font-size:11px;margin-top:30px;line-height:1.6}
 @media(max-width:700px){.result-panels{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{height:88px;min-height:88px;max-height:88px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr 1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
+
+/* Cinematic result reveal */
+.reveal-overlay{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at 50% 42%,rgba(72,39,103,.96),rgba(8,6,15,.985) 68%);overflow:hidden}
+.reveal-overlay:before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg,rgba(255,225,74,.045) 0deg 1deg,transparent 1deg 12deg);animation:revealSpin 28s linear infinite}
+.reveal-overlay:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 25%,rgba(0,0,0,.58) 100%)}
+.reveal-stage{position:relative;z-index:2;width:min(100%,520px);min-height:min(690px,88vh);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.reveal-eyebrow{font:800 11px Inter,sans-serif;letter-spacing:4px;color:#ffe14a;margin-bottom:18px;animation:revealFlicker 1.4s infinite}
+.reveal-title{font:clamp(42px,10vw,76px)/.88 Bangers,cursive;color:#fff8e9;letter-spacing:2px;text-shadow:4px 4px 0 #f04438,0 0 32px rgba(255,225,74,.3);margin:0 0 16px}
+.reveal-status{font:700 12px Inter,sans-serif;letter-spacing:2px;color:#c9c2d5;text-transform:uppercase;min-height:18px}
+.reveal-meter{width:min(78%,340px);height:5px;background:rgba(255,255,255,.14);margin:24px auto 30px;overflow:hidden;border-radius:9px}
+.reveal-meter i{display:block;width:0;height:100%;background:linear-gradient(90deg,#8057e8,#ffe14a,#f04438);box-shadow:0 0 18px #ffe14a;transition:width .65s ease}
+.reveal-portrait-wrap{position:relative;width:min(66vw,300px);height:min(48vh,370px);min-height:230px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.reveal-ring{position:absolute;width:100%;aspect-ratio:1;border:1px solid rgba(255,225,74,.55);border-radius:50%;box-shadow:0 0 35px rgba(128,87,232,.45),inset 0 0 35px rgba(128,87,232,.25);animation:revealPulse 2.5s ease-in-out infinite}
+.reveal-ring:before,.reveal-ring:after{content:"";position:absolute;inset:9%;border:1px solid rgba(255,255,255,.3);border-radius:50%;transform:scaleX(.7) rotate(45deg)}
+.reveal-ring:after{inset:18%;border-color:rgba(240,68,56,.5);transform:scaleX(.8) rotate(-35deg)}
+.reveal-silhouette{position:relative;z-index:1;width:78%;height:90%;object-fit:contain;filter:brightness(0) saturate(100%) drop-shadow(0 0 25px rgba(255,225,74,.7));opacity:.8;transition:filter .8s ease,opacity .8s ease,transform .8s ease;transform:scale(.88)}
+.reveal-overlay.is-revealed .reveal-silhouette{filter:drop-shadow(0 0 22px rgba(255,225,74,.7)) drop-shadow(0 0 55px rgba(128,87,232,.8));opacity:1;transform:scale(1)}
+.reveal-name{font:clamp(38px,9vw,64px)/.9 Bangers,cursive;color:#ffe14a;letter-spacing:1px;text-shadow:3px 3px 0 #f04438;min-height:58px;opacity:0;transform:translateY(18px) scale(.9);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.reveal-overlay.is-revealed .reveal-name{opacity:1;transform:translateY(0) scale(1)}
+.reveal-tag{font:800 10px Inter,sans-serif;letter-spacing:3px;color:#fff8e9;margin-top:12px;opacity:0;transition:opacity .6s .2s}
+.reveal-overlay.is-revealed .reveal-tag{opacity:1}
+@keyframes revealSpin{to{transform:rotate(360deg)}}
+@keyframes revealPulse{0%,100%{transform:scale(.94) rotate(0);opacity:.65}50%{transform:scale(1.04) rotate(12deg);opacity:1}}
+@keyframes revealFlicker{0%,100%{opacity:1}50%{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.reveal-overlay:before,.reveal-eyebrow,.reveal-ring{animation:none!important}.reveal-meter i,.reveal-silhouette,.reveal-name,.reveal-tag{transition:none!important}}
 </style>
 </head>
 <body>
@@ -155,6 +180,17 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       </section>
     </section>
   </main>
+  <section id="resultReveal" class="reveal-overlay hidden" aria-live="assertive" aria-label="Revelando seu resultado">
+    <div class="reveal-stage">
+      <div class="reveal-eyebrow">WHO ARE YOU? · MULTIVERSE SCAN</div>
+      <h2 id="revealTitle" class="reveal-title">ANALISANDO<br>SUA ESSÊNCIA</h2>
+      <div id="revealStatus" class="reveal-status">CRUZANDO SUAS RESPOSTAS COM O MULTIVERSO</div>
+      <div class="reveal-meter"><i id="revealMeter"></i></div>
+      <div class="reveal-portrait-wrap"><div class="reveal-ring"></div><img id="revealPortrait" class="reveal-silhouette" alt=""></div>
+      <div id="revealName" class="reveal-name"></div>
+      <div id="revealTag" class="reveal-tag">SUA IDENTIDADE NO MULTIVERSO FOI ENCONTRADA</div>
+    </div>
+  </section>
   <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A afinidade compara suas respostas com dimensões de personalidade sustentadas por evidências narrativas disponíveis. Não representa probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
 </div>
 <script type="module">
@@ -321,6 +357,23 @@ function escapeHtml(value){
   return "&#39;";
  });
 }
+async function revealCharacter(character){
+ const overlay=$("resultReveal"),portrait=$("apiPortrait"),revealPortrait=$("revealPortrait");
+ const title=$("revealTitle"),status=$("revealStatus"),meter=$("revealMeter"),name=$("revealName");
+ overlay.classList.remove("hidden","is-revealed");
+ title.innerHTML="ANALISANDO<br>SUA ESSÊNCIA";status.textContent="CRUZANDO SUAS RESPOSTAS COM O MULTIVERSO";meter.style.width="8%";name.textContent="";
+ revealPortrait.removeAttribute("src");revealPortrait.style.opacity=".0";
+ const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+ await pause(650);meter.style.width="36%";status.textContent="IDENTIFICANDO PADRÕES DE PERSONALIDADE";
+ await pause(750);meter.style.width="68%";status.textContent="BUSCANDO SUA AFINIDADE NO MULTIVERSO";
+ if(portrait&&portrait.src&&!portrait.complete)await Promise.race([new Promise(resolve=>{portrait.addEventListener("load",resolve,{once:true});portrait.addEventListener("error",resolve,{once:true});}),pause(1300)]);
+ if(portrait&&portrait.complete&&portrait.naturalWidth){revealPortrait.src=portrait.src;revealPortrait.style.opacity="1";}
+ else{revealPortrait.removeAttribute("src");revealPortrait.style.opacity=".0";}
+ title.innerHTML="SINAL<br>ENCONTRADO";status.textContent="PREPARANDO REVELAÇÃO";meter.style.width="100%";
+ await pause(600);name.textContent=character.name.toUpperCase();overlay.classList.add("is-revealed");
+ title.textContent="SEU ALTER EGO É";
+ await pause(1750);overlay.classList.add("hidden");overlay.classList.remove("is-revealed");
+}
 async function showResult(){
  if(!catalogLoaded){
   $("hint").textContent="Carregando os 102 personagens cadastrados para calcular seu resultado...";
@@ -348,7 +401,7 @@ async function showResult(){
  enrichResultFromApi(c.name,c.apiId);
  $("stats").innerHTML=r.userTraits.map(t=>`<div class="stat"><div class="stat-head"><span>${escapeHtml(t.label)}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
  $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${Math.round(item.score)+"%"}</span></div>`).join("");
- $("progress").style.width="100%";show("result");
+ $("progress").style.width="100%";await revealCharacter(c);show("result");
 }
 $("start").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");loadCharacterCatalog();};
 $("next").onclick=()=>{};
