@@ -1,0 +1,26 @@
+{
+  "questions":  50,
+  "dimensions": 8,
+  "eligibleProfiles": 17,
+  "simulations": 20000,
+  "scoreQuantiles": {"p10":75.5,"p25":78.8,"median":82,"p75":84.8,"p90":87},
+  "winnerDistribution": [
+    {"name":"Adam Strange","count":8253,"percent":41.27},
+    {"name":"Abe Sapien","count":3337,"percent":16.68},
+    {"name":"Abin Sur","count":1857,"percent":9.29},
+    {"name":"Mera","count":1786,"percent":8.93},
+    {"name":"Black Adam (Teth-Adam)","count":1345,"percent":6.73},
+    {"name":"Jyn Erso","count":1277,"percent":6.39},
+    {"name":"Granny Goodness","count":459,"percent":2.3},
+    {"name":"Batgirl (Barbara Gordon)","count":353,"percent":1.76},
+    {"name":"Alfred Pennyworth","count":315,"percent":1.57},
+    {"name":"Luke Skywalker","count":297,"percent":1.49},
+    {"name":"Beast (Hank McCoy)","count":296,"percent":1.48},
+    {"name":"Booster Gold (Michael Jon Carter)","count":161,"percent":0.8},
+    {"name":"Batman (Bruce Wayne)","count":115,"percent":0.57},
+    {"name":"Bishop (Lucas Bishop)","count":69,"percent":0.34},
+    {"name":"Black Lightning (Jefferson Pierce)","count":55,"percent":0.27},
+    {"name":"Cyclops (Scott Summers)","count":25,"percent":0.13}
+  ],
+  "note": "Simulação de estresse com respostas aleatórias, não amostra representativa. Adam Strange continua dominando os resultados."
+}
