@@ -21,7 +21,7 @@
         "https://www.dc.com/characters/arsenal"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": null
+      "editorialCaveat": null
     },
     {
       "apiId": "107",
@@ -33,7 +33,7 @@
         "https://share.marvel.com/comics/discover/702/declan-shalveys-top-picks"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Não generalizar fases/adaptações."
+      "editorialCaveat": "Não generalizar fases/adaptações."
     },
     {
       "apiId": "115",
@@ -45,7 +45,7 @@
         "https://share.marvel.com/comics/discover/1147/blink"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Revisar continuidade e justiça inferida."
+      "editorialCaveat": "Revisar continuidade e justiça inferida."
     },
     {
       "apiId": "126",
@@ -58,7 +58,7 @@
         "https://www.dc.com/blog/2023/08/25/feeling-blue-why-jaime-reyes-is-the-hero-of-the-summer"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Não converter combate em coragem."
+      "editorialCaveat": "Não converter combate em coragem."
     },
     {
       "apiId": "142",
@@ -71,7 +71,7 @@
         "https://www.dc.com/blog/2021/02/01/the-history-of-bumblebee-d-cs-first-african-american-superheroine"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Afastamento familiar não prova empatia."
+      "editorialCaveat": "Afastamento familiar não prova empatia."
     },
     {
       "apiId": "152",
@@ -84,7 +84,7 @@
         "https://www.dc.com/blog/2017/05/16/the-flash-villains-so-cold"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Justiça moderada; código limitado não é altruísmo."
+      "editorialCaveat": "Justiça moderada; código limitado não é altruísmo."
     },
     {
       "apiId": "181",
@@ -96,7 +96,7 @@
         "https://www.dc.com/blog/2014/11/25/the-dctv-secrets-of-the-flash-episode-7-power-outage"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Fonte é da versão televisiva."
+      "editorialCaveat": "Fonte é da versão televisiva."
     },
     {
       "apiId": "184",
@@ -120,7 +120,7 @@
         "https://share.marvel.com/comics/discover/445/colossus"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Caracterização promocional curta."
+      "editorialCaveat": "Caracterização promocional curta."
     },
     {
       "apiId": "212",
@@ -132,7 +132,7 @@
         "https://www.dc.com/characters/deadman"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Não inferir coragem do poder."
+      "editorialCaveat": "Não inferir coragem do poder."
     },
     {
       "apiId": "214",
@@ -144,7 +144,7 @@
         "https://www.dc.com/characters/deadshot"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Lealdade específica à filha; controle é inferência limitada."
+      "editorialCaveat": "Lealdade específica à filha; controle é inferência limitada."
     },
     {
       "apiId": "216",
@@ -156,7 +156,7 @@
         "https://www.dc.com/characters/deathstroke"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Lealdade baixa não significa ausência de afeto."
+      "editorialCaveat": "Lealdade baixa não significa ausência de afeto."
     },
     {
       "apiId": "227",
@@ -168,7 +168,7 @@
         "https://share.marvel.com/comics/discover/934/domino"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Notas inferenciais; não usar poder de probabilidade."
+      "editorialCaveat": "Notas inferenciais; não usar poder de probabilidade."
     },
     {
       "apiId": "263",
@@ -180,7 +180,7 @@
         "https://www.dc.com/characters/jay-garrick"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Lealdade comunitária é inferida."
+      "editorialCaveat": "Lealdade comunitária é inferida."
     },
     {
       "apiId": "274",
@@ -192,7 +192,7 @@
         "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Coragem 90 do Lote 005 segue em patch separado."
+      "editorialCaveat": "Coragem 90 do Lote 005 segue em patch separado."
     },
     {
       "apiId": "278",
@@ -205,7 +205,7 @@
         "https://www.dc.com/blog/2024/01/05/the-rise-and-fall-and-rise-and-fall-and-rise-of-general-zod"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Não inferir coragem/justiça de ser antagonista."
+      "editorialCaveat": "Não inferir coragem/justiça de ser antagonista."
     },
     {
       "apiId": "298",
@@ -217,7 +217,7 @@
         "https://www.dc.com/characters/green-arrow"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Não usar arquearia como traço psicológico."
+      "editorialCaveat": "Não usar arquearia como traço psicológico."
     },
     {
       "apiId": "306",
@@ -229,7 +229,7 @@
         "https://www.dc.com/characters/green-lantern"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Não converter anel/força de vontade em controle."
+      "editorialCaveat": "Não converter anel/força de vontade em controle."
     },
     {
       "apiId": "367",
@@ -241,7 +241,7 @@
         "https://www.dc.com/characters/john-constantine"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Independência é inferência; justiça permanece desconhecida."
+      "editorialCaveat": "Independência é inferência; justiça permanece desconhecida."
     },
     {
       "apiId": "405",
@@ -253,7 +253,7 @@
         "https://www.dc.com/characters/lex-luthor"
       ],
       "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
-      "editorialFlag": "Estratégia não é competência moral."
+      "editorialCaveat": "Estratégia não é competência moral."
     }
   ],
   "findings": {
@@ -262,6 +262,7 @@
     "newScoresAdded": 0,
     "flaggedForReview": 1,
     "flaggedCharacter": "Colossal Boy (Gim Allon)",
-    "note": "Primeiro teste valida dossiê e classificação da evidência; notas antigas preservadas. Uma nota sinalizada porque a fonte registrada é apenas identificação de catálogo, não evidência narrativa."
+    "note": "Primeiro teste valida dossiê e classificação da evidência; notas antigas preservadas. Uma nota sinalizada porque a fonte registrada é apenas identificação de catálogo, não evidência narrativa.",
+    "profilesFlaggedForReview": 1
   }
 }
