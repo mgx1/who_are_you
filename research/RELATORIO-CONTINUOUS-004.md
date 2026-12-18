@@ -1,0 +1,41 @@
+# Revisão híbrida contínua — lote 004 (50 personagens)
+
+## Escopo e seleção
+
+- 50 personagens selecionados do catálogo, IDs acima de 320.
+- Seleção exclui os 130 dossiês já registrados nos cinco lotes híbridos anteriores.
+- O corte acima do ID 320 evita sobreposição com a auditoria global anterior, que já havia revisado os IDs 1–320 e identificado 56 perfis com pontuação narrativa.
+- Este arquivo registra somente a primeira passagem rápida: identificação, continuidade preliminar e fontes de referência. Não é uma rodada de pontuação concluída.
+
+## Resultado da primeira passagem
+
+- 50 personagens listados.
+- 0 novas pontuações atribuídas nesta passagem.
+- 8 dimensões mantidas como null em todos os registros até haver evidência narrativa suficiente.
+- Casos com identidade, editora/metadados ou continuidade que exigem delimitação estão sinalizados individualmente no JSON.
+
+## Alertas metodológicos prioritários
+
+- **Huntress (ID 334):** a API informa publisher “Batgirl III”, mas a identidade indicada é Helena Bertinelli.
+- **Impulse (ID 340):** a API informa publisher “Flash IV”; a identidade é Bart Allen, também associado a Kid Flash II.
+- **Iron Fist (ID 345):** não transferir material sobre Lin Lie para Danny Rand sem confirmar qual identidade o ID representa.
+- **Isis (ID 348):** confirmar a identidade específica antes de usar fontes; há colisões de nome entre franquias.
+- **Jack-Jack (ID 351):** metadado “Dark Horse Comics” não corresponde à origem da personagem em Os Incríveis.
+- **Kevin 11 (ID 382):** metadado “DC Comics” não corresponde à franquia Ben 10.
+- **Kang (ID 379):** múltiplas identidades temporais e variantes; manter pendente para decisão metodológica, sem consolidar variantes automaticamente.
+- **Killer Frost (ID 387):** o codinome foi usado por diferentes personagens; continuidade/portadora precisa ser fixada.
+- **James Bond, Jason Bourne, Katniss Everdeen, Judge Dredd, King Kong, Kirk e Picard:** delimitar a continuidade-base antes de qualquer nota.
+
+## Fontes localizadas nesta passagem
+
+As referências associadas no JSON servem para identificação, continuidade ou enquadramento editorial. Não foram tratadas como evidência psicológica por si só. Entre elas estão páginas oficiais de DC, Marvel, Star Trek, 2000 AD e Dark Horse.
+
+## Próximas passagens
+
+1. **Média:** reunir sinopses, arcos e decisões narrativas para cada personagem, mantendo a continuidade fixa.
+2. **Detalhada:** mapear evidências independentes às oito dimensões, atribuir L1/L2/L3 por dimensão e justificar cada nota; manter null quando insuficiente.
+3. Revisar contradições e casos de identidade múltipla antes de propor qualquer integração.
+
+## Produção
+
+Pesquisa apenas. Nenhuma alteração no banco de produção, ranking, algoritmo, Worker, branch main ou deploy.
