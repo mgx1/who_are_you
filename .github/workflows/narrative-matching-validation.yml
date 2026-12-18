@@ -26,10 +26,10 @@ jobs:
         run: npm install
       - name: Run unit and dataset tests
         run: npm test
-      - name: Simulate 50,000 random answers
+      - name: Simulate three response models (10,000 each)
         run: npm run simulate
         env:
-          SIM_RUNS: 50000
+          SIM_RUNS: 10000
       - name: Smoke test local Worker preview
         run: |
           set -e
