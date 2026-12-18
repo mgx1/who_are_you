@@ -30,6 +30,10 @@
 
 As referências associadas no JSON servem para identificação, continuidade ou enquadramento editorial. Não foram tratadas como evidência psicológica por si só. Entre elas estão páginas oficiais de DC, Marvel, Star Trek, 2000 AD e Dark Horse.
 
+## Atualização da passagem média
+
+Foram examinados os primeiros 20 personagens. O levantamento já identificou fontes editoriais úteis para Hellboy, Huntress, Hope Summers, Impulse, Human Torch, Iron Monger e outros; em diversos casos, porém, as sinopses oficiais ainda não bastam para sustentar notas psicológicas. Os registros do JSON separam evidência narrativa, lacunas e questões de continuidade. Nenhuma nota foi atribuída nesta etapa.
+
 ## Próximas passagens
 
 1. **Média:** reunir sinopses, arcos e decisões narrativas para cada personagem, mantendo a continuidade fixa.
