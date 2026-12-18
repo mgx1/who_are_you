@@ -75,3 +75,6 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Relatório de Dossiês de Heróis — Passagem 008](./RELATORIO-HERO-DOSSIERS-008.md): revisão de Dick Grayson, Kate Kane e Hank McCoy, sem novas pontuações.
 
 - [Escala de Pontuação Psicológica — 001](./ESCALA-PONTUACAO-PSICOLOGICA-001.md): âncoras 0–100, critérios mínimos de evidência, confiança separada e definições das oito dimensões.
+
+- [Escala de Pontuação Psicológica — 001](./ESCALA-PONTUACAO-PSICOLOGICA-001.md): critérios de evidência e âncoras das oito dimensões.
+- [Integração do Lote de Heróis 001](./INTEGRACAO-HERO-BATCH-001.md): 50 identidades integradas sem importar pontuações provisórias.
