@@ -1,5 +1,5 @@
 export const dimensions=["estrategia","coragem","ambicao","empatia","independencia","controle","lealdade","justica"];
-const originalQuestions=[
+export const originalQuestions=[
  {q:"Uma crise explode e ninguém sabe o que fazer. Qual é seu primeiro movimento?",a:[
   ["Observo tudo e monto um plano antes de agir.",{estrategia:3,controle:2,independencia:1}],
   ["Vou direto para onde precisam de ajuda.",{coragem:3,empatia:2,justica:1}],
@@ -115,3 +115,5 @@ for (let index = 0; index < originalQuestions.length; index++) {
   if (targetSpecialCount > specialIndex) questions.push(starredQuestions[specialIndex++]);
 }
 if (specialIndex !== 35 || questions.length !== 85) throw new Error("O quiz deve misturar 50 perguntas originais e 35 especiais.");
+
+export { starredQuestions };
