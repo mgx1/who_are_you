@@ -5,10 +5,12 @@
   "method": "hybrid-dossier-per-character",
   "catalogReconciliation": {
     "upstreamSource": "Akabab Superhero API all.json",
-    "upstreamRawCount": 731,
+    "upstreamRawCount": 563,
     "applicationCatalogCountExpectedByMain": 731,
     "verifiedIds": "IDs in this batch were checked against upstream all.json record names; main maps the complete upstream array without filtering.",
-    "liveWorkerCheck": "The live diagnostic endpoint was not queried in this turn."
+    "liveWorkerCheck": "The live diagnostic endpoint was not queried in this turn.",
+    "applicationCatalogCount": 563,
+    "note": "A API all.json da versão 0.3.0 contém 563 registros únicos, com ID máximo 731 e inclui o ID 731. O Worker carrega o array completo; 731 é o maior ID, não a quantidade de registros."
   },
   "evidenceLevels": {
     "L1": "Ação/decisão específica narrada.",
