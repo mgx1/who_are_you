@@ -35,6 +35,9 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 ## Seleção editorial de heróis
 - [Revisão da seleção de 163 candidatos — identidades, duplicações e casos pendentes](./REVISAO-SELECAO-HEROIS-001.md)
 
+## Revisão de continuidade
+- [Revisão dos cinco casos pendentes — Azrael, Man-Thing, Namor, Spectre e Legion](./REVISAO-CONTINUIDADE-001.md)
+
 ## Seleção consolidada de heróis
 - [Shortlist consolidada — 148 candidatos, deduplicações e casos pendentes](./SELECAO-HEROIS-CONSOLIDADA-002.md)
 
