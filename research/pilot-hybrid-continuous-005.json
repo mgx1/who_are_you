@@ -131,7 +131,10 @@
       "firstAppearance": "As Pitcher-Man in 1954",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Advertising mascot rather than a conventional narrative character; decide whether the current personality instrument applies.",
-      "sources": [],
+      "sources": [
+        "https://www.dictionary.com/culture/fictional-characters/kool-aid-man",
+        "https://advertisingweek.com/aw360/news/the-history-of-kool-aid-man/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -147,11 +150,20 @@
       },
       "continuity": "publisher not identified",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dictionary.com/culture/fictional-characters/kool-aid-man",
+            "description": "Official or specialist secondary source; limits recorded"
+          },
+          {
+            "url": "https://advertisingweek.com/aw360/news/the-history-of-kool-aid-man/",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The sources identify Kool-Aid Man as a commercial mascot known for cheerful appearances in advertisements, not a character with a stable narrative canon. The available stories are short promotional scenarios and do not provide enough independent choices for the eight-dimensional instrument.",
+        "openQuestions": "Method decision required: exclude as non-comparable mascot or build a separate advertising-character protocol. Do not fabricate eight personality values.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -167,7 +179,10 @@
       "firstAppearance": "Spectacular Spider-Man #243 (1997)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.guiadosquadrinhos.com/personagem/kraven-ii-%28alexei-sergeievich-alyosha-kravinoff%29/3152",
+        "https://clixnexus.com/article.php?aid=118&title=Who+the+Clix%3F+Alyosha+Kraven"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -183,11 +198,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.guiadosquadrinhos.com/personagem/kraven-ii-%28alexei-sergeievich-alyosha-kravinoff%29/3152",
+            "description": "Official or specialist secondary source; limits recorded"
+          },
+          {
+            "url": "https://clixnexus.com/article.php?aid=118&title=Who+the+Clix%3F+Alyosha+Kraven",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Specialist comics references describe Alyosha as seeking to understand his father Sergei's suicide and initially fighting Calypso alongside Spider-Man, before later returning to antagonism. This offers leads for empathy, independence, and ambivalence, but the evidence is secondary and his motives shift.",
+        "openQuestions": "Review Spectacular Spider-Man #243 onward and later Kravinoff stories; distinguish Alyosha from Sergei and other successors.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -749,7 +773,9 @@
       "firstAppearance": "Amazing Spider-Man #8 (1964)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Living_Brain"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -765,11 +791,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Living_Brain",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The available reference describes the Living Brain as a robot designed to analyze situations and pursue programmed goals, with later versions and appearances varying. Agency and whether the entity has independent motives are unresolved.",
+        "openQuestions": "Review Amazing Spider-Man #8 and later appearances; decide whether programmed behavior qualifies as character agency before scoring.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -914,7 +945,10 @@
       "firstAppearance": "Journey into Mystery Vol. 1 #85",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=-lnNLhBNBi8",
+        "https://comicbook.com/tv-shows/news/loki-comics-to-read-best-marvel-team-ups-crossovers-hero-loki/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -930,11 +964,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=-lnNLhBNBi8",
+            "description": "Official or specialist secondary source; limits recorded"
+          },
+          {
+            "url": "https://comicbook.com/tv-shows/news/loki-comics-to-read-best-marvel-team-ups-crossovers-hero-loki/",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official Marvel 101 frames Loki's schemes around the throne of Asgard. A specialist editorial retrospective describes a later phase in which Loki sacrifices himself to save Freyja and helps end the War of the Realms, then adopts a heroic role. This is evidence of major phase changes, not a single stable profile.",
+        "openQuestions": "Choose Earth-616 comics and define the period or aggregate across a deliberately reviewed arc; do not mix MCU or Kid Loki automatically.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -950,7 +993,9 @@
       "firstAppearance": "Longshot #1 (September, 1985)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/longshot"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -966,11 +1011,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/longshot",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "No usable official Marvel profile with specific narrative decisions was retrieved in this pass. Identity references describe Longshot as a freedom fighter, but that role alone is not evidence.",
+        "openQuestions": "Review Longshot (1985) #1-6 and his X-Men/X-Factor appearances for decisions about freedom, trust, and loyalty; keep scores provisional until verified.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1034,7 +1084,9 @@
       "firstAppearance": "-",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Catalog identity Luna Maximoff; distinguish from other characters named Luna and from child/adult depictions.",
-      "sources": [],
+      "sources": [
+        "https://uncannyxmen.net/characters/luna-maximoff/biography"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1050,11 +1102,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://uncannyxmen.net/characters/luna-maximoff/biography",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "A detailed specialist X-Men biography describes Luna Maximoff as a child whose parents disagreed about her upbringing and whose father wanted her to undergo Terrigenesis despite her initial human status. This raises autonomy and family-pressure questions but needs issue-level context and age-sensitive assessment.",
+        "openQuestions": "Review Fantastic Four #240/#248 and Inhumans/Quicksilver stories; account for her age and avoid assigning adult-level ambition/strategy by default.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1209,7 +1266,9 @@
       "firstAppearance": "New Mutants #18 (1984)",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Cosmic/entity character; verify whether the eight human-centered dimensions can be meaningfully applied.",
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Magus_%28Marvel_Comics%29"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1225,11 +1284,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Magus_%28Marvel_Comics%29",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The available secondary account describes Magus as the Technarchy ruler whose son Warlock flees rather than obey a custom requiring him to kill his father. This provides a conflict around control, tradition, and family, but remains secondary.",
+        "openQuestions": "Verify New Mutants #18-19 and #46-50; determine whether the catalog means the Technarch Magus, not Adam Warlock's future self.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1245,7 +1309,10 @@
       "firstAppearance": "Spawn #75",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Cosmic/entity character; verify whether the eight human-centered dimensions can be meaningfully applied.",
-      "sources": [],
+      "sources": [
+        "https://www.guiadosquadrinhos.com/personagem/senhor-dos-milagres/50113",
+        "https://spawnbrasil.com.br/lista-das-principais-mulheres-em-spawn/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1261,11 +1328,20 @@
       },
       "continuity": "Image Comics",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.guiadosquadrinhos.com/personagem/senhor-dos-milagres/50113",
+            "description": "Official or specialist secondary source; limits recorded"
+          },
+          {
+            "url": "https://spawnbrasil.com.br/lista-das-principais-mulheres-em-spawn/",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "Brazilian comics references describe Man of Miracles/Mother of Existence as a cosmic creator who appears in different forms and rarely intervenes in the affairs of other beings. This is not a conventional human personality arc and the character's identity has been retconned.",
+        "openQuestions": "Decide whether to exclude cosmic entities from the quiz or use a separate non-human rubric; verify retcons and the Spawn continuity.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1420,7 +1496,9 @@
       "firstAppearance": "Tales of Suspense #50 (February, 1964)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/mandarin"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1436,11 +1514,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/mandarin",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "No reliable official Marvel source with specific narrative decisions was retrieved. The character is known as Tony Stark's adversary, but antagonist role and ambition labels are not sufficient evidence.",
+        "openQuestions": "Review Tales of Suspense #50 onward and Iron Man arcs such as 'Dragon Seed'; distinguish classic Mandarin from later retcons and adaptations.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1456,7 +1539,10 @@
       "firstAppearance": "Avengers #112",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.comics.org/character/4384/",
+        "https://www.guiadosquadrinhos.com/personagem/mantis-%28mandy-celestine%29/291"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1472,11 +1558,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/4384/",
+            "description": "Official or specialist secondary source; limits recorded"
+          },
+          {
+            "url": "https://www.guiadosquadrinhos.com/personagem/mantis-%28mandy-celestine%29/291",
+            "description": "Official or specialist secondary source; limits recorded"
+          }
+        ],
+        "narrativeEvidence": "The references establish Mantis's origin, her relationship with the Swordsman, and the Celestial Madonna arc, but do not provide enough direct evidence of her choices. Some continuities also differ because her story continued across publishers.",
+        "openQuestions": "Review Avengers #112-125 and Giant-Size Avengers #1-4; keep original comics Mantis separate from the MCU character.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -2208,5 +2303,5 @@
       }
     }
   ],
-  "mediumPassStatus": "39 of 50 have initial source reviews recorded; remaining 11 are queued. Sources range from official editorial profiles to specialist and secondary references; adaptation and agency limits are explicitly noted."
+  "mediumPassStatus": "50 of 50 have initial source reviews recorded; remaining 0 require source review. Sources and continuity/agency limitations are recorded per profile."
 }
