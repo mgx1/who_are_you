@@ -54,5 +54,9 @@ test("cinco perguntas específicas refinam somente os quatro perfis incompletos 
   );
   assert.equal(targeted.filter(question => question.focus === "coragem").length, 3);
   assert.equal(targeted.filter(question => question.focus === "empatia").length, 2);
-  assert.ok(targeted.every(question => question.targetProfiles.every(id => ["8", "28", "145", "150"].includes(id))));
+  assert.ok(targeted.every(question => question.targetProfiles.length === 1 && ["8", "28", "145", "150"].includes(question.targetProfiles[0])));
+  assert.equal(targeted.filter(question => question.targetProfiles[0] === "8").length, 1);
+  assert.equal(targeted.filter(question => question.targetProfiles[0] === "145").length, 1);
+  assert.equal(targeted.filter(question => question.targetProfiles[0] === "150").length, 1);
+  assert.equal(targeted.filter(question => question.targetProfiles[0] === "28").length, 2);
 });
