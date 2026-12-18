@@ -23,7 +23,7 @@ Fontes:
 
 ## Revisão do questionário e simulação
 
-As 50 perguntas usam quatro alternativas cada. As perguntas 11 a 50 receberam pontuações secundárias específicas para diferenciar melhor os oito traços, evitando que quase todas as respostas repitam exatamente os mesmos quatro perfis. O matching usa somente perfis com pelo menos três dimensões narrativas válidas em comum. Na versão atual, os dossiês 004–011 reúnem 400 registros, dos quais 84 atingem o limiar. Placeholders e dimensões sem fonte/justificativa são tratados como desconhecidos, não como nota 50. A afinidade é uma estimativa do algoritmo, não uma probabilidade.
+As 50 perguntas usam quatro alternativas cada. As perguntas 11 a 50 receberam pontuações secundárias específicas para diferenciar melhor os oito traços, evitando que quase todas as respostas repitam exatamente os mesmos quatro perfis. O matching usa somente perfis com pelo menos três dimensões narrativas válidas em comum. Na versão atual, os dossiês 004–011 reúnem 400 registros, dos quais 75 atingem o limiar após deixar nove casos com continuidade pendente fora do ranking. Placeholders e dimensões sem fonte/justificativa são tratados como desconhecidos, não como nota 50. A afinidade é uma estimativa do algoritmo, não uma probabilidade.
 
 Execute `npm test` para validar o adaptador e o dataset. Para simular a distribuição, execute `npm run simulate` com `CATALOG_URL` apontando para `/api/characters/catalog`. O script usa o mesmo dataset e o mesmo adaptador narrativo do runtime, e roda 50.000 combinações aleatórias (ajustável por `SIM_RUNS`). A simulação mede a frequência de cada personagem como resultado em respostas aleatórias; não é uma previsão de comportamento de usuários reais.
 
