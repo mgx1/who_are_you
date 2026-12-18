@@ -144,7 +144,7 @@ Foram estruturados 20 dossiês adicionais sem repetição com o lote contínuo 0
 ## Integridade
 
 - Os 20 IDs foram conferidos pelo nome no arquivo upstream `all.json` da Akabab.
-- O código atualmente presente em `main/src/index.js` carrega o array integral e o endpoint do catálogo devolve os registros sem filtro. A contagem esperada pelo código permanece 731; a leitura direta do diagnóstico do Worker publicado não foi feita nesta rodada.
+- O código atualmente presente em `main/src/index.js` carrega o array integral e o endpoint do catálogo devolve os registros sem filtro. A contagem esperada pelo código permanece 563 (maior ID: 731); a leitura direta do diagnóstico do Worker publicado não foi feita nesta rodada.
 - A comparação foi feita contra o lote contínuo 001, os pilotos híbridos 001–002 e os arquivos de expansão 003–006. Os arquivos nominais dos dois lotes de evidência mais antigos não estão disponíveis nesta branch; a deduplicação desses dois lotes continua pendente.
 
 ## Método preservado
@@ -160,3 +160,8 @@ Foram estruturados 20 dossiês adicionais sem repetição com o lote contínuo 0
 ## Status de produção
 
 Pesquisa em branch separada. Não altera `main`, banco de produção, ranking, algoritmo ou Worker; não há merge nem deploy.
+
+
+## Correção de contagem do catálogo
+
+A versão `0.3.0` da API contém **563 registros únicos** e o maior identificador é **731**. O Worker devolve o array integral; não há 731 personagens. A afirmação anterior que confundiu quantidade com maior ID foi corrigida.
