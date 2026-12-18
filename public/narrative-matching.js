@@ -124,8 +124,8 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
   return ranked.sort((a, b) => {
     const scoreDifference = b.score - a.score;
     if (Math.abs(scoreDifference) > 1e-9) return scoreDifference;
-    return b.evidenceConfidence - a.evidenceConfidence ||
-      b.coverage - a.coverage ||
+    return b.coverage - a.coverage ||
+      b.evidenceConfidence - a.evidenceConfidence ||
       a.name.localeCompare(b.name) ||
       a.apiId.localeCompare(b.apiId);
   });
