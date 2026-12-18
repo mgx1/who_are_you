@@ -7,6 +7,7 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - [Lote 004 — dados](./evidence-expansion-004.json) · [relatório](./evidence-expansion-004.md)
 - [Lote 005 — dados](./evidence-expansion-005.json) · [relatório](./evidence-expansion-005.md)
 - [Lote 006 — dados](./evidence-expansion-006.json) · [relatório](./evidence-expansion-006.md)
+- [Lote 007 — revisão dos primeiros 50 placeholders](./evidence-expansion-007.json) · [relatório](./evidence-expansion-007.md)
 
 ## Novo método híbrido — piloto
 - [Dados do piloto com 20 personagens](./pilot-hybrid-001.json)
