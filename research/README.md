@@ -35,6 +35,9 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 ## Integração de evidências
 - [Integração 001 — quatro dimensões aplicadas e uma adiada](./evidence-integration-001.json) · [relatório](./evidence-integration-001.md)
 
+## Auditoria do quiz
+- [Auditoria de consumo de perfis narrativos](./quiz-consumption-audit-001.json) · [relatório](./quiz-consumption-audit-001.md)
+
 ## Cobertura acumulada registrada
 - Catálogo: 563 registros.
 - Perfis com alguma pontuação narrativa: 56.
