@@ -141,7 +141,7 @@ async function loadCharacterCatalog(){
   const eligibleCount=characters.filter(profile=>profile.continuityEligible&&profile.validDimensionCount>=MIN_COMMON_DIMENSIONS).length;
   if(characters.length<3||eligibleCount<3)throw new Error("Ainda não há perfis narrativos suficientes para comparar.");
   catalogLoaded=true;
-  status.textContent=`${characters.length} personagens carregados · `NaN` elegíveis para ranking · `NaN` dossiês revisados`;
+  status.textContent=characters.length+" personagens carregados · "+eligibleCount+" elegíveis para ranking · "+narrativeProfileCount+" dossiês revisados";
   return true;
  }catch(error){
   characters=[];
