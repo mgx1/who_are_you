@@ -1,0 +1,591 @@
+{
+  "schemaVersion": "1.0",
+  "researchBatch": "evidence-expansion-009",
+  "baseBranch": "research/evidence-expansion-008",
+  "scope": "Final queue of 49 placeholder profiles not previously reviewed in evidence-expansion-003 through 008; order follows original catalog selection.",
+  "selection": [
+    {
+      "apiId": "237",
+      "name": "Electro"
+    },
+    {
+      "apiId": "238",
+      "name": "Elektra"
+    },
+    {
+      "apiId": "239",
+      "name": "Elle Bishop"
+    },
+    {
+      "apiId": "240",
+      "name": "Elongated Man"
+    },
+    {
+      "apiId": "241",
+      "name": "Emma Frost"
+    },
+    {
+      "apiId": "245",
+      "name": "Ethan Hunt"
+    },
+    {
+      "apiId": "246",
+      "name": "Etrigan"
+    },
+    {
+      "apiId": "247",
+      "name": "Evil Deadpool"
+    },
+    {
+      "apiId": "248",
+      "name": "Evilhawk"
+    },
+    {
+      "apiId": "249",
+      "name": "Exodus"
+    },
+    {
+      "apiId": "251",
+      "name": "Falcon"
+    },
+    {
+      "apiId": "252",
+      "name": "Fallen One II"
+    },
+    {
+      "apiId": "253",
+      "name": "Faora"
+    },
+    {
+      "apiId": "254",
+      "name": "Feral"
+    },
+    {
+      "apiId": "256",
+      "name": "Fin Fang Foom"
+    },
+    {
+      "apiId": "257",
+      "name": "Firebird"
+    },
+    {
+      "apiId": "258",
+      "name": "Firelord"
+    },
+    {
+      "apiId": "259",
+      "name": "Firestar"
+    },
+    {
+      "apiId": "260",
+      "name": "Firestorm (Jason Rusch)"
+    },
+    {
+      "apiId": "261",
+      "name": "Firestorm (Ronald Raymond)"
+    },
+    {
+      "apiId": "265",
+      "name": "Flash II (Barry Allen)"
+    },
+    {
+      "apiId": "266",
+      "name": "Flash III (Wally West)"
+    },
+    {
+      "apiId": "267",
+      "name": "Flash IV (Bart Allen)"
+    },
+    {
+      "apiId": "268",
+      "name": "Forge"
+    },
+    {
+      "apiId": "269",
+      "name": "Franklin Richards"
+    },
+    {
+      "apiId": "270",
+      "name": "Franklin Storm"
+    },
+    {
+      "apiId": "271",
+      "name": "Frenzy"
+    },
+    {
+      "apiId": "273",
+      "name": "Galactus"
+    },
+    {
+      "apiId": "275",
+      "name": "Gamora"
+    },
+    {
+      "apiId": "277",
+      "name": "Gary Bell"
+    },
+    {
+      "apiId": "280",
+      "name": "Ghost Rider (Johnny Blaze)"
+    },
+    {
+      "apiId": "284",
+      "name": "Giganta"
+    },
+    {
+      "apiId": "285",
+      "name": "Gladiator"
+    },
+    {
+      "apiId": "286",
+      "name": "Goblin Queen"
+    },
+    {
+      "apiId": "287",
+      "name": "Godzilla"
+    },
+    {
+      "apiId": "288",
+      "name": "Gog"
+    },
+    {
+      "apiId": "289",
+      "name": "Goku"
+    },
+    {
+      "apiId": "296",
+      "name": "Gravity"
+    },
+    {
+      "apiId": "297",
+      "name": "Greedo"
+    },
+    {
+      "apiId": "299",
+      "name": "Green Goblin (Norman Osborn)"
+    },
+    {
+      "apiId": "300",
+      "name": "Green Goblin II (Harry Osborn)"
+    },
+    {
+      "apiId": "303",
+      "name": "Groot"
+    },
+    {
+      "apiId": "308",
+      "name": "Hancock"
+    },
+    {
+      "apiId": "311",
+      "name": "Havok"
+    },
+    {
+      "apiId": "312",
+      "name": "Hawk"
+    },
+    {
+      "apiId": "314",
+      "name": "Hawkeye II (Kate Bishop)"
+    },
+    {
+      "apiId": "320",
+      "name": "Heat Wave"
+    },
+    {
+      "apiId": "727",
+      "name": "Yellowjacket II (Rita DeMara)"
+    },
+    {
+      "apiId": "728",
+      "name": "Ymir"
+    }
+  ],
+  "reviewedProfiles": [],
+  "recheckedWithoutNewScores": [
+    {
+      "apiId": "237",
+      "name": "Electro",
+      "result": "no_change",
+      "reason": "O material institucional localizado descreve Max Dillon principalmente pela origem dos poderes e pela carreira criminosa. Esses elementos não comprovam uma dimensão psicológica específica; não converter a condição de vilão em ambição ou justiça.",
+      "sources": []
+    },
+    {
+      "apiId": "238",
+      "name": "Elektra",
+      "result": "source_gap",
+      "reason": "Há biografias e adaptações com diferenças entre a Elektra dos quadrinhos e versões audiovisuais. A fonte licenciada localizada resume sua trajetória, mas não fornece cenas primárias nem um recorte suficientemente estável para atribuir uma dimensão com confiança.",
+      "sources": []
+    },
+    {
+      "apiId": "239",
+      "name": "Elle Bishop",
+      "result": "continuity_hold",
+      "reason": "Elle Bishop pertence à série Heroes. Não foi localizada uma fonte oficial narrativa acessível que permita fixar decisões e arco específicos sem recorrer a resumos de fãs.",
+      "sources": []
+    },
+    {
+      "apiId": "240",
+      "name": "Elongated Man",
+      "result": "no_change",
+      "reason": "A DC descreve Ralph Dibny como detetive que investiga mistérios com Sue e apresenta seu papel de aliado do Flash. Competência investigativa não é automaticamente estratégia psicológica; vínculo conjugal, isoladamente, também não basta para pontuar lealdade ou empatia.",
+      "sources": [
+        "https://www.dc.com/graphic-novels/showcase-presents-the-elongated-man-vol-1",
+        "https://www.dc.com/blog/2017/07/31/breaking-news-the-elongated-man-stretches-onto-the-flash",
+        "https://www.dc.com/blog/2019/02/05/ralph-dibny-brings-heart-humor-and-heroism-to-the-flash"
+      ]
+    },
+    {
+      "apiId": "241",
+      "name": "Emma Frost",
+      "result": "continuity_hold",
+      "reason": "Emma Frost muda de antagonista da Hellfire Club para aliada dos X-Men e liderança mutante, com fases e motivações distintas. As páginas localizadas listam confrontos e alianças, mas não sustentam uma nota estável sem recorte de arco.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/1870/jean-grey-and-emma-frosts-comic-history",
+        "https://share.marvel.com/comics/discover/2391/emma-frost-and-tony-starks-history"
+      ]
+    },
+    {
+      "apiId": "245",
+      "name": "Ethan Hunt",
+      "result": "no_change",
+      "reason": "A sinopse oficial de Ghost Protocol informa que Ethan Hunt tenta limpar o nome da agência e impedir outro ataque sem recursos ou apoio, mas a descrição promocional não detalha decisões internas suficientes para pontuar estratégia ou coragem.",
+      "sources": [
+        "https://www.paramountpictures.com/movies/mission-impossible-ghost-protocol"
+      ]
+    },
+    {
+      "apiId": "246",
+      "name": "Etrigan",
+      "result": "not_comparable",
+      "reason": "Etrigan e Jason Blood compartilham uma existência ligada por transformação/maldição. A agência oscila entre o humano e a entidade demoníaca; é necessário separar as duas vozes antes de avaliar dimensões.",
+      "sources": []
+    },
+    {
+      "apiId": "247",
+      "name": "Evil Deadpool",
+      "result": "continuity_hold",
+      "reason": "Evil Deadpool é uma versão/cópia de Wade Wilson. A caracterização não deve ser transferida automaticamente do Deadpool principal, e não foi localizada fonte oficial narrativa específica para esta variante.",
+      "sources": []
+    },
+    {
+      "apiId": "248",
+      "name": "Evilhawk",
+      "result": "source_gap",
+      "reason": "Dargin Bokk/Evilhawk é um personagem de aparições limitadas; não foi localizada fonte editorial oficial suficientemente detalhada sobre suas decisões e motivações.",
+      "sources": []
+    },
+    {
+      "apiId": "249",
+      "name": "Exodus",
+      "result": "source_gap",
+      "reason": "Bennet du Paris/Exodus tem diferentes períodos históricos e mudanças de lealdade. As fontes localizadas nesta busca não forneceram um arco delimitado com ações e contraexemplos suficientes.",
+      "sources": []
+    },
+    {
+      "apiId": "251",
+      "name": "Falcon",
+      "result": "no_change",
+      "reason": "O material oficial Marvel lista Sam Wilson como Falcon e depois Capitão América, com atuação por liberdade e justiça. A descrição de função e valores gerais não sustenta por si só uma pontuação dimensional sem examinar decisões específicas.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/2091/falcon-joaquin-torres"
+      ]
+    },
+    {
+      "apiId": "252",
+      "name": "Fallen One II",
+      "result": "not_comparable",
+      "reason": "Fallen One é um arauto cósmico de Galactus. Papel cosmológico e poder não são evidências de personalidade comparável; é preciso delimitar a versão e seus atos individuais.",
+      "sources": []
+    },
+    {
+      "apiId": "253",
+      "name": "Faora",
+      "result": "continuity_hold",
+      "reason": "Faora tem versões e histórias diferentes entre quadrinhos e adaptações. Não foi fixado o recorte narrativo do registro nem encontrada evidência oficial suficiente para pontuar uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "254",
+      "name": "Feral",
+      "result": "source_gap",
+      "reason": "Maria Callasantos/Feral tem fases e mudanças de pertencimento nos X-Men e X-Force; não foi localizada fonte editorial específica com escolhas e motivações suficientemente detalhadas nesta rodada.",
+      "sources": []
+    },
+    {
+      "apiId": "256",
+      "name": "Fin Fang Foom",
+      "result": "not_comparable",
+      "reason": "Fin Fang Foom é um dragão alienígena com versões e caracterizações diversas. Sem recorte de continuidade e sem critérios para agência não humana, não comparar com dimensões humanas.",
+      "sources": []
+    },
+    {
+      "apiId": "257",
+      "name": "Firebird",
+      "result": "source_gap",
+      "reason": "Bonita Juarez/Firebird não teve fonte editorial oficial detalhada recuperada nesta rodada. A afiliação a equipes ou o papel heroico não bastam para atribuir traços.",
+      "sources": []
+    },
+    {
+      "apiId": "258",
+      "name": "Firelord",
+      "result": "source_gap",
+      "reason": "Pyreus Kril/Firelord aparece em diferentes histórias como arauto e aliado; não foi localizada fonte oficial narrativa específica que sustente uma dimensão sem inferir da função.",
+      "sources": []
+    },
+    {
+      "apiId": "259",
+      "name": "Firestar",
+      "result": "source_gap",
+      "reason": "Angelica Jones/Firestar tem trajetórias distintas entre quadrinhos, animação e cinema. Não foi isolado um arco com evidência oficial suficiente para pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "260",
+      "name": "Firestorm (Jason Rusch)",
+      "result": "continuity_hold",
+      "reason": "Jason Rusch e Martin Stein formam uma matriz de Firestorm em certas versões; não atribuir a Jason ações que dependem da consciência/decisão de Stein, nem misturar com Ronnie Raymond.",
+      "sources": [
+        "https://www.dc.com/characters/firestorm"
+      ]
+    },
+    {
+      "apiId": "261",
+      "name": "Firestorm (Ronald Raymond)",
+      "result": "continuity_hold",
+      "reason": "Ronnie Raymond e Martin Stein formam uma matriz compartilhada em várias versões; distinguir decisões de Ronnie, orientação de Stein e agência conjunta. Não transferir notas para Jason Rusch.",
+      "sources": [
+        "https://www.dc.com/characters/firestorm"
+      ]
+    },
+    {
+      "apiId": "265",
+      "name": "Flash II (Barry Allen)",
+      "result": "continuity_hold",
+      "reason": "Barry Allen possui múltiplas continuidades e mudanças importantes de origem, morte e retorno. O perfil geral da DC resume várias gerações do Flash em conjunto, portanto não pontua Barry individualmente.",
+      "sources": [
+        "https://www.dc.com/characters/the-flash"
+      ]
+    },
+    {
+      "apiId": "266",
+      "name": "Flash III (Wally West)",
+      "result": "continuity_hold",
+      "reason": "Wally West passa de Kid Flash a Flash e possui arcos próprios, distintos de Barry e Bart. A página geral da DC agrupa gerações; sem um arco de Wally isolado, não atribuir notas.",
+      "sources": [
+        "https://www.dc.com/characters/the-flash"
+      ]
+    },
+    {
+      "apiId": "267",
+      "name": "Flash IV (Bart Allen)",
+      "result": "continuity_hold",
+      "reason": "Bart Allen possui versões como Impulse, Kid Flash e Flash, com mudanças de idade, maturidade e continuidade. Não há recorte narrativo específico suficiente nesta rodada.",
+      "sources": [
+        "https://www.dc.com/characters/the-flash"
+      ]
+    },
+    {
+      "apiId": "268",
+      "name": "Forge",
+      "result": "source_gap",
+      "reason": "Forge é retratado como inventor e solucionador técnico; capacidade inventiva e profissão não são proxies de estratégia, controle ou independência.",
+      "sources": []
+    },
+    {
+      "apiId": "269",
+      "name": "Franklin Richards",
+      "result": "not_comparable",
+      "reason": "Franklin Richards tem poderes e escala de agência que variam drasticamente com idade, continuidade e status cósmico. Sem recorte de fase e critérios etários, não comparar.",
+      "sources": []
+    },
+    {
+      "apiId": "270",
+      "name": "Franklin Storm",
+      "result": "source_gap",
+      "reason": "Franklin Storm é personagem de apoio ligado ao Quarteto Fantástico. Não foi localizada fonte editorial oficial com decisões individuais suficientes para uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "271",
+      "name": "Frenzy",
+      "result": "continuity_hold",
+      "reason": "Joanna Cargill/Frenzy muda de antagonista para aliada e passa por diferentes equipes e fases. Exige arco delimitado para não reduzir sua trajetória a um alinhamento fixo.",
+      "sources": []
+    },
+    {
+      "apiId": "273",
+      "name": "Galactus",
+      "result": "not_comparable",
+      "reason": "Galactus é entidade cósmica cuja relação com necessidade, fome e sobrevivência não se traduz diretamente nas dimensões humanas. Não inferir ambição ou justiça de sua função.",
+      "sources": []
+    },
+    {
+      "apiId": "275",
+      "name": "Gamora",
+      "result": "no_change",
+      "reason": "A biografia oficial licenciada localizada resume Gamora como alguém criada por Thanos, que rompe com ele e busca reparar crimes passados. É evidência promissora, mas a fonte é material de jogo licenciado e não substitui cenas editoriais dos quadrinhos; não adiciono nota neste lote.",
+      "sources": [
+        "https://marvel-united.siegelmodularforms.org/season1/season-1-heroes-combined-2x4.pdf#page=6"
+      ]
+    },
+    {
+      "apiId": "277",
+      "name": "Gary Bell",
+      "result": "continuity_hold",
+      "reason": "Gary Bell é protagonista de Alphas e sua caracterização depende do arco televisivo. Não foi localizada fonte oficial acessível que descreva escolhas específicas em vez de habilidades.",
+      "sources": []
+    },
+    {
+      "apiId": "280",
+      "name": "Ghost Rider (Johnny Blaze)",
+      "result": "continuity_hold",
+      "reason": "Johnny Blaze compartilha o manto Ghost Rider com outros hospedeiros e sofre influência da entidade/espírito. Não atribuir ações do espírito ou de outros Ghost Riders a Johnny sem separar agência.",
+      "sources": []
+    },
+    {
+      "apiId": "284",
+      "name": "Giganta",
+      "result": "source_gap",
+      "reason": "Doris Zuel/Giganta possui versões e motivações diferentes; não foi localizada nesta rodada fonte editorial oficial suficientemente específica para uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "285",
+      "name": "Gladiator",
+      "result": "continuity_hold",
+      "reason": "Kallark/Gladiator tem decisões influenciadas pelo papel de pretor da Guarda Imperial e pela confiança em si mesmo, mas faltou fonte editorial específica para distinguir convicção pessoal de dever institucional.",
+      "sources": []
+    },
+    {
+      "apiId": "286",
+      "name": "Goblin Queen",
+      "result": "continuity_hold",
+      "reason": "Madelyne Pryor passa por mudanças de identidade, manipulação externa e diferentes arcos como Goblin Queen. Separar agência própria, influência de clones/forças externas e continuidade antes de pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "287",
+      "name": "Godzilla",
+      "result": "not_comparable",
+      "reason": "Godzilla tem múltiplas continuidades e alterna entre força destrutiva, protetor e animal territorial. Sem escolher filme/era, não há perfil estável comparável.",
+      "sources": [
+        "https://godzilla.com/"
+      ]
+    },
+    {
+      "apiId": "288",
+      "name": "Gog",
+      "result": "identity_hold",
+      "reason": "Gog é nome usado por personagens distintos em diferentes franquias e continuidades. O registro não especifica suficientemente a identidade/encarnação; não atribuir traços.",
+      "sources": []
+    },
+    {
+      "apiId": "289",
+      "name": "Goku",
+      "result": "continuity_hold",
+      "reason": "Goku muda ao longo de Dragon Ball, com versões de infância, adulto, GT e Super; idade, contexto e continuidade alteram decisões. Sem recorte de arco, não pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "296",
+      "name": "Gravity",
+      "result": "source_gap",
+      "reason": "Greg Willis/Gravity tem material narrativo relativamente limitado e a fonte oficial específica não foi localizada nesta rodada.",
+      "sources": []
+    },
+    {
+      "apiId": "297",
+      "name": "Greedo",
+      "result": "source_gap",
+      "reason": "Greedo tem aparição e caracterização limitadas; não há fonte narrativa oficial suficiente para inferir dimensões estáveis a partir de uma cena ou do papel de caçador de recompensas.",
+      "sources": []
+    },
+    {
+      "apiId": "299",
+      "name": "Green Goblin (Norman Osborn)",
+      "result": "continuity_hold",
+      "reason": "Norman Osborn tem diferentes fases como empresário, antagonista, herói relutante e líder; a página institucional geral não resolve qual período deve ser pontuado.",
+      "sources": [
+        "https://www.marvel.com/characters/green-goblin-norman-osborn"
+      ]
+    },
+    {
+      "apiId": "300",
+      "name": "Green Goblin II (Harry Osborn)",
+      "result": "continuity_hold",
+      "reason": "Harry Osborn tem trajetórias diferentes entre quadrinhos e adaptações, inclusive como Green Goblin, New Goblin e aliado. Não misturar versões ou fases.",
+      "sources": []
+    },
+    {
+      "apiId": "303",
+      "name": "Groot",
+      "result": "not_comparable",
+      "reason": "Groot tem linguagem, memória e maturidade que variam entre versões e fases; sua agência e comunicação exigem critérios não humanos específicos.",
+      "sources": [
+        "https://www.marvel.com/characters/groot"
+      ]
+    },
+    {
+      "apiId": "308",
+      "name": "Hancock",
+      "result": "continuity_hold",
+      "reason": "John Hancock é personagem de filme com arco de recuperação pessoal e mudança de comportamento; faltou fonte oficial narrativa detalhada acessível nesta rodada para pontuar uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "311",
+      "name": "Havok",
+      "result": "continuity_hold",
+      "reason": "Alex Summers/Havok alterna entre liderança, conflito com Scott e diferentes equipes; sem recorte de arco e versão, as notas seriam instáveis.",
+      "sources": []
+    },
+    {
+      "apiId": "312",
+      "name": "Hawk",
+      "result": "identity_hold",
+      "reason": "Henry Hall/Hawk é a identidade de Hank Hall em uma versão de Hawk and Dove, mas o catálogo pode confundir com outras encarnações de Hawk. Confirmar versão e continuidade antes de pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "314",
+      "name": "Hawkeye II (Kate Bishop)",
+      "result": "continuity_hold",
+      "reason": "Kate Bishop/Hawkeye tem versões em quadrinhos e MCU, com diferenças na formação e relações. Não transferir caracterização da série/filmes para a continuidade de quadrinhos sem fixar a versão.",
+      "sources": [
+        "https://www.marvel.com/characters/hawkeye-kate-bishop"
+      ]
+    },
+    {
+      "apiId": "320",
+      "name": "Heat Wave",
+      "result": "continuity_hold",
+      "reason": "Mick Rory/Heat Wave muda de criminoso incendiário para membro de Legends of Tomorrow e herói relutante em adaptações. A fonte precisa delimitar quadrinhos ou Arrowverse.",
+      "sources": [
+        "https://www.dc.com/characters/heat-wave"
+      ]
+    },
+    {
+      "apiId": "727",
+      "name": "Yellowjacket II (Rita DeMara)",
+      "result": "identity_hold",
+      "reason": "Rita DeMara é uma das personagens que usaram o nome Yellowjacket; não confundir com Hank Pym ou Darren Cross. Não foi localizada fonte editorial oficial específica suficiente para uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "728",
+      "name": "Ymir",
+      "result": "source_gap",
+      "reason": "Ymir aparece em diferentes tradições e franquias; o registro do catálogo não delimita origem/continuidade com segurança. Não foi encontrada evidência narrativa oficial específica sobre decisões, vínculos e motivações.",
+      "sources": []
+    }
+  ],
+  "totals": {
+    "reviewedInThisBatch": 49,
+    "newDimensions": 0,
+    "profilesWithNewScores": 0,
+    "noNewScores": 49,
+    "placeholderQueueUnreviewedAfterBatch": 0
+  },
+  "methodNote": "This batch closes the initial placeholder review queue. No new numeric dimension was added: sources found were broad character summaries, adaptations with unresolved continuity, descriptions of powers/roles, licensed summaries without primary-scene validation, or evidence that requires separating shared agency/non-human cognition. No score is inferred from powers, occupation, alignment, skill, role, name or reputation. Existing placeholder values remain unchanged and explicitly non-comparable."
+}
