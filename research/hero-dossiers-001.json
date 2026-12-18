@@ -1,0 +1,729 @@
+{
+  "schemaVersion": "1.0",
+  "project": "WHO ARE YOU?",
+  "batch": "hero-dossiers-001",
+  "status": "research-only-not-integrated",
+  "scope": "50 selected hero identities with stable or separable continuity; candidates under continuity review and secondary recognition were deferred.",
+  "dimensions": [
+    "estrategia",
+    "coragem",
+    "ambicao",
+    "empatia",
+    "independencia",
+    "controle",
+    "lealdade",
+    "justica"
+  ],
+  "nullPolicy": "No evidence = null; do not infer traits from powers, alignment, profession, popularity or role labels.",
+  "evidenceLevels": {
+    "L1": "Specific narrated decision/action/behavior",
+    "L2": "Explicit and consistent editorial characterization",
+    "L3": "Controlled weaker inference, individually justified"
+  },
+  "profiles": [
+    {
+      "apiId": 14,
+      "name": "Alan Scott",
+      "identity": "Alan Ladd Wellington Scott",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/alan-scott",
+        "https://www.dc.com/graphic-novels/alan-scott-the-green-lantern-2023/alan-scott-the-green-lantern"
+      ],
+      "caveat": "As fontes oficiais descrevem serviço e papel de mentor, mas não oferecem amostra comportamental suficiente para notas.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 30,
+      "name": "Ant-Man",
+      "identity": "Hank Pym",
+      "publisher": "Giant-Man",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 31,
+      "name": "Ant-Man II",
+      "identity": "Scott Lang",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 38,
+      "name": "Aquaman",
+      "identity": "Orin",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "lealdade": 82,
+        "independencia": 78
+      },
+      "levels": {
+        "lealdade": "L2",
+        "independencia": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/aquaman"
+      ],
+      "caveat": "Lealdade ao povo é inferida da trajetória; independência é inferência editorial. Rever ambas antes de integrar.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 40,
+      "name": "Archangel",
+      "identity": "Warren Kenneth Worthington III",
+      "publisher": "Angel",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 53,
+      "name": "Atom II",
+      "identity": "Ray Palmer",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/atom"
+      ],
+      "caveat": "A fonte distingue Ray Palmer de outros Atoms, mas não sustenta notas psicológicas. Não inferir estratégia de ciência ou inteligência.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 63,
+      "name": "Batgirl",
+      "identity": "Barbara Gordon",
+      "publisher": "Oracle",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/batgirl"
+      ],
+      "caveat": "A página oficial identifica Barbara como heroína autodidata e sobrevivente, mas a evidência consultada não sustenta ainda pontuação por dimensão.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 66,
+      "name": "Batgirl IV",
+      "identity": "Cassandra Cain",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "independencia": 88,
+        "justica": 82,
+        "empatia": 84
+      },
+      "levels": {
+        "independencia": "L1",
+        "justica": "L2",
+        "empatia": "L1"
+      },
+      "sources": [
+        "https://www.dc.com/characters/cassandra-cain",
+        "https://www.dc.com/blog/2025/01/21/the-birds-of-prey-go-all-in-on-compassion"
+      ],
+      "caveat": "Independência: rompeu com o controle abusivo do pai. Empatia: decisão específica de libertar uma criatura controlada. Não generalizar sem outras histórias.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 68,
+      "name": "Batgirl VI",
+      "identity": "Stephanie Brown",
+      "publisher": "Spoiler",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "independencia": 86,
+        "justica": 82
+      },
+      "levels": {
+        "independencia": "L1",
+        "justica": "L1"
+      },
+      "sources": [
+        "https://www.dc.com/characters/stephanie-brown"
+      ],
+      "caveat": "Decisão de sabotar os crimes do pai e procurar responsabilização. Não generalizar para todas as relações familiares.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 69,
+      "name": "Batman",
+      "identity": "Terry McGinnis",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/earth-12"
+      ],
+      "caveat": "Terry McGinnis deve ser tratado na continuidade Batman Beyond/Earth-12. A fonte encontrada identifica o sucessor, mas ainda não sustenta nota psicológica.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 70,
+      "name": "Batman",
+      "identity": "Bruce Wayne",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "justica": 88,
+        "estrategia": 86
+      },
+      "levels": {
+        "justica": "L2",
+        "estrategia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/batman"
+      ],
+      "caveat": "A DC descreve a decisão de impedir que outros sofram a mesma tragédia e planos de contingência. Confirmar com histórias; não confundir preparação com controle emocional.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 71,
+      "name": "Batman II",
+      "identity": "Dick Grayson",
+      "publisher": "Nightwing",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "independencia": 88
+      },
+      "levels": {
+        "independencia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/nightwing"
+      ],
+      "caveat": "Dick decide seguir seu próprio caminho e evitar reproduzir o isolamento e controle de Bruce. A nota representa independência, não rebeldia geral.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 73,
+      "name": "Batwoman V",
+      "identity": "Katherine Rebecca Kane",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "independencia": 86,
+        "justica": 84
+      },
+      "levels": {
+        "independencia": "L1",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/batwoman"
+      ],
+      "caveat": "Independência baseada na decisão de deixar West Point sem ocultar sua identidade; justiça baseada na caracterização editorial. Validar continuidade.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 75,
+      "name": "Beast",
+      "identity": "Henry Philip McCoy",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
+      ],
+      "caveat": "O material localizado é perfil de X-Men '97/RPG e não pode ser transferido para a continuidade principal dos quadrinhos. Manter separado até decidir a versão.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 76,
+      "name": "Beast Boy",
+      "identity": "Garfield Mark Logan",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/beast-boy"
+      ],
+      "caveat": "A DC descreve otimismo, sociabilidade e humor; esses traços não correspondem automaticamente às oito dimensões do quiz. Não pontuar sem comportamento decisório específico.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 78,
+      "name": "Ben 10",
+      "identity": "Benjamin Kirby Tennyson",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 79,
+      "name": "Beta Ray Bill",
+      "identity": "Beta Ray Bill (translation of his Korbinite name)",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 92,
+      "name": "Bishop",
+      "identity": "Lucas Bishop",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 96,
+      "name": "Black Bolt",
+      "identity": "Blackagar Boltagon",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 97,
+      "name": "Black Canary",
+      "identity": "Laurel Lance",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/black-canary"
+      ],
+      "caveat": "A fonte oficial recuperada para Black Canary identifica Dinah Lance, não confirma de forma suficiente a identidade Laurel Lance do registro 97. Não reutilizar até resolver a divergência.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 98,
+      "name": "Black Canary",
+      "identity": "Dinah Drake Lance",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/black-canary"
+      ],
+      "caveat": "A fonte oficial recuperada descreve Dinah Lance, mas não resolve claramente a versão Dinah Drake Lance do registro 98. Fixar continuidade e identidade antes de pontuar.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 102,
+      "name": "Black Knight III",
+      "identity": "Dane Whitman",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 103,
+      "name": "Black Lightning",
+      "identity": "Jefferson Pierce",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "justica": 86
+      },
+      "levels": {
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/black-lightning"
+      ],
+      "caveat": "A fonte descreve atuação contra crime e corrupção e fortalecimento comunitário. Não inferir empatia universal nem estratégia a partir de sua profissão.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 106,
+      "name": "Black Panther",
+      "identity": "T'Challa",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 107,
+      "name": "Black Widow",
+      "identity": "Natasha Romanoff",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 115,
+      "name": "Blink",
+      "identity": "Clarice Ferguson",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 126,
+      "name": "Blue Beetle III",
+      "identity": "Jaime Reyes",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/blue-beetle"
+      ],
+      "caveat": "A página oficial identifica Jaime Reyes como defensor da cidade natal; buscar decisões concretas antes de pontuar.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 137,
+      "name": "Brainiac 5",
+      "identity": "Querl Dox",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 140,
+      "name": "Buffy",
+      "identity": "Buffy Anne Summers",
+      "publisher": "Dark Horse Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 142,
+      "name": "Bumblebee",
+      "identity": "Karen Beecher",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "lealdade": 82
+      },
+      "levels": {
+        "lealdade": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/bumblebee"
+      ],
+      "caveat": "A DC caracteriza Karen Beecher como leal de forma explícita. Uma única caracterização editorial pede validação com histórias.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 148,
+      "name": "Cannonball",
+      "identity": "Samuel Zachery Guthrie",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 149,
+      "name": "Captain America",
+      "identity": "Steve Rogers",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 150,
+      "name": "Captain Atom",
+      "identity": "Nathaniel Adam",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 151,
+      "name": "Captain Britain",
+      "identity": "Brian Braddock",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 156,
+      "name": "Captain Marvel",
+      "identity": "Billy Batson",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "empatia": 82,
+        "justica": 86
+      },
+      "levels": {
+        "empatia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/shazam"
+      ],
+      "caveat": "Fonte descreve o compromisso de ajudar pessoas necessitadas e impedir o mal, mas de forma genérica. Notas provisórias; procurar decisões concretas.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 157,
+      "name": "Captain Marvel",
+      "identity": "Carol Danvers",
+      "publisher": "Binary",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 160,
+      "name": "Captain Planet",
+      "identity": null,
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 180,
+      "name": "Cloak",
+      "identity": "Tyrone Johnson",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 185,
+      "name": "Colossus",
+      "identity": "Piotr Nikolaievitch Rasputin",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 194,
+      "name": "Cyborg",
+      "identity": "Victor Stone",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "empatia": 82,
+        "justica": 84
+      },
+      "levels": {
+        "empatia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/cyborg"
+      ],
+      "caveat": "A DC descreve Victor deixando conflitos internos de lado para salvar inocentes e proteger a Terra. Coragem não deve ser inferida de capacidades físicas.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 196,
+      "name": "Cyclops",
+      "identity": "Scott Summers",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 201,
+      "name": "Daredevil",
+      "identity": "Matt Murdock",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {
+        "justica": 94,
+        "lealdade": 76
+      },
+      "levels": {
+        "justica": "L2",
+        "lealdade": "L3"
+      },
+      "sources": [
+        "https://latency.marvel.com/comics/discover/877/daredevil-legacy"
+      ],
+      "caveat": "Justiça baseada em caracterização editorial; lealdade é inferência mais fraca da defesa comunitária. Não pontuar coragem pelo codinome.",
+      "status": "provisional-suggestions-review-required"
+    },
+    {
+      "apiId": 209,
+      "name": "Dash",
+      "identity": "Dashiell Robert Parr",
+      "publisher": "Dark Horse Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 224,
+      "name": "Doctor Fate",
+      "identity": "Kent Nelson",
+      "publisher": "DC Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 226,
+      "name": "Doctor Strange",
+      "identity": "Stephen Strange",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 228,
+      "name": "Donatello",
+      "identity": null,
+      "publisher": "IDW Publishing",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 234,
+      "name": "Drax the Destroyer",
+      "identity": "Arthur Sampson Douglas",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 236,
+      "name": "Elastigirl",
+      "identity": "Helen Parr",
+      "publisher": "Dark Horse Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 251,
+      "name": "Falcon",
+      "identity": "Sam Wilson",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    },
+    {
+      "apiId": 259,
+      "name": "Firestar",
+      "identity": "Angelica Jones",
+      "publisher": "Marvel Comics",
+      "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
+      "status": "research-incomplete-no-score"
+    }
+  ]
+}
