@@ -1,0 +1,43 @@
+{
+  "schemaVersion":"1.0",
+  "researchBatch":"evidence-expansion-005",
+  "reviewedProfiles":[
+    {
+      "apiId":"274",
+      "name":"Gambit (Remy LeBeau)",
+      "continuity":"Marvel Comics — Remy LeBeau; evidência adicional restrita à adaptação oficial X-Men '97.",
+      "addedTrait":{"coragem":90},
+      "knownDimensions":3,
+      "rankingEligibleV2":false,
+      "evidence":{
+        "claim":"O material oficial da Marvel para X-Men '97 descreve Remy LeBeau sacrificando a própria vida para salvar Rogue e outros sobreviventes do ataque a Genosha. Isso sustenta coragem em grau alto nessa adaptação específica; não se generaliza automaticamente para todas as fases dos quadrinhos.",
+        "source":"https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf",
+        "type":"material oficial Marvel — RPG X-Men '97"
+      },
+      "summary":"A Marvel descreve Gambit como alguém que se importa com os amigos mais do que demonstra e como membro leal dos X-Men. Na adaptação X-Men '97, ele se sacrifica para salvar Rogue e outros sobreviventes de Genosha. A nova nota de coragem se apoia nesse ato, com recorte explícito de continuidade."
+    }
+  ],
+  "recheckedWithoutNewScores":[
+    {"apiId":"46","name":"Arsenal (Roy Harper)","reason":"As fontes gerais encontradas não sustentam uma nova dimensão psicológica específica sem recorrer a inferências sobre sua função como arqueiro ou membro de equipe."},
+    {"apiId":"47","name":"Astro Boy","reason":"A caracterização varia entre mangá, anime e adaptações; não misturar continuidades."},
+    {"apiId":"60","name":"Bane","reason":"A dependência de Venom já sustenta a nota de controle; não é evidência suficiente para generalizar outras dimensões."},
+    {"apiId":"106","name":"Black Panther (T’Challa)","reason":"Material institucional enfatiza liderança e dever, mas faltou nesta rodada uma ação narrativa específica para nova dimensão."},
+    {"apiId":"107","name":"Black Widow (Natasha Romanoff)","reason":"Fontes consultadas misturam MCU e quadrinhos; não transferir arco de redenção de uma continuidade para outra."},
+    {"apiId":"115","name":"Blink (Clarice Ferguson)","reason":"A Marvel confirma liderança dos Exiles, mas liderança de equipe, isoladamente, não sustenta estratégia ou empatia."},
+    {"apiId":"126","name":"Blue Beetle III (Jaime Reyes)","reason":"A fonte editorial encontrada sobre responsabilidade familiar é focada no filme de 2023; não generalizar para o perfil de quadrinhos."},
+    {"apiId":"136","name":"Brainiac (Vril Dox)","reason":"Inteligência e estratégia já estão registradas; não inferir controle emocional a partir de capacidade intelectual."},
+    {"apiId":"142","name":"Bumblebee (Karen Beecher-Duncan)","reason":"A DC destaca lealdade e adaptabilidade, mas não fornece nesta fonte ação específica para uma nova dimensão."},
+    {"apiId":"152","name":"Captain Cold (Leonard Snart)","reason":"O código de não matar inocentes poderia apoiar justiça, mas a dimensão já existe e a fonte não justifica revisar a nota atual."},
+    {"apiId":"156","name":"Shazam (Billy Batson)","reason":"A DC distingue explicitamente a palavra ‘coragem’ como aspecto mágico de invulnerabilidade e não como medida direta de personalidade; não adicionar nota com base no nome do atributo."},
+    {"apiId":"157","name":"Captain Marvel (Carol Danvers)","reason":"As fontes encontradas nesta rodada se referem ao MCU; a ficha atual é de quadrinhos e requer evidência compatível."},
+    {"apiId":"165","name":"Catwoman (Selina Kyle)","reason":"A DC descreve motivação parcialmente egoísta e moralidade ambígua, mas isso não basta para preencher ambição ou controle sem evidência narrativa mais específica."},
+    {"apiId":"181","name":"Clock King (William Tockman)","reason":"A fonte geral descreve obsessão por precisão, mas isso não demonstra autocontrole psicológico amplo."},
+    {"apiId":"184","name":"Colossal Boy (Gim Allon)","reason":"A evidência disponível nesta rodada não sustenta dimensão adicional."},
+    {"apiId":"185","name":"Colossus (Piotr Rasputin)","reason":"A descrição da Marvel destaca gentileza e arte, mas é insuficiente para atribuir uma nota comportamental adicional sem exemplo narrativo."},
+    {"apiId":"191","name":"Crystal (Crystalia Amaquelin)","reason":"A caracterização é atravessada por diferentes fases e vínculos políticos; faltou evidência específica adicional."},
+    {"apiId":"201","name":"Daredevil (Matt Murdock)","reason":"A devoção à justiça já está registrada; as fontes gerais consultadas não sustentam nota adicional de controle."},
+    {"apiId":"204","name":"Darkseid (Uxas)","reason":"A dimensão de ambição e os valores extremos já registrados precisam de revisão de continuidade antes de expansão."}
+  ],
+  "totals":{"reviewedInThisBatch":20,"newDimensions":1,"profilesWithAnyNarrativeScores":56,"eligibleProfiles":17,"profilesWithoutNarrativeScores":507,"catalogRecords":563},
+  "methodNote":"Nenhuma nota foi derivada de powerstats, alinhamento, habilidade física, profissão ou rótulo de poder. Valores permanecem interpretações editoriais provisórias."
+}
