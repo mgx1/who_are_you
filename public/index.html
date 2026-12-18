@@ -137,11 +137,11 @@ async function loadCharacterCatalog(){
   const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
   narrativeProfileCount=narrativeData.profiles.length;
   characters=narrativeData.profiles
-   .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))||null))
-   .filter(profile=>profile.continuityEligible&&profile.validDimensionCount>=MIN_COMMON_DIMENSIONS);
-  if(characters.length<3)throw new Error("Ainda não há perfis com pelo menos três dimensões narrativas válidas.");
+   .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))||null));
+  const eligibleCount=characters.filter(profile=>profile.continuityEligible&&profile.validDimensionCount>=MIN_COMMON_DIMENSIONS).length;
+  if(characters.length<3||eligibleCount<3)throw new Error("Ainda não há perfis narrativos suficientes para comparar.");
   catalogLoaded=true;
-  status.textContent=`${characters.length} personagens elegíveis · ${narrativeProfileCount} dossiês revisados · somente evidências narrativas`;
+  status.textContent=`${characters.length} personagens carregados · `NaN` elegíveis para ranking · `NaN` dossiês revisados`;
   return true;
  }catch(error){
   characters=[];
