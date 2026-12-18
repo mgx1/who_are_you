@@ -15,7 +15,7 @@ Aprofundar as sugestões provisórias da primeira passagem, remover associaçõe
 - Sugestões de dimensão que permanecem: **13**
 - Perfis sem nota: **40**
 - Novas notas adicionadas: **0**
-- Notas removidas por evidência insuficiente ou contaminação de continuidade: **6**
+- Notas removidas por evidência insuficiente ou contaminação de continuidade: **7**
 
 As notas numéricas restantes continuam provisórias. Fontes oficiais podem sustentar a existência de uma dimensão sem justificar, sozinhas, a precisão de um valor como 82 ou 94. A escala precisa ser calibrada com âncoras comportamentais antes de integração.
 
