@@ -34,6 +34,10 @@ As referências associadas no JSON servem para identificação, continuidade ou 
 
 Os 50 personagens receberam uma primeira revisão de fontes e continuidade. O JSON separa evidência narrativa, lacunas e questões que exigem leitura de histórias específicas. Algumas entradas têm fontes oficiais com evidência editorial mais clara (por exemplo, Huntress, Jessica Cruz, Jar Jar Binks, Janeway, Katniss, Impulse, Jubilee e Kid Flash); outras continuam sem fonte primária suficiente. Nenhuma nota foi atribuída nesta passagem.
 
+## Passagem detalhada — início
+
+A análise detalhada começou pelos dez primeiros personagens. Foram registrados exemplos narrativos específicos para Hela, Hellboy, Hellcat, Hercules, Hit-Girl, Hope Summers, Human Torch, Huntress, Husk e Hybrid. Hellboy e Huntress já apresentam evidências mais concretas para aprofundamento; nos demais, as fontes encontradas ainda são resumos editoriais, evidência indireta ou insuficientes. Nenhuma pontuação numérica foi atribuída: os registros indicam dimensões candidatas, nível de evidência e o que falta validar.
+
 ## Próximas passagens
 
 1. **Média:** reunir sinopses, arcos e decisões narrativas para cada personagem, mantendo a continuidade fixa.
