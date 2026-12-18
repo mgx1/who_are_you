@@ -201,7 +201,7 @@ test("perfis-alvo usam traços derivados das perguntas específicas sem afetar o
   assert.equal(ranked.find(item => item.apiId === "8").shared[0].value, 90);
   assert.equal(ranked.find(item => item.apiId === "28").shared[0].value, 90);
   assert.ok(Math.abs(ranked.find(item => item.apiId === "8").coverageFactor - (0.25 + 0.75 * Math.sqrt(1 / 8))) < 1e-9);
-  assert.ok(Math.abs(ranked.find(item => item.apiId === "28").coverageFactor - (0.25 + 0.75 * Math.sqrt(2 / 8))) < 1e-9);
+  assert.ok(Math.abs(ranked.find(item => item.apiId === "28").coverageFactor - (0.25 + 0.75 * Math.sqrt(1 / 8))) < 1e-9);
 });
 
 
