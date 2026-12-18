@@ -137,7 +137,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <p class="lead">Heróis, protagonistas, aliados e personagens marcantes de universos diferentes. Responda às perguntas, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
       <button class="btn" id="start">INICIAR TESTE →</button>
-      <div class="note" id="catalogStatus">30 perguntas · formatos variados e situações complexas · comparação com os 102 personagens cadastrados</div>
+      <div class="note" id="catalogStatus">30 perguntas · formatos variados e situações complexas · comparação com os heróis cadastrados</div>
     </section>
 
     <section id="quiz" class="hidden">
@@ -376,7 +376,7 @@ async function revealCharacter(character){
 }
 async function showResult(){
  if(!catalogLoaded){
-  $("hint").textContent="Carregando os 102 personagens cadastrados para calcular seu resultado...";
+  $("hint").textContent="Carregando os personagens cadastrados para calcular seu resultado...";
   const ready=await loadCharacterCatalog();
   if(!ready){
    $("hint").textContent="Não foi possível carregar os personagens. Tente novamente quando a conexão estiver estável.";
