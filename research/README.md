@@ -35,6 +35,9 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 ## Seleção editorial de heróis
 - [Revisão da seleção de 163 candidatos — identidades, duplicações e casos pendentes](./REVISAO-SELECAO-HEROIS-001.md)
 
+## Seleção consolidada de heróis
+- [Shortlist consolidada — 148 candidatos, deduplicações e casos pendentes](./SELECAO-HEROIS-CONSOLIDADA-002.md)
+
 ## Integração de evidências
 - [Integração 001 — quatro dimensões aplicadas e uma adiada](./evidence-integration-001.json) · [relatório](./evidence-integration-001.md)
 
