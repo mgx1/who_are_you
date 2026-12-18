@@ -42,7 +42,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/1.json"
       ],
-      "caveat": "Não inferir coragem, lealdade ou empatia de relações com outros heróis."
+      "caveat": "Não inferir coragem, lealdade ou empatia de relações com outros heróis.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "4",
@@ -60,7 +65,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/4.json"
       ],
-      "caveat": "Manter null até localizar evidência de quadrinhos Earth-616. Não usar alinhamento ou rótulo de vilão."
+      "caveat": "Manter null até localizar evidência de quadrinhos Earth-616. Não usar alinhamento ou rótulo de vilão.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "5",
@@ -79,7 +89,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/5.json"
       ],
-      "caveat": "Não converter escala cósmica, destruição ou poder em ambição, coragem ou justiça."
+      "caveat": "Não converter escala cósmica, destruição ou poder em ambição, coragem ou justiça.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "6",
@@ -97,7 +112,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/6.json"
       ],
-      "caveat": "Não usar profissão, passado criminal, força ou durabilidade como proxies."
+      "caveat": "Não usar profissão, passado criminal, força ou durabilidade como proxies.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "7",
@@ -115,7 +135,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/7.json"
       ],
-      "caveat": "Sem pontuar por longevidade, ocupações históricas ou poderes."
+      "caveat": "Sem pontuar por longevidade, ocupações históricas ou poderes.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "10",
@@ -131,7 +156,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/10.json"
       ],
-      "caveat": "Não converter aliases, ocupações ou função cômica em personalidade."
+      "caveat": "Não converter aliases, ocupações ou função cômica em personalidade.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "11",
@@ -149,7 +179,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/11.json"
       ],
-      "caveat": "Espionagem, treinamento e atuação militar não equivalem a estratégia psicológica, controle ou coragem."
+      "caveat": "Espionagem, treinamento e atuação militar não equivalem a estratégia psicológica, controle ou coragem.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "12",
@@ -165,7 +200,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/12.json"
       ],
-      "caveat": "Não derivar ambição, lealdade ou justiça de sua função, poderes ou alinhamento."
+      "caveat": "Não derivar ambição, lealdade ou justiça de sua função, poderes ou alinhamento.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "13",
@@ -181,7 +221,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/13.json"
       ],
-      "caveat": "Não usar treinamento, papel de antagonista ou nome como evidência psicológica."
+      "caveat": "Não usar treinamento, papel de antagonista ou nome como evidência psicológica.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "14",
@@ -200,7 +245,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/14.json"
       ],
-      "caveat": "Não pontuar justiça, lealdade ou coragem apenas pelo papel de Green Lantern/JSA ou pela descrição genérica de serviço. Manter Earth-2 separado."
+      "caveat": "Não pontuar justiça, lealdade ou coragem apenas pelo papel de Green Lantern/JSA ou pela descrição genérica de serviço. Manter Earth-2 separado.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "15",
@@ -219,7 +269,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/15.json"
       ],
-      "caveat": "Não inferir ambição, justiça ou controle de violência, poderes ou da premissa de vingança."
+      "caveat": "Não inferir ambição, justiça ou controle de violência, poderes ou da premissa de vingança.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "18",
@@ -235,7 +290,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/18.json"
       ],
-      "caveat": "O instrumento atual não foi concebido para comportamento instintivo de criaturas não antropomórficas."
+      "caveat": "O instrumento atual não foi concebido para comportamento instintivo de criaturas não antropomórficas.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "20",
@@ -251,7 +311,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/20.json"
       ],
-      "caveat": "Não inferir personalidade de programação, poderes copiados ou função de androide."
+      "caveat": "Não inferir personalidade de programação, poderes copiados ou função de androide.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "23",
@@ -267,7 +332,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/23.json"
       ],
-      "caveat": "Não confundir com Angel/Warren Worthington da Marvel. Não pontuar por rótulo de vampiro ou antagonista."
+      "caveat": "Não confundir com Angel/Warren Worthington da Marvel. Não pontuar por rótulo de vampiro ou antagonista.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "24",
@@ -283,7 +353,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/24.json"
       ],
-      "caveat": "O mesmo personagem aparece também como Archangel (ID 40). Não atribuir notas separadas; a avaliação integrada fica pendente de delimitação de fase."
+      "caveat": "O mesmo personagem aparece também como Archangel (ID 40). Não atribuir notas separadas; a avaliação integrada fica pendente de delimitação de fase.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "25",
@@ -299,7 +374,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/25.json"
       ],
-      "caveat": "Sem pontuar até confirmar uma continuidade com material narrativo suficiente."
+      "caveat": "Sem pontuar até confirmar uma continuidade com material narrativo suficiente.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "26",
@@ -315,7 +395,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/26.json"
       ],
-      "caveat": "Não usar poderes ou afiliações mutantes como proxies psicológicos."
+      "caveat": "Não usar poderes ou afiliações mutantes como proxies psicológicos.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "29",
@@ -331,7 +416,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/29.json"
       ],
-      "caveat": "Não inferir ambição, controle ou justiça a partir de dominação, função antagonista ou alinhamento."
+      "caveat": "Não inferir ambição, controle ou justiça a partir de dominação, função antagonista ou alinhamento.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "30",
@@ -349,7 +439,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/30.json"
       ],
-      "caveat": "Não pontuar controle com base em um episódio isolado nem confundir inteligência, ciência ou criação de Ultron com estratégia psicológica."
+      "caveat": "Não pontuar controle com base em um episódio isolado nem confundir inteligência, ciência ou criação de Ultron com estratégia psicológica.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "31",
@@ -367,7 +462,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/31.json"
       ],
-      "caveat": "A relação com Cassie é específica; não transformar automaticamente o papel de pai em empatia ou lealdade universal."
+      "caveat": "A relação com Cassie é específica; não transformar automaticamente o papel de pai em empatia ou lealdade universal.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "32",
@@ -383,7 +483,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/32.json"
       ],
-      "caveat": "Escala cósmica, destruição e poder não são traços de personalidade."
+      "caveat": "Escala cósmica, destruição e poder não são traços de personalidade.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "34",
@@ -399,7 +504,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/34.json"
       ],
-      "caveat": "Não transferir automaticamente traços de Venom, Eddie Brock ou portadores posteriores para a fase Anti-Venom."
+      "caveat": "Não transferir automaticamente traços de Venom, Eddie Brock ou portadores posteriores para a fase Anti-Venom.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "35",
@@ -415,7 +525,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/35.json"
       ],
-      "caveat": "Não converter ideologia, poderes ou rótulo de vilão automaticamente em ambição, coragem ou justiça."
+      "caveat": "Não converter ideologia, poderes ou rótulo de vilão automaticamente em ambição, coragem ou justiça.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "36",
@@ -431,7 +546,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/36.json"
       ],
-      "caveat": "Não aplicar escala quantitativa de personalidade a personagem infantil com amostra narrativa insuficiente."
+      "caveat": "Não aplicar escala quantitativa de personalidade a personagem infantil com amostra narrativa insuficiente.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "37",
@@ -456,7 +576,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/37.json"
       ],
-      "caveat": "O registro é Garth, não Jackson Hyde. Independência está ligada à passagem de parceiro para herói próprio; justiça é caracterização editorial explícita, não inferida dos poderes."
+      "caveat": "O registro é Garth, não Jackson Hyde. Independência está ligada à passagem de parceiro para herói próprio; justiça é caracterização editorial explícita, não inferida dos poderes.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "39",
@@ -472,7 +597,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/39.json"
       ],
-      "caveat": "Não inferir independência ou coragem da troca de identidade e de poderes."
+      "caveat": "Não inferir independência ou coragem da troca de identidade e de poderes.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "41",
@@ -490,7 +620,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/41.json"
       ],
-      "caveat": "Não usar carreira, poderes ou alinhamento como substitutos de dimensões psicológicas."
+      "caveat": "Não usar carreira, poderes ou alinhamento como substitutos de dimensões psicológicas.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "42",
@@ -506,7 +641,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/42.json"
       ],
-      "caveat": "Não derivar personalidade de origem ou poderes cósmicos."
+      "caveat": "Não derivar personalidade de origem ou poderes cósmicos.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "43",
@@ -522,7 +662,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/43.json"
       ],
-      "caveat": "Não transferir caracterização do Ares da DC para a versão Marvel."
+      "caveat": "Não transferir caracterização do Ares da DC para a versão Marvel.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "44",
@@ -538,7 +683,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/44.json"
       ],
-      "caveat": "Sem pontuação até confirmar o indivíduo e a continuidade."
+      "caveat": "Sem pontuação até confirmar o indivíduo e a continuidade.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "45",
@@ -554,7 +704,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/45.json"
       ],
-      "caveat": "Não inferir coragem, controle ou lealdade de poder, traje ou participação em equipe."
+      "caveat": "Não inferir coragem, controle ou lealdade de poder, traje ou participação em equipe.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "48",
@@ -570,7 +725,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/48.json"
       ],
-      "caveat": "Não usar alinhamento, afiliações ou histórico de combate como proxy de ambição, justiça ou lealdade."
+      "caveat": "Não usar alinhamento, afiliações ou histórico de combate como proxy de ambição, justiça ou lealdade.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "49",
@@ -586,7 +746,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/49.json"
       ],
-      "caveat": "Manter separado do Atlas/Erik Josten da Marvel. Sem pontuação até resolver identidade."
+      "caveat": "Manter separado do Atlas/Erik Josten da Marvel. Sem pontuação até resolver identidade.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "52",
@@ -602,7 +767,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/52.json"
       ],
-      "caveat": "Não converter habilidade de encolhimento, afiliação ou função no grupo em traços."
+      "caveat": "Não converter habilidade de encolhimento, afiliação ou função no grupo em traços.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "53",
@@ -620,7 +790,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/53.json"
       ],
-      "caveat": "Não inferir estratégia ou inteligência psicológica a partir de ciência, genialidade ou equipamento. Manter Ray Palmer separado de outros Atoms."
+      "caveat": "Não inferir estratégia ou inteligência psicológica a partir de ciência, genialidade ou equipamento. Manter Ray Palmer separado de outros Atoms.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "56",
@@ -636,7 +811,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/56.json"
       ],
-      "caveat": "Não inferir traços psicológicos de condições clínicas, poderes ou variações de continuidade."
+      "caveat": "Não inferir traços psicológicos de condições clínicas, poderes ou variações de continuidade.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "57",
@@ -652,7 +832,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/57.json"
       ],
-      "caveat": "Não transferir caracterização de filmes para os quadrinhos."
+      "caveat": "Não transferir caracterização de filmes para os quadrinhos.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "58",
@@ -673,7 +858,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/58.json"
       ],
-      "caveat": "Não pontuar justiça só por usar o título 'Angel of Justice'; as próprias histórias problematizam essa relação. Distinguir Michael Lane de Jean-Paul Valley."
+      "caveat": "Não pontuar justiça só por usar o título 'Angel of Justice'; as próprias histórias problematizam essa relação. Distinguir Michael Lane de Jean-Paul Valley.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "61",
@@ -691,7 +881,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/61.json"
       ],
-      "caveat": "Não inferir lealdade de parentesco nem estratégia de atuação anterior como agente. A fonte consultada é secundária."
+      "caveat": "Não inferir lealdade de parentesco nem estratégia de atuação anterior como agente. A fonte consultada é secundária.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "62",
@@ -707,7 +902,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/62.json"
       ],
-      "caveat": "Manter desconhecido em todas as dimensões até localizar narrativa primária suficiente."
+      "caveat": "Manter desconhecido em todas as dimensões até localizar narrativa primária suficiente.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "66",
@@ -735,7 +935,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/66.json"
       ],
-      "caveat": "Independência vem da ruptura com controle abusivo; empatia está ligada à decisão específica de libertar a criatura. Não inferir coragem de habilidade marcial."
+      "caveat": "Independência vem da ruptura com controle abusivo; empatia está ligada à decisão específica de libertar a criatura. Não inferir coragem de habilidade marcial.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "68",
@@ -761,7 +966,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/68.json"
       ],
-      "caveat": "A evidência se liga à decisão de se opor ao crime do pai e procurar responsabilização; não generalizar para todas as relações familiares."
+      "caveat": "A evidência se liga à decisão de se opor ao crime do pai e procurar responsabilização; não generalizar para todas as relações familiares.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "72",
@@ -777,7 +987,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/72.json"
       ],
-      "caveat": "Não converter serviço militar, equipamento ou papel de equipe em coragem, lealdade ou estratégia."
+      "caveat": "Não converter serviço militar, equipamento ou papel de equipe em coragem, lealdade ou estratégia.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "73",
@@ -803,7 +1018,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/73.json"
       ],
-      "caveat": "Independência se apoia numa decisão específica em West Point; justiça vem da caracterização oficial. Não usar treinamento ou combate como proxy."
+      "caveat": "Independência se apoia numa decisão específica em West Point; justiça vem da caracterização oficial. Não usar treinamento ou combate como proxy.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "78",
@@ -819,7 +1039,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/78.json"
       ],
-      "caveat": "Não atribuir coragem, ambição ou justiça por poderes do Omnitrix ou por ser protagonista. Fixar continuidade e reunir decisões concretas antes de pontuar."
+      "caveat": "Não atribuir coragem, ambição ou justiça por poderes do Omnitrix ou por ser protagonista. Fixar continuidade e reunir decisões concretas antes de pontuar.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "79",
@@ -835,7 +1060,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/79.json"
       ],
-      "caveat": "Não inferir justiça, coragem ou lealdade apenas pelo papel de protetor de seu povo ou por capacidades."
+      "caveat": "Não inferir justiça, coragem ou lealdade apenas pelo papel de protetor de seu povo ou por capacidades.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "80",
@@ -851,7 +1081,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/80.json"
       ],
-      "caveat": "Não aplicar a escala atual a entidades abstratas sem regra própria para agentes cósmicos."
+      "caveat": "Não aplicar a escala atual a entidades abstratas sem regra própria para agentes cósmicos.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "82",
@@ -867,7 +1102,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/82.json"
       ],
-      "caveat": "Não transferir comportamentos do filme para os quadrinhos nem inferir lealdade apenas da relação com Mindy."
+      "caveat": "Não transferir comportamentos do filme para os quadrinhos nem inferir lealdade apenas da relação com Mindy.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "83",
@@ -883,7 +1123,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/83.json"
       ],
-      "caveat": "Não inferir estratégia de sua atividade como jornalista ou criminoso."
+      "caveat": "Não inferir estratégia de sua atividade como jornalista ou criminoso.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     },
     {
       "apiId": "84",
@@ -899,7 +1144,12 @@
       "identitySources": [
         "https://akabab.github.io/superhero-api/api/id/84.json"
       ],
-      "caveat": "Sem pontuação por falta de evidência narrativa verificável."
+      "caveat": "Sem pontuação por falta de evidência narrativa verificável.",
+      "previousAudit": {
+        "status": "reviewed-but-not-scored",
+        "source": "public/character-profiles.json — reviewedButNotScored",
+        "note": "Este registro já havia sido examinado na primeira auditoria global e ficou sem pontuação. O lote híbrido 003 é uma segunda análise com dossiê narrativo e fontes adicionais."
+      }
     }
   ],
   "findings": {
@@ -916,6 +1166,8 @@
       "suggestion": 4,
       "identity_ambiguity": 2
     },
-    "statusNote": "Sugestões continuam apenas em pesquisa; nenhuma foi integrada ao banco de produção, ranking, algoritmo ou Worker."
+    "statusNote": "Os 50 registros já constavam como revisados-sem-pontuação na auditoria inicial. As sugestões deste lote são resultado de segunda análise narrativa; permanecem apenas em pesquisa e não foram integradas ao banco de produção.",
+    "priorAuditRevisits": 50,
+    "newCatalogCharacters": 0
   }
 }
