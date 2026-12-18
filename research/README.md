@@ -92,3 +92,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Preenchimento Integral por Estimativas Interpretativas — 001](./ESTIMATIVAS-INTERPRETATIVAS-001.md): completa as oito dimensões dos 104 perfis que estavam vazios; as notas são estimativas lúdicas, explicitamente identificadas e com peso reduzido no quiz.
 
 - [Elegibilidade Heroica do Quiz — Snapshot 001](./hero-eligibility-snapshot-001.md): registra a regra de alinhamento heroico e os 102 IDs elegíveis no catálogo atual.
+
+- [Auditoria da Seleção Heroica do Quiz — Snapshot 001](./hero-eligibility-snapshot-001.md): compara a shortlist editorial (141) com os 75 perfis disponíveis e registra os 66 perfis ausentes.
