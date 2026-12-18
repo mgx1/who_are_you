@@ -32,6 +32,9 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - [Lote contínuo 007 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-007.json) · [relatório](./RELATORIO-CONTINUOUS-007.md)
 - [Lote contínuo 006 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-006.json) · [relatório](./RELATORIO-CONTINUOUS-006.md)
 
+## Seleção editorial de heróis
+- [Revisão da seleção de 163 candidatos — identidades, duplicações e casos pendentes](./REVISAO-SELECAO-HEROIS-001.md)
+
 ## Integração de evidências
 - [Integração 001 — quatro dimensões aplicadas e uma adiada](./evidence-integration-001.json) · [relatório](./evidence-integration-001.md)
 
