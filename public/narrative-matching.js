@@ -89,5 +89,5 @@ export function rankNarrativeProfiles(userTraits, profiles, minimum = MIN_COMMON
       shared: shared.sort((a, b) => a.gap - b.gap)
     });
   }
-  return ranked.sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.name.localeCompare(b.name) || a.apiId.localeCompare(b.apiId));
+  return ranked.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name) || a.apiId.localeCompare(b.apiId));
 }
