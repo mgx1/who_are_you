@@ -34,21 +34,25 @@ Os quatro patches recentes em Adam Strange, Animal Man, Cable e Captain Atom for
 - Peso da dimensão = confiança × nível de evidência.
 - Dimensões `very-low`, placeholders, sem justificativa ou sem fonte são excluídas.
 
-Esses pesos e a escala 25 são parâmetros metodológicos iniciais, não probabilidades estatísticas. Foram comparadas distâncias L2, L1 e similaridade cosseno em 10.000 respostas aleatórias: L1 reduziu a concentração dos três resultados mais frequentes de aproximadamente 53,8% para 40,8%, sem descartar a magnitude absoluta dos traços como faria o cosseno. A versão atual adota L1 como compromisso inicial; ainda precisa de validação com respostas humanas e revisão dos perfis antes de qualquer publicação.
+Esses pesos e a escala 25 são parâmetros metodológicos iniciais, não probabilidades estatísticas. Foram comparadas distâncias L2, L1 e similaridade cosseno em 10.000 respostas aleatórias: L1 reduziu a concentração dos três resultados mais frequentes de aproximadamente 53,8% para 40,8%, sem descartar a magnitude absoluta dos traços como faria o cosseno. A simulação final de 50.000 respostas com L1 encontrou 50 vencedores distintos; os três mais frequentes concentraram 41,26% (Maya Herrera 17,17%, Klaw 15,50%, Leech 8,59%). Afinidade estimada: P10 72,0; mediana 83,5; P90 91,7. Essa simulação usa alternativas uniformemente aleatórias e não representa a distribuição real de respostas humanas. A versão atual adota L1 como compromisso inicial; ainda precisa de validação com respostas humanas e revisão dos perfis antes de qualquer publicação.
 
 ## Limitações conhecidas
 
-- Os 75 perfis elegíveis são estimativas narrativas de pesquisa, muitas com confiança baixa e caracterização editorial resumida. O UI informa continuidade, status, justificativa e fontes para não ocultar essas limitações.
+- Os 75 perfis elegíveis são estimativas narrativas de pesquisa, todas com confiança baixa e nível de evidência L2/L3 no conjunto atual. Portanto, a ponderação de confiança ainda não diferencia os perfis nesta amostra.
+- Embora o adaptador aceite cobertura parcial, os 75 perfis atualmente elegíveis têm 8/8 dimensões válidas. Os outros 316 têm zero dimensões válidas; quatro têm apenas uma. A cobertura parcial ainda não foi exercitada com perfis reais do dataset. O UI informa continuidade, status, justificativa e fontes para não ocultar essas limitações.
 - O lote 004 ainda não tem notas dimensionais válidas.
 - Os perfis dos quatro patches recentes permanecem abaixo da cobertura mínima.
 - A implementação não resolve automaticamente identidades ou continuidades ambíguas; cada dossiê permanece separado por ID e continuidade registrada.
 - O limiar de três dimensões e a escala de conversão da distância devem ser avaliados com testes de sensibilidade.
 
-## Testes
+## Testes e prévia local
 
-- Testes criados: elegibilidade, placeholders, cobertura mínima, dimensões ausentes, independência de powerstats/alinhamento, pesos e integridade do dataset.
-- Comando: `npm test`.
-- Simulador: `npm run simulate` (requer `CATALOG_URL` apontando para um endpoint de catálogo válido).
+- GitHub Actions: 11/11 testes automatizados passaram.
+- Simulação offline de 50.000 respostas: concluída com 50 personagens vencedores distintos; concentração dos três primeiros em 41,26%.
+- Smoke test com `wrangler dev --local`: passou; a prévia local serviu a página inicial e o arquivo com 400 dossiês.
+- `npm install`: 0 vulnerabilidades reportadas após atualizar Wrangler para 4.176.0.
+- Comandos: `npm test` e `npm run simulate`.
+- O smoke test é uma prévia efêmera dentro do GitHub Actions, não um endereço público permanente.
 
 ## Segurança de publicação
 
