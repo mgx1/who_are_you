@@ -19,6 +19,8 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - [Lote contínuo 003 — relatório](./RELATORIO-CONTINUOUS-003.md)
 - [Lote contínuo 004 — dados (50 personagens, três passagens)](./pilot-hybrid-continuous-004.json)
 - [Lote contínuo 004 — relatório das três passagens](./RELATORIO-CONTINUOUS-004.md)
+- [Lote contínuo 005 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-005.json) · [relatório](./RELATORIO-CONTINUOUS-005.md)
+- [Lote contínuo 006 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-006.json) · [relatório](./RELATORIO-CONTINUOUS-006.md)
 
 ## Cobertura acumulada registrada
 - Catálogo: 563 registros.
@@ -27,6 +29,6 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - Perfis pontuados abaixo do limiar: 39.
 - Sem perfil narrativo: 507.
 
-O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 concluiu a primeira cobertura provisória: 50/50 personagens e 400/400 campos dimensionais preenchidos numericamente, com confiança e justificativa por dimensão. Quatro personagens não comparáveis receberam placeholders neutros explícitos. Tudo permanece em pesquisa e exige validação antes de integração.
+O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 concluiu a primeira cobertura provisória (400/400 campos, quatro placeholders). O lote 006 também concluiu 50/50 perfis e 400/400 campos numéricos, com três placeholders explícitos. Todos os valores permanecem em pesquisa e exigem validação antes de integração.
 
 O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
