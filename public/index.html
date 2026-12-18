@@ -136,7 +136,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <h1>QUAL É O<br><span>SEU ALTER EGO?</span></h1>
       <p class="lead">Heróis, protagonistas, aliados e personagens marcantes de universos diferentes. Responda às perguntas, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
-      <button class="btn" id="start">INICIAR TESTE →</button>
+      <button class="btn" id="start" type="button" onclick="window.startQuiz ? window.startQuiz() : alert('O código do quiz não terminou de carregar. Atualize a página; se continuar, envie este aviso para identificarmos a falha de inicialização.')">INICIAR TESTE →</button>
       <div class="note" id="catalogStatus">30 perguntas · formatos variados e situações complexas · comparação com os heróis cadastrados</div>
     </section>
 
@@ -408,7 +408,7 @@ async function showResult(){
  $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${Math.round(item.score)+"%"}</span></div>`).join("");
  $("progress").style.width="100%";await revealCharacter(c);show("result");
 }
-$("start").onclick=async()=>{const button=$("start"),status=$("catalogStatus");if(button.disabled)return;button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";status.textContent="Conferindo a API e carregando os 141 perfis...";try{const ready=await loadCharacterCatalog();if(!ready){alert(status.textContent);return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");}catch(error){status.textContent=`Não foi possível iniciar: ${error?.message||"erro desconhecido"}.`;alert(status.textContent);}finally{button.disabled=false;button.textContent="INICIAR TESTE →";}};
+window.startQuiz=async()=>{const button=$("start"),status=$("catalogStatus");if(button.disabled)return;button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";status.textContent="Conferindo a API e carregando os 141 perfis...";try{const ready=await loadCharacterCatalog();if(!ready){alert(status.textContent);return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");}catch(error){status.textContent=`Não foi possível iniciar: ${error?.message||"erro desconhecido"}.`;alert(status.textContent);}finally{button.disabled=false;button.textContent="INICIAR TESTE →";}};
 $("next").onclick=()=>{};
 $("back").onclick=()=>{window.clearTimeout(advanceTimer);if(current>0){current--;renderQuestion();}};
 $("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
