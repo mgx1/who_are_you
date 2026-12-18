@@ -94,3 +94,46 @@ Não fundir personagens diferentes só por compartilharem codinome, equipe, pode
 - Casos de prioridade/reconhecimento em revisão: 11
 
 As listas de revisão são sinalizadores editoriais, não exclusões automáticas. A decisão final de inclusão permanece pendente.
+
+## Segunda triagem — proposta editorial (não definitiva)
+
+Esta etapa propõe um encaminhamento para os 20 casos sinalizados. As recomendações servem para organizar a revisão e não autorizam integração ao quiz.
+
+### A. Continuidade, papel heroico ou identidade
+
+| ID | Personagem | Proposta | Fundamentação/ressalva |
+|---:|---|---|---|
+| 58 | Azrael | Manter em revisão | O ID 58 da API identifica Michael Lane, não Jean-Paul Valley. Corrigir a identidade usada em qualquer documentação. Papel heroico depende da fase. |
+| 233 | Dr Manhattan | Retirar da seleção principal, sujeito a confirmação | Figura moralmente ambígua de Watchmen; não representa de forma estável o recorte de herói convencional. |
+| 428 | Man-Thing | Manter em revisão de escopo | Atua como protetor em histórias específicas, mas é personagem atípico e de reconhecimento limitado. |
+| 470 | Moon Knight | Retirar da seleção estrita de heróis, sujeito a confirmação | Perfil frequentemente anti-heroico; só reincluir se o escopo aceitar explicitamente anti-heróis. |
+| 481 | Namor | Manter em revisão | Alterna entre herói, governante, aliado e antagonista; precisa de uma continuidade delimitada. |
+| 613 | Spectre | Manter em revisão | Entidade/hospedeiros e manifestações tornam inadequado um perfil psicológico único sem fixar versão. |
+| 724 | X-Man | Retirar da seleção principal, sujeito a confirmação | Nate Grey é uma versão alternativa e menos reconhecível; não confundir com outros personagens chamados X-Man. |
+| 356 | Jean Grey | Manter | Perfil principal deve representar Jean Grey; registrar Fênix como fase/manifestação separada, não misturar automaticamente. |
+| 403 | Legion | Manter em revisão metodológica | David Haller tem múltiplas personalidades/estados; não atribuir um único perfil sem delimitar a abordagem narrativa. |
+
+### B. Reconhecimento e prioridade
+
+| ID | Personagem | Proposta | Fundamentação/ressalva |
+|---:|---|---|---|
+| 61 | Banshee | Manter como candidato secundário | Reconhecível no universo X-Men, mas não necessariamente pelo público geral. |
+| 169 | Chamber | Retirar da seleção principal, sujeito a confirmação | Reconhecimento restrito e papel mais periférico. |
+| 388 | Kilowog | Manter como candidato secundário | Personagem conhecido entre fãs de Lanterna Verde, mas coadjuvante. |
+| 475 | Mr Immortal | Retirar da seleção principal, sujeito a confirmação | Baixo reconhecimento fora de leitores específicos dos quadrinhos. |
+| 484 | Namorita | Retirar da seleção principal, sujeito a confirmação | Personagem relativamente obscura e com menor presença popular. |
+| 495 | Northstar | Manter como candidato secundário | Relevante nos X-Men/Alpha Flight, mas reconhecimento geral limitado. |
+| 600 | Simon Baz | Retirar da seleção principal, sujeito a confirmação | Lanterna Verde de reconhecimento mais restrito. |
+| 607 | Snowbird | Retirar da seleção principal, sujeito a confirmação | Personagem de nicho, ligada principalmente à Alpha Flight. |
+| 610 | Songbird | Manter como candidata secundária | Tem arco heroico consistente, mas reconhecimento popular limitado. |
+| 611 | Space Ghost | Retirar da seleção principal, sujeito a confirmação | Personagem reconhecível de animação clássica, mas fora do núcleo de super-heróis de quadrinhos que orienta o catálogo. |
+| 719 | Wonder Man | Retirar da seleção principal, sujeito a confirmação | Reconhecimento geral limitado, apesar da relevância nos quadrinhos Marvel. |
+
+### Resumo da proposta
+
+- Manter sem ressalva adicional nesta triagem: Jean Grey (356).
+- Manter como candidatos secundários: Banshee (61), Kilowog (388), Northstar (495) e Songbird (610).
+- Manter em revisão de continuidade/escopo: Azrael (58), Man-Thing (428), Namor (481), Spectre (613) e Legion (403).
+- Propor retirada da seleção principal, aguardando confirmação: Dr Manhattan (233), Moon Knight (470), X-Man (724), Chamber (169), Mr Immortal (475), Namorita (484), Simon Baz (600), Snowbird (607), Space Ghost (611) e Wonder Man (719).
+
+Essas propostas não são exclusões finais. O responsável pelo projeto deve confirmar o recorte de reconhecimento e se aceita ou não anti-heróis/personagens moralmente ambíguos. Até lá, os IDs continuam registrados na pesquisa como pendentes.
