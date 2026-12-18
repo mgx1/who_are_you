@@ -307,6 +307,15 @@
           "https://www.dc.com/blog/2025/01/27/in-batgirl-the-real-battle-is-one-we-all-share"
         ],
         "note": "A DC retrospectiva descreve a ruptura de Cassandra com o destino imposto pelo pai e sua escolha de não permanecer uma arma; a página oficial também registra que ela foge de David Cain ao compreender o que ele fez com ela. Isso oferece apoio narrativo à independência. Para empatia, a história de origem destaca que a reação emocional de um alvo ao falar da filha o fez perceber o significado de matar; histórias posteriores enfatizam vínculos e respeito mútuo com Stephanie. Há material promissor em mais de uma fase, mas os resumos/editoriais não documentam três decisões completas nem contraevidência suficiente para calibrar 88 e 84. A edição #8 de Batman and the Outsiders ainda situa Cass entre amizade, família e julgamento moral, sinalizando conflito contextual. Manter as duas notas apenas como hipóteses antigas; nenhuma dimensão validada sob a escala. Continuidade: Cassandra Cain dos quadrinhos DC; não usar Shadow of the Batgirl como prova da continuidade principal."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "keep-as-provisional-research-candidates",
+        "retain": [
+          "independencia",
+          "empatia"
+        ],
+        "remove": [],
+        "next": "Ler diretamente cenas de escolha de identidade e respostas às necessidades de outros em Batgirl (2000–2006) e fases posteriores da continuidade principal; buscar contraexemplos de dependência e insensibilidade."
       }
     },
     {
@@ -358,6 +367,15 @@
           "https://www.dc.com/comics/batgirls-2021/batgirls-1"
         ],
         "note": "A DC character profile descreve Stephanie criando a identidade Spoiler por iniciativa própria, sabotando os planos do pai e entregando informações a Batman, Robin e à polícia. Batgirl #6 a coloca numa missão para salvar civis de um jogo mortal; Batgirl #12 a descreve arriscando a vida para salvar Oracle e Gotham. A coleção Batgirl: Stephanie Brown Vol. 2 também a coloca investigando uma armação de assassinato e operando sob pressão quando percebe que talvez só possa contar consigo mesma. O conjunto sustenta hipóteses de iniciativa/independência e compromisso com proteção/justiça, mas as sinopses não mostram as decisões completas nem permitem avaliar contraprovas e consistência em detalhe. A própria DC descreve Steph como às vezes precipitada em Batgirls #1, contraevidência contextual para controle, não para as duas dimensões em avaliação. Manter 86 e 82 como hipóteses provisórias, sem validar pontuação final."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "keep-as-provisional-research-candidates",
+        "retain": [
+          "independencia",
+          "justica"
+        ],
+        "remove": [],
+        "next": "Examinar diretamente Spoiler/Batgirl em arcos completos, especialmente decisões em War Games e consequências; separar iniciativa responsável de impulsividade."
       }
     },
     {
@@ -395,12 +413,10 @@
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
       "suggested": {
-        "justica": 88,
-        "estrategia": 86
+        "justica": 88
       },
       "levels": {
-        "justica": "L2",
-        "estrategia": "L2"
+        "justica": "L2"
       },
       "sources": [
         "https://www.dc.com/characters/batman"
@@ -435,6 +451,16 @@
           "https://www.dc.com/blog/2024/04/22/how-red-hood-made-parenthood-a-part-of-batman"
         ],
         "note": "A DC documenta o código de não matar e o conflito interno de Batman em Ego, além de sua atuação na restauração da ordem em No Man's Land. Isso é relevante à justiça, mas a própria DC reconhece falhas e tensões na relação com Jason Todd e a dificuldade de Bruce como pai, lembrando que o compromisso com justiça não equivale a decisões sempre justas. Para estratégia, o perfil oficial lista preparação e contingências, mas isso é descrição de capacidades, não decisões observáveis; não serve para validar a nota 86. As fontes consultadas ainda são retrospectivas e sinopses, sem três decisões completas em arcos distintos e contraevidência sistematizada. Manter 88/86 somente como hipóteses de pesquisa; não validar nenhuma das duas dimensões."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "remove-strategy-number-retain-justice-as-provisional",
+        "retain": [
+          "justica"
+        ],
+        "remove": [
+          "estrategia"
+        ],
+        "next": "Para justiça, examinar decisões concretas sobre Jason Todd, código de não matar e No Man's Land. Estratégia só pode voltar com decisões de planejamento/adaptação em cenas, não por perfil de habilidades."
       }
     },
     {
@@ -483,6 +509,14 @@
           "https://www.dc.com/blog/2023/01/19/ten-things-nightwings-done-that-batman-never-has"
         ],
         "note": "A DC descreve Dick deixando a posição de Robin para construir uma identidade própria; depois ele estabelece Blüdhaven como base e, em Nightwing #31, ingressa na academia de polícia para enfrentar a corrupção também por dentro. São decisões concretas em diferentes momentos, apoiadas por mais de uma retrospectiva editorial. Como contraevidência/contexto, a DC registra que a mudança inicial para Blüdhaven também foi feita como favor a Bruce, e Dick continua usando ensinamentos do mentor. O conjunto é forte para independência, mas as fontes consultadas ainda não fornecem leitura direta e suficientemente detalhada de três decisões, seus custos e exceções para justificar a nota 88 na faixa 81–100. Manter a sugestão como hipótese; não validar número. Continuidade: Dick Grayson principal dos quadrinhos."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "keep-independence-as-provisional",
+        "retain": [
+          "independencia"
+        ],
+        "remove": [],
+        "next": "Ler diretamente a transição Robin/Nightwing, escolhas em Blüdhaven e decisões em equipes; ponderar casos em que age por lealdade/solicitação de Bruce."
       }
     },
     {
@@ -532,6 +566,14 @@
           "https://www.dcuniverseinfinite.com/collections/gtk-batwoman"
         ],
         "note": "A DC associa Kate a uma cruzada por justiça e descreve decisões de origem em que ela se recusa a negar sua identidade para preservar a carreira militar, deixando a academia. Detective Comics #860 a situa enfrentando uma célula terrorista e confrontando o pai; Batwoman #18 apresenta um dilema explícito sobre retirar do mercado uma droga que prevê crimes ou usá-la para impedir delitos. Esses conflitos oferecem material real para avaliar justiça, mas as sinopses não revelam a resolução completa do dilema nem uma sequência de pelo menos três decisões em dois arcos. A recusa de negar a identidade sustenta autonomia pessoal, mas não deve ser confundida automaticamente com justiça. Manter 84 apenas como hipótese; não validar a nota nesta etapa. Continuidade: Kate Kane dos quadrinhos, sem importar a série de TV."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "keep-justice-as-provisional",
+        "retain": [
+          "justica"
+        ],
+        "remove": [],
+        "next": "Ler integralmente os dilemas de Detective Comics e Batwoman citados; verificar como Kate equilibra direitos, segurança, devido processo e consequências."
       }
     },
     {
@@ -825,6 +867,14 @@
           "https://www.dc.com/blog/2022/02/16/house-of-heroes-meet-the-pierce-family"
         ],
         "note": "O material editorial da DC mostra Jefferson escolhendo voltar ao bairro como professor em vez de seguir carreira esportiva lucrativa; Black Lightning: Year One o coloca enfrentando corrupção e tentando oferecer esperança à comunidade. Em Cold Dead Hands #2, mesmo acusado injustamente de matar assaltantes, ele continua tentando retirar armas perigosas das ruas e proteger estudantes. A fase de 2024 o coloca orientando jovens metahumanos, inclusive sua filha, para evitar danos. Isso dá suporte contextual consistente à hipótese de justiça, mas a descrição oficial usa formulações gerais e as sinopses não permitem verificar todas as decisões, limites e contraprovas. O artigo da DC mistura fatos dos quadrinhos com comentários explícitos sobre a série de TV; somente os fatos claramente identificados como quadrinhos foram considerados. Manter 86 como hipótese, não validar nota final."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "keep-justice-as-provisional",
+        "retain": [
+          "justica"
+        ],
+        "remove": [],
+        "next": "Ler Black Lightning: Year One e Cold Dead Hands em texto integral; buscar escolhas em que Jefferson limita o próprio poder e enfrenta custos pessoais."
       }
     },
     {
@@ -1020,6 +1070,14 @@
           "https://www.dc.com/blog/2023/05/18/six-things-the-titans-would-like-you-to-forget"
         ],
         "note": "A página oficial da DC chama Karen de 'unflinchingly loyal', mas essa é uma descrição adjetival e não substitui decisões observáveis sob custo. A retrospectiva de origem conta que Karen se disfarçou de Bumblebee e atacou os Titãs para demonstrar que eles não valorizavam Mal Duncan; o grupo depois a aceitou. Esse episódio sugere compromisso com Mal, mas também é uma ação de confronto/engano que não permite inferir lealdade geral ou compromisso equilibrado. The Other History of the DC Universe #2 situa Karen e Mal lutando por espaço e contra injustiça, mas a sinopse não documenta escolhas específicas suficientes. Remover a hipótese numérica 82 de lealdade: não há três evidências independentes em dois arcos, nem avaliação de contraexemplos. Não substituir por outra dimensão."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "no-active-score-null",
+        "retain": [],
+        "remove": [
+          "lealdade"
+        ],
+        "next": "Não reintroduzir lealdade sem exemplos independentes de compromissos sustentados sob custo; a descrição adjetival oficial não basta."
       }
     },
     {
@@ -1158,6 +1216,14 @@
           "https://www.dc.com/comics/shazam-2023/shazam-14"
         ],
         "note": "Shazam: Origins explicita que Billy precisa aprender a fazer escolhas corretas com poderes extraordinários, enquanto Shazam! (2018) #14 põe em debate a ética do poder e do privilégio depois de uma noite de combate a robôs. Future State: Shazam! #1 situa Billy fazendo um sacrifício para aprisionar uma ameaça que não conseguia destruir; Shazam! (2023) #14 mostra Billy recusando transformar-se no Capitão enquanto Mary e Freddy enfrentam monstros, um episódio que exige contexto e não pode ser automaticamente classificado como covardia ou injustiça. O conjunto revela dilemas morais e possíveis contraexemplos, mas as fontes são sinopses de fases diferentes e não estabelecem recorrência estável na continuidade única. Manter 86 como hipótese provisória; não validar nota final."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "keep-justice-as-provisional",
+        "retain": [
+          "justica"
+        ],
+        "remove": [],
+        "next": "Fixar recorte de continuidade e ler arcos completos de Billy; distinguir escolhas morais voluntárias de imaturidade, erro e consequências mágicas."
       }
     },
     {
@@ -1274,6 +1340,14 @@
           "https://www.dc.com/comics/cyborg/cyborg-1"
         ],
         "note": "A página oficial diz que Vic põe suas lutas internas de lado para salvar vidas inocentes e proteger a Terra, mas essa é uma descrição ampla de papel heroico, não três decisões observáveis. Cyborg: Rebirth #1 apresenta conflito sobre humanidade e identidade; Cyborg (2023) #1 situa Victor voltando a Detroit por uma emergência familiar e investigando o custo humano de uma transformação tecnológica. Esses dilemas poderiam apoiar dimensões como empatia, controle ou justiça se examinados em cenas, mas as sinopses não demonstram padrão de justiça com contraprovas. Remover a hipótese numérica 84 de justiça até existir evidência comportamental direta e recorrente. Não converter salvar inocentes em nota automática."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "no-active-score-null",
+        "retain": [],
+        "remove": [
+          "justica"
+        ],
+        "next": "Não reintroduzir justiça a partir do papel de protetor; exigir decisões específicas sobre danos, direitos, responsabilidade e reparação."
       }
     },
     {
@@ -1307,12 +1381,8 @@
       "identity": "Matt Murdock",
       "publisher": "Marvel Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
-      "suggested": {
-        "justica": 94
-      },
-      "levels": {
-        "justica": "L2"
-      },
+      "suggested": {},
+      "levels": {},
       "sources": [
         "https://latency.marvel.com/comics/discover/877/daredevil-legacy"
       ],
@@ -1337,6 +1407,16 @@
           "https://share.marvel.com/comics/discover/692/essential-reading"
         ],
         "note": "A Marvel documenta Matt como advogado e vigilante, com atuação em defesa de réus e como promotor distrital, o que oferece evidência de compromisso com vias legais e proteção comunitária em diferentes fases. O arco do julgamento de White Tiger (Daredevil 1998 #38–40) mostra Matt defendendo um acusado de assassinato e enfrentando um resultado trágico; a sinopse de Daredevil (2015) #1 registra sua passagem ao gabinete do promotor. Como contraevidência, Marvel também descreve fases em que sua vida sai do controle, amigos se afastam e a violência/identidade vigilante complicam sua relação com justiça; material de Daredevil (2019) #28 refere-se a Matt como assassino enquanto cumpre pena, embora a sinopse não explique o contexto. Isso impede aceitar 94 como polo alto muito consistente sem leitura detalhada das histórias, análise de responsabilidade e contraprovas. Manter 94 apenas como hipótese; não validar."
+      },
+      "calibrationSummaryPass13": {
+        "decision": "remove-unjustified-extreme-number-retain-dimension-for-research",
+        "retain": [
+          "justica"
+        ],
+        "remove": [
+          "justica:94"
+        ],
+        "next": "Manter justiça como eixo a investigar, mas não usar 94. Ler diretamente o julgamento de White Tiger, fases como promotor e histórias em que Matt cruza limites legais ou morais; calibrar apenas depois."
       }
     },
     {
@@ -1516,5 +1596,45 @@
     "profilesWithSuggestions": 10,
     "dimensionSuggestions": 13,
     "policy": "Retirar dimensões cuja justificativa dependa apenas de função, rótulo heroico, posição social, adaptação não correspondente ou inferência genérica. Nenhuma nota integrada."
+  },
+  "calibrationSummaryPass13": {
+    "method": "cross-profile-review-under-ESCALA-PONTUACAO-PSICOLOGICA-001",
+    "profilesReviewed": 10,
+    "originalNumericSuggestions": 13,
+    "finalScoresValidated": 0,
+    "provisionalNumericSuggestionsRetained": 9,
+    "numericSuggestionsRemoved": 4,
+    "nullProfilesWithoutActiveSuggestions": [
+      142,
+      194
+    ],
+    "removed": [
+      {
+        "apiId": 142,
+        "dimension": "lealdade",
+        "oldScore": 82,
+        "reason": "adjetivo editorial e vínculo específico não demonstram lealdade recorrente"
+      },
+      {
+        "apiId": 194,
+        "dimension": "justica",
+        "oldScore": 84,
+        "reason": "proteger inocentes como função heroica não prova decisões de justiça recorrentes"
+      },
+      {
+        "apiId": 70,
+        "dimension": "estrategia",
+        "oldScore": 86,
+        "reason": "inferência apoiada em capacidade/preparação descritas, não em decisões observáveis"
+      },
+      {
+        "apiId": 201,
+        "dimension": "justica",
+        "oldScore": 94,
+        "reason": "valor extremo sem evidência direta e contraprovas suficientes; dimensão permanece para pesquisa"
+      }
+    ],
+    "productionChange": false,
+    "conclusion": "Nenhuma das sugestões antigas atende, com o material atualmente documentado, aos requisitos de pontuação final. Nove valores permanecem somente como hipóteses rastreáveis; quatro números foram removidos. Perfis 142 e 194 ficam sem dimensões ativas e Matt Murdock permanece sem nota de justiça."
   }
 }
