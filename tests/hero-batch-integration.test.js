@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { buildNarrativeProfile, dimensionEvidenceWeight } from "../public/narrative-matching.js";
 
 const [catalogText, batchText] = await Promise.all([
   readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"),
@@ -8,6 +9,7 @@ const [catalogText, batchText] = await Promise.all([
 ]);
 const catalog = JSON.parse(catalogText);
 const batch = JSON.parse(batchText);
+const dims = catalog.dimensionKeys;
 const ids = catalog.profiles.map(profile => String(profile.apiId));
 const byId = new Map(catalog.profiles.map(profile => [String(profile.apiId), profile]));
 
@@ -15,49 +17,30 @@ test("catálogo narrativo integrado não contém IDs duplicados", () => {
   assert.equal(new Set(ids).size, ids.length);
 });
 
-test("as 50 identidades selecionadas do lote 001 estão no catálogo", () => {
+test("as 50 identidades selecionadas do lote 001 estão no catálogo com oito dimensões", () => {
   assert.equal(batch.profiles.length, 50);
   for (const profile of batch.profiles) {
-    assert.ok(byId.has(String(profile.apiId)), `ID ausente: ${profile.apiId} / ${profile.name}`);
-  }
-});
-
-test("perfis do lote 001 não recebem notas provisórias como pontuações finais", () => {
-  for (const profile of batch.profiles) {
     const integrated = byId.get(String(profile.apiId));
-    assert.deepEqual(integrated.dimensions || {}, {}, `Pontuação não validada importada: ${profile.name}`);
+    assert.ok(integrated, `ID ausente: ${profile.apiId} / ${profile.name}`);
+    assert.ok(dims.every(key => Number.isFinite(integrated.dimensions?.[key]?.score)), `Dimensões incompletas: ${profile.name}`);
+    assert.equal(integrated.profileEstimation?.method, "interpretive-estimate");
     assert.equal(integrated.continuityStatus, "source-review-pending");
-    assert.equal(integrated.status, "provisional-placeholder-not-comparable");
   }
 });
 
-test("metadados de integração registram a escala e o estado sem pontuação", () => {
-  assert.equal(catalog.integration?.batch, "hero-dossiers-001");
-  assert.equal(catalog.integration?.status, "integrated-unscored-pending-evidence-validation");
-  assert.equal(catalog.integration?.scoringRubric, "research/ESCALA-PONTUACAO-PSICOLOGICA-001.md");
-  assert.ok(catalog.generatedFrom.includes("research/ESCALA-PONTUACAO-PSICOLOGICA-001.md"));
-});
-
-import test from "node:test";
-import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
-import { buildNarrativeProfile, dimensionEvidenceWeight } from "../public/narrative-matching.js";
-
-const catalog = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
-const dims = catalog.dimensionKeys;
-
-test("todos os perfis têm as oito dimensões preenchidas", () => {
+test("todos os 138 perfis têm oito dimensões numéricas entre 0 e 100", () => {
   assert.equal(catalog.profiles.length, 138);
   for (const profile of catalog.profiles) {
     for (const key of dims) {
-      assert.ok(Number.isFinite(profile.dimensions?.[key]?.score), `${profile.apiId} ${profile.name}: ${key}`);
-      assert.ok(profile.dimensions[key].score >= 0 && profile.dimensions[key].score <= 100);
+      const score = profile.dimensions?.[key]?.score;
+      assert.ok(Number.isFinite(score), `${profile.apiId} ${profile.name}: ${key}`);
+      assert.ok(score >= 0 && score <= 100);
     }
   }
 });
 
-test("estimativas interpretativas são explicitamente identificadas e têm peso reduzido", () => {
-  const estimated = catalog.profiles.filter(p => p.profileEstimation?.method === "interpretive-estimate");
+test("104 perfis novos estão rotulados como estimativas e recebem peso reduzido", () => {
+  const estimated = catalog.profiles.filter(profile => profile.profileEstimation?.method === "interpretive-estimate");
   assert.equal(estimated.length, 104);
   for (const profile of estimated) {
     for (const key of dims) {
@@ -72,14 +55,21 @@ test("estimativas interpretativas são explicitamente identificadas e têm peso 
 });
 
 test("perfis estimados entram no comparador sem fingir que têm fontes externas", () => {
-  const profile = catalog.profiles.find(p => p.profileEstimation?.method === "interpretive-estimate");
+  const profile = catalog.profiles.find(item => item.profileEstimation?.method === "interpretive-estimate");
   const built = buildNarrativeProfile(profile);
   assert.equal(built.validDimensionCount, 8);
-  assert.ok(Object.values(built.dimensions).every(d => d.weight === 0.25));
+  assert.ok(Object.values(built.dimensions).every(dimension => dimension.weight === 0.25));
 });
 
-test("os 34 perfis que já tinham notas não foram convertidos em estimativas", () => {
-  const legacy = catalog.profiles.filter(p => p.profileEstimation?.method !== "interpretive-estimate");
+test("os 34 perfis previamente pontuados foram preservados", () => {
+  const legacy = catalog.profiles.filter(profile => profile.profileEstimation?.method !== "interpretive-estimate");
   assert.equal(legacy.length, 34);
-  assert.ok(legacy.every(p => dims.every(k => Number.isFinite(p.dimensions[k]?.score))));
+  assert.ok(legacy.every(profile => dims.every(key => Number.isFinite(profile.dimensions[key]?.score))));
+});
+
+test("metadados deixam explícito que a base continua pendente de validação narrativa", () => {
+  assert.equal(catalog.integration?.batch, "hero-dossiers-001");
+  assert.equal(catalog.integration?.status, "integrated-estimated-pending-evidence-validation");
+  assert.equal(catalog.profileEstimationPolicy?.userAuthorized, true);
+  assert.equal(catalog.profileEstimationPolicy?.status, "unvalidated-estimates");
 });
