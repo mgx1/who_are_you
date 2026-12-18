@@ -27,6 +27,6 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - Perfis pontuados abaixo do limiar: 39.
 - Sem perfil narrativo: 507.
 
-O lote 004 concluiu as passagens rápida, média e detalhada para 50/50 personagens. A triagem registrou evidências candidatas, lacunas e pendências de continuidade; nenhuma pontuação numérica nova foi atribuída. Os registros não representam pontuações finais.
+O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 está iniciado, com 50 identidades selecionadas e a primeira revisão de fontes em andamento. Nesta rodada, o objetivo é tentar preencher as oito dimensões para todos os personagens com valores provisórios, confiança e justificativas explícitas; placeholders neutros de baixa confiança não serão tratados como notas validadas.
 
 O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
