@@ -1,0 +1,655 @@
+{
+  "schemaVersion": "1.0",
+  "researchBatch": "evidence-expansion-008",
+  "baseBranch": "research/evidence-expansion-007",
+  "scope": "Second group of 50 remaining placeholder profiles in catalog order, excluding profiles already reviewed in evidence-expansion-003 through 007.",
+  "selection": [
+    {
+      "apiId": "139",
+      "name": "Brundlefly"
+    },
+    {
+      "apiId": "140",
+      "name": "Buffy"
+    },
+    {
+      "apiId": "141",
+      "name": "Bullseye"
+    },
+    {
+      "apiId": "144",
+      "name": "Bushido"
+    },
+    {
+      "apiId": "145",
+      "name": "Cable"
+    },
+    {
+      "apiId": "146",
+      "name": "Callisto"
+    },
+    {
+      "apiId": "147",
+      "name": "Cameron Hicks"
+    },
+    {
+      "apiId": "148",
+      "name": "Cannonball"
+    },
+    {
+      "apiId": "150",
+      "name": "Captain Atom"
+    },
+    {
+      "apiId": "151",
+      "name": "Captain Britain"
+    },
+    {
+      "apiId": "154",
+      "name": "Captain Hindsight"
+    },
+    {
+      "apiId": "158",
+      "name": "Captain Marvel II"
+    },
+    {
+      "apiId": "160",
+      "name": "Captain Planet"
+    },
+    {
+      "apiId": "162",
+      "name": "Carnage"
+    },
+    {
+      "apiId": "167",
+      "name": "Century"
+    },
+    {
+      "apiId": "169",
+      "name": "Chamber"
+    },
+    {
+      "apiId": "170",
+      "name": "Chameleon"
+    },
+    {
+      "apiId": "171",
+      "name": "Changeling"
+    },
+    {
+      "apiId": "172",
+      "name": "Cheetah"
+    },
+    {
+      "apiId": "176",
+      "name": "Chuck Norris"
+    },
+    {
+      "apiId": "177",
+      "name": "Citizen Steel"
+    },
+    {
+      "apiId": "178",
+      "name": "Claire Bennet"
+    },
+    {
+      "apiId": "180",
+      "name": "Cloak"
+    },
+    {
+      "apiId": "186",
+      "name": "Copycat"
+    },
+    {
+      "apiId": "188",
+      "name": "Cottonmouth"
+    },
+    {
+      "apiId": "198",
+      "name": "Dagger"
+    },
+    {
+      "apiId": "200",
+      "name": "Daphne Powell"
+    },
+    {
+      "apiId": "202",
+      "name": "Darkhawk"
+    },
+    {
+      "apiId": "203",
+      "name": "Darkman"
+    },
+    {
+      "apiId": "206",
+      "name": "Darkstar"
+    },
+    {
+      "apiId": "209",
+      "name": "Dash"
+    },
+    {
+      "apiId": "210",
+      "name": "Data"
+    },
+    {
+      "apiId": "211",
+      "name": "Dazzler"
+    },
+    {
+      "apiId": "213",
+      "name": "Deadpool"
+    },
+    {
+      "apiId": "215",
+      "name": "Deathlok"
+    },
+    {
+      "apiId": "217",
+      "name": "Demogoblin"
+    },
+    {
+      "apiId": "218",
+      "name": "Destroyer"
+    },
+    {
+      "apiId": "219",
+      "name": "Diamondback"
+    },
+    {
+      "apiId": "220",
+      "name": "DL Hawkins"
+    },
+    {
+      "apiId": "221",
+      "name": "Doc Samson"
+    },
+    {
+      "apiId": "222",
+      "name": "Doctor Doom"
+    },
+    {
+      "apiId": "225",
+      "name": "Doctor Octopus"
+    },
+    {
+      "apiId": "228",
+      "name": "Donatello"
+    },
+    {
+      "apiId": "230",
+      "name": "Doomsday"
+    },
+    {
+      "apiId": "231",
+      "name": "Doppelganger"
+    },
+    {
+      "apiId": "232",
+      "name": "Dormammu"
+    },
+    {
+      "apiId": "233",
+      "name": "Dr Manhattan"
+    },
+    {
+      "apiId": "234",
+      "name": "Drax the Destroyer"
+    },
+    {
+      "apiId": "235",
+      "name": "Ego"
+    },
+    {
+      "apiId": "236",
+      "name": "Elastigirl"
+    }
+  ],
+  "reviewedProfiles": [
+    {
+      "apiId": "145",
+      "name": "Cable",
+      "result": "score_added",
+      "addedTrait": {
+        "coragem": 86
+      },
+      "knownDimensions": 1,
+      "rankingEligibleV2": false,
+      "confidence": "low",
+      "evidenceLevel": "L2",
+      "continuity": "Marvel Comics; arco Cable and Hope Return / X-Force (recorte editorial de história dos quadrinhos)",
+      "rationale": "O material oficial da Marvel relata que Cable se sacrificou para salvar Hope e conter o cerco de Nimrod. É uma ação específica de risco extremo em defesa de outra pessoa, suficiente para uma estimativa provisória de coragem. O ato isolado não prova empatia, lealdade universal ou ausência de medo.",
+      "evidence": {
+        "claim": "O material oficial da Marvel relata que Cable se sacrificou para salvar Hope e conter o cerco de Nimrod. É uma ação específica de risco extremo em defesa de outra pessoa, suficiente para uma estimativa provisória de coragem. O ato isolado não prova empatia, lealdade universal ou ausência de medo.",
+        "source": "https://cdn.marvel.com/u/prod/marvel/i/pdf/FRPGDMARRPG2024001_fullbook_LR.pdf#page=6",
+        "type": "material oficial Marvel — Free RPG Day 2024, sinopse editorial de X-Force"
+      }
+    },
+    {
+      "apiId": "150",
+      "name": "Captain Atom",
+      "result": "score_added",
+      "addedTrait": {
+        "coragem": 78
+      },
+      "knownDimensions": 1,
+      "rankingEligibleV2": false,
+      "confidence": "low",
+      "evidenceLevel": "L2",
+      "continuity": "DC Comics; Captain Atom (2011), edição #0 e arco inicial de Nathaniel Adam",
+      "rationale": "A DC afirma que Nathaniel Adam se voluntariou para um experimento perigoso que o transformaria em um dos heróis mais poderosos do universo. A disposição explícita de se expor a um risco significativo sustenta coragem provisória; não é base para inferir estratégia, ambição ou controle.",
+      "evidence": {
+        "claim": "A DC afirma que Nathaniel Adam se voluntariou para um experimento perigoso que o transformaria em um dos heróis mais poderosos do universo. A disposição explícita de se expor a um risco significativo sustenta coragem provisória; não é base para inferir estratégia, ambição ou controle.",
+        "source": "https://www.dc.com/comics/captain-atom-2011/captain-atom-0",
+        "type": "sinopse oficial DC de Captain Atom #0"
+      }
+    }
+  ],
+  "recheckedWithoutNewScores": [
+    {
+      "apiId": "139",
+      "name": "Brundlefly",
+      "result": "continuity_hold",
+      "reason": "Seth Brundle é personagem de filme com transformação corporal progressiva; não foi localizada fonte oficial narrativa detalhada que permita distinguir personalidade inicial, degradação e criatura final sem misturar fases.",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/the-fly"
+      ]
+    },
+    {
+      "apiId": "140",
+      "name": "Buffy",
+      "result": "continuity_hold",
+      "reason": "Buffy tem série, filme e quadrinhos com diferenças de continuidade e desenvolvimento. Sem delimitar o recorte narrativo, não atribuir traços a partir de sinopses gerais.",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/buffy-the-vampire-slayer"
+      ]
+    },
+    {
+      "apiId": "141",
+      "name": "Bullseye",
+      "result": "source_gap",
+      "reason": "A identidade Lester é associada a Bullseye, mas a pesquisa desta rodada não reuniu fonte narrativa oficial detalhada sobre decisões e motivações que sustente uma dimensão além de rótulos de assassino.",
+      "sources": [
+        "https://www.marvel.com/characters/bullseye-lester"
+      ]
+    },
+    {
+      "apiId": "144",
+      "name": "Bushido",
+      "result": "source_gap",
+      "reason": "Ryuko Orsono/Bushido é personagem de aparições limitadas; não foi localizada fonte oficial acessível com decisões individuais suficientes.",
+      "sources": []
+    },
+    {
+      "apiId": "146",
+      "name": "Callisto",
+      "result": "continuity_hold",
+      "reason": "Callisto tem mudanças de papel, alianças e caracterização ao longo de X-Men. Não foi isolado um arco/versão com evidência oficial suficiente nesta rodada.",
+      "sources": []
+    },
+    {
+      "apiId": "147",
+      "name": "Cameron Hicks",
+      "result": "source_gap",
+      "reason": "Cameron Hicks é personagem de Alphas; não foi localizada fonte oficial detalhada com escolhas e vínculos que sustentem pontuação psicológica.",
+      "sources": []
+    },
+    {
+      "apiId": "148",
+      "name": "Cannonball",
+      "result": "source_gap",
+      "reason": "Samuel Guthrie/Cannonball tem longa trajetória e diversas fases; material institucional localizado não sustentou nesta rodada uma dimensão específica sem recorrer a rótulos genéricos.",
+      "sources": [
+        "https://www.marvel.com/characters/cannonball-sam-guthrie"
+      ]
+    },
+    {
+      "apiId": "151",
+      "name": "Captain Britain",
+      "result": "continuity_hold",
+      "reason": "Brian Braddock possui diferentes fases e identidades (Captain Britain, Britanic, Captain Avalon); faltou fixar um arco e uma ação narrativa para pontuar.",
+      "sources": [
+        "https://www.marvel.com/characters/captain-britain-brian-braddock"
+      ]
+    },
+    {
+      "apiId": "154",
+      "name": "Captain Hindsight",
+      "result": "not_comparable",
+      "reason": "Captain Hindsight é personagem satírico/paródico; o instrumento precisa decidir se personagens de esquetes e sátira são comparáveis a protagonistas de narrativas contínuas.",
+      "sources": []
+    },
+    {
+      "apiId": "158",
+      "name": "Captain Marvel II",
+      "result": "continuity_hold",
+      "reason": "Freddy Freeman/Captain Marvel Jr. tem versões e mudanças de nome/mantle; fontes oficiais descrevem diferenças entre Golden Age e pós-Flashpoint. Não transferir traços entre elas.",
+      "sources": [
+        "https://www.dc.com/blog/2023/03/15/meet-freddy-freeman-shazam-s-right-hand-man",
+        "https://www.dc.com/characters/shazam-family"
+      ]
+    },
+    {
+      "apiId": "160",
+      "name": "Captain Planet",
+      "result": "not_comparable",
+      "reason": "Captain Planet é personagem coletivo/simbólico cuja agência depende de cinco Planeteers e de uma série infantil episódica; falta regra para comparar entidades convocadas com indivíduos.",
+      "sources": [
+        "https://www.captainplanetfoundation.org/about-captain-planet/"
+      ]
+    },
+    {
+      "apiId": "162",
+      "name": "Carnage",
+      "result": "no_change",
+      "reason": "Marvel descreve Carnage como ameaça assassina e apresenta seus planos no evento Absolute Carnage, mas esse resumo não oferece nuance suficiente para estimar uma dimensão psicológica sem transformar o rótulo de vilão em ambição, justiça ou controle.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/1707/absolute-carnage",
+        "https://www.marvel.com/characters/carnage-cletus-kasady"
+      ]
+    },
+    {
+      "apiId": "167",
+      "name": "Century",
+      "result": "source_gap",
+      "reason": "Century é personagem de equipe com histórico editorial limitado e identidade narrativa pouco delimitada nas fontes localizadas.",
+      "sources": []
+    },
+    {
+      "apiId": "169",
+      "name": "Chamber",
+      "result": "source_gap",
+      "reason": "Jonothon Starsmore/Chamber tem material de várias fases; a pesquisa desta rodada não localizou sinopses oficiais que descrevam escolhas ou vínculos suficientes.",
+      "sources": [
+        "https://www.marvel.com/characters/chamber-jonothon-starsmore"
+      ]
+    },
+    {
+      "apiId": "170",
+      "name": "Chameleon",
+      "result": "source_gap",
+      "reason": "Dmitri Smerdyakov/Chameleon é descrito principalmente por sua função de impostor; profissão, disfarces e habilidade não são proxies de estratégia, independência ou controle.",
+      "sources": [
+        "https://www.marvel.com/characters/chameleon-dmitri-smerdyakov"
+      ]
+    },
+    {
+      "apiId": "171",
+      "name": "Changeling",
+      "result": "source_gap",
+      "reason": "Kevin Sidney/Changeling tem aparições e arcos limitados; faltou evidência editorial oficial específica para qualquer dimensão.",
+      "sources": [
+        "https://www.marvel.com/characters/changeling-kevin-sidney"
+      ]
+    },
+    {
+      "apiId": "172",
+      "name": "Cheetah",
+      "result": "continuity_hold",
+      "reason": "Priscilla Rich é a primeira Cheetah, mas a identidade Cheetah reúne várias encarnações. Manter separada de Barbara Ann Minerva/Cheetah III já pesquisada.",
+      "sources": [
+        "https://www.dc.com/characters/cheetah"
+      ]
+    },
+    {
+      "apiId": "176",
+      "name": "Chuck Norris",
+      "result": "not_comparable",
+      "reason": "O registro é uma pessoa real usada como personagem/crossover no catálogo. A metodologia precisa separar figuras públicas reais de personagens ficcionais e definir fontes e ética de perfilamento.",
+      "sources": []
+    },
+    {
+      "apiId": "177",
+      "name": "Citizen Steel",
+      "result": "source_gap",
+      "reason": "Nathan Heywood/Citizen Steel não teve fonte editorial oficial suficientemente específica localizada nesta rodada; não usar o passado de atleta ou a função de herói como proxy.",
+      "sources": [
+        "https://www.dc.com/characters/citizen-steel"
+      ]
+    },
+    {
+      "apiId": "178",
+      "name": "Claire Bennet",
+      "result": "continuity_hold",
+      "reason": "Claire Bennet pertence à série Heroes; sem fonte narrativa oficial específica e delimitação da série/temporadas, não pontuar a partir de sinopses de personagem.",
+      "sources": [
+        "https://www.nbc.com/heroes"
+      ]
+    },
+    {
+      "apiId": "180",
+      "name": "Cloak",
+      "result": "source_gap",
+      "reason": "A fonte de Cloak encontrada descreve origem e vínculo com Tandy, mas é material secundário. Não foi encontrada nesta rodada fonte Marvel primária/editorial suficiente para uma nota dimensional.",
+      "sources": [
+        "https://www.marvel.com/characters/cloak-tyrone-johnson"
+      ]
+    },
+    {
+      "apiId": "186",
+      "name": "Copycat",
+      "result": "continuity_hold",
+      "reason": "Vanessa Carlysle/Copycat e suas representações variam entre quadrinhos e cinema; não transferir traços da versão de Deadpool para os quadrinhos.",
+      "sources": []
+    },
+    {
+      "apiId": "188",
+      "name": "Cottonmouth",
+      "result": "source_gap",
+      "reason": "Burchell Clemens/Cottonmouth não teve fonte editorial oficial detalhada localizada. Não inferir traços a partir da posição de antagonista.",
+      "sources": []
+    },
+    {
+      "apiId": "198",
+      "name": "Dagger",
+      "result": "source_gap",
+      "reason": "Tandy Bowen/Dagger tem continuidade de quadrinhos e adaptações televisivas; a pesquisa desta rodada não encontrou evidência editorial específica suficiente para uma dimensão.",
+      "sources": [
+        "https://www.marvel.com/characters/dagger-tandy-bowen"
+      ]
+    },
+    {
+      "apiId": "200",
+      "name": "Daphne Powell",
+      "result": "identity_hold",
+      "reason": "Daphne Powell está associada à série No Ordinary Family, mas não foi confirmada nesta rodada uma fonte oficial narrativa que delimite suas escolhas e arco.",
+      "sources": []
+    },
+    {
+      "apiId": "202",
+      "name": "Darkhawk",
+      "result": "source_gap",
+      "reason": "Christopher Powell/Darkhawk possui vários arcos e retcons; a página institucional de personagem não foi recuperada com evidência de decisões específicas.",
+      "sources": [
+        "https://www.marvel.com/characters/darkhawk-christopher-powell"
+      ]
+    },
+    {
+      "apiId": "203",
+      "name": "Darkman",
+      "result": "continuity_hold",
+      "reason": "Peyton Westlake é protagonista de filme e adaptações; sem fonte narrativa oficial específica que separe versões, não pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "206",
+      "name": "Darkstar",
+      "result": "source_gap",
+      "reason": "Laynia Petrovna/Darkstar tem arcos e alianças mutáveis; faltou sinopse oficial com decisões individuais suficientes para nova nota.",
+      "sources": [
+        "https://www.marvel.com/characters/darkstar-laynia-petrovna"
+      ]
+    },
+    {
+      "apiId": "209",
+      "name": "Dash",
+      "result": "not_comparable",
+      "reason": "Dash é criança em uma narrativa familiar de animação; dimensões podem ser observáveis, mas exigem regra etária e recorte de filme/franquia para comparação justa.",
+      "sources": []
+    },
+    {
+      "apiId": "210",
+      "name": "Data",
+      "result": "not_comparable",
+      "reason": "Data é um androide cuja trajetória envolve emoções programadas/adquiridas e questões de pessoa/senciência; instrumento humano pode ser aplicável apenas com critério explícito e episódios definidos.",
+      "sources": [
+        "https://www.startrek.com/series/star-trek-the-next-generation"
+      ]
+    },
+    {
+      "apiId": "211",
+      "name": "Dazzler",
+      "result": "source_gap",
+      "reason": "Alison Blaire/Dazzler tem múltiplas fases; não foi localizada fonte editorial oficial específica suficiente para pontuar sem inferir de sua carreira artística.",
+      "sources": [
+        "https://www.marvel.com/characters/dazzler-alison-blaire"
+      ]
+    },
+    {
+      "apiId": "213",
+      "name": "Deadpool",
+      "result": "continuity_hold",
+      "reason": "Deadpool/Wade Wilson muda muito entre fases, autores e continuidades. Material oficial de RPG o descreve como instável e variável, reforçando a necessidade de recorte antes de pontuar dimensões.",
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_CharacterProfiles_20240717.pdf#page=8"
+      ]
+    },
+    {
+      "apiId": "215",
+      "name": "Deathlok",
+      "result": "continuity_hold",
+      "reason": "Luther Manning é apenas uma das identidades/encarnações sob o nome Deathlok; não fundir com Michael Collins, Jack Truman ou outras versões.",
+      "sources": [
+        "https://www.marvel.com/characters/deathlok"
+      ]
+    },
+    {
+      "apiId": "217",
+      "name": "Demogoblin",
+      "result": "not_comparable",
+      "reason": "Demogoblin é uma entidade sobrenatural com influência demoníaca e identidade variável; separar agência do hospedeiro/entidade antes de pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "218",
+      "name": "Destroyer",
+      "result": "not_comparable",
+      "reason": "Destroyer é uma armadura/constructo asgardiano frequentemente animado por força externa; não é um indivíduo de personalidade estável.",
+      "sources": []
+    },
+    {
+      "apiId": "219",
+      "name": "Diamondback",
+      "result": "continuity_hold",
+      "reason": "Diamondback é nome usado por mais de um personagem; Willis Stryker é o alias do catálogo, mas não confundir com Rachel Leighton.",
+      "sources": []
+    },
+    {
+      "apiId": "220",
+      "name": "DL Hawkins",
+      "result": "identity_hold",
+      "reason": "DL Hawkins é personagem de Heroes Reborn; a identificação e a continuidade precisam de confirmação editorial antes de inferir personalidade.",
+      "sources": []
+    },
+    {
+      "apiId": "221",
+      "name": "Doc Samson",
+      "result": "source_gap",
+      "reason": "Leonard Samson é psiquiatra e super-herói; a profissão não serve como proxy de empatia, estratégia ou controle. Faltou evidência narrativa oficial de decisões específicas.",
+      "sources": [
+        "https://www.marvel.com/characters/doc-samson-leonard-skivorski"
+      ]
+    },
+    {
+      "apiId": "222",
+      "name": "Doctor Doom",
+      "result": "no_change",
+      "reason": "Marvel descreve Doom como alguém que busca provar sua superioridade e fazer todos se curvarem diante dele. Isso confirma ambição já plausível, mas sem dossiê de decisões e limites não é suficiente para adicionar outra dimensão nesta revisão.",
+      "sources": [
+        "https://www.marvel.com/characters/doctor-doom-victor-von-doom",
+        "https://share.marvel.com/comics/discover/2514/fantastic-fours-first-major-villains"
+      ]
+    },
+    {
+      "apiId": "225",
+      "name": "Doctor Octopus",
+      "result": "no_change",
+      "reason": "A pesquisa recuperou descrições de Otto como cientista e estrategista, mas inteligência e competência tática não bastam para pontuar estratégia psicológica. Faltam decisões narrativas específicas.",
+      "sources": [
+        "https://www.marvel.com/characters/doctor-octopus-otto-octavius"
+      ]
+    },
+    {
+      "apiId": "228",
+      "name": "Donatello",
+      "result": "continuity_hold",
+      "reason": "Donatello existe em várias continuidades de Teenage Mutant Ninja Turtles; a identidade do catálogo não especifica série/versão. Não misturar animações, quadrinhos e filmes.",
+      "sources": []
+    },
+    {
+      "apiId": "230",
+      "name": "Doomsday",
+      "result": "not_comparable",
+      "reason": "A fonte DC descreve Doomsday como arma/força destrutiva sem personalidade humana estável. Manter placeholder em vez de inferir coragem ou ambição a partir de agressão.",
+      "sources": [
+        "https://www.dc.com/characters/doomsday"
+      ]
+    },
+    {
+      "apiId": "231",
+      "name": "Doppelganger",
+      "result": "not_comparable",
+      "reason": "Doppelganger é um duplicado artificial/monstruoso com agência limitada e aparições variáveis; não há base de personalidade humana comparável.",
+      "sources": []
+    },
+    {
+      "apiId": "232",
+      "name": "Dormammu",
+      "result": "not_comparable",
+      "reason": "Dormammu é entidade dimensional/cósmica; poder e papel de antagonista não constituem evidência de traços humanos.",
+      "sources": []
+    },
+    {
+      "apiId": "233",
+      "name": "Dr Manhattan",
+      "result": "continuity_hold",
+      "reason": "Jonathan Osterman/Dr. Manhattan muda radicalmente sua relação com humanidade e tempo; requer recorte explícito de Watchmen original, sequências e adaptações.",
+      "sources": [
+        "https://www.dc.com/characters/dr-manhattan"
+      ]
+    },
+    {
+      "apiId": "234",
+      "name": "Drax the Destroyer",
+      "result": "continuity_hold",
+      "reason": "Arthur Douglas/Drax tem mudanças profundas entre versões clássicas e modernas. Não pontuar sem delimitar o arco/versão.",
+      "sources": [
+        "https://www.marvel.com/characters/drax-arthur-douglas"
+      ]
+    },
+    {
+      "apiId": "235",
+      "name": "Ego",
+      "result": "not_comparable",
+      "reason": "Ego é um planeta senciente/entidade cósmica; requer decisão metodológica sobre personalidade não humana.",
+      "sources": []
+    },
+    {
+      "apiId": "236",
+      "name": "Elastigirl",
+      "result": "continuity_hold",
+      "reason": "Helen Parr/Elastigirl tem filme e série de quadrinhos associados; limitar ao universo animado da Pixar antes de pontuar.",
+      "sources": [
+        "https://www.pixar.com/the-incredibles"
+      ]
+    }
+  ],
+  "totals": {
+    "reviewedInThisBatch": 50,
+    "newDimensions": 2,
+    "profilesWithNewScores": 2,
+    "noNewScores": 48,
+    "placeholderQueueUnreviewedAfterBatch": 49
+  },
+  "methodNote": "Only dimension-specific narrative actions or explicit editorial characterization were accepted. No inference from powers, powerstats, alignment, occupation, skill, name, reputation, or group role. New scores are low-confidence editorial interpretations and remain research-only. No original continuous-batch JSON was modified."
+}
