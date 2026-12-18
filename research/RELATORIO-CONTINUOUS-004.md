@@ -44,6 +44,10 @@ A segunda dezena foi analisada. Impulse e Indiana Jones agora têm evidências e
 
 Nenhuma nota foi atribuída. As fontes e ressalvas estão registradas individualmente no JSON.
 
+## Passagem detalhada — personagens 21 a 30
+
+A terceira dezena também foi examinada. Jar Jar Binks e Jessica Cruz têm evidências editoriais e ações específicas que justificam aprofundamento; James T. Kirk tem caracterização editorial explícita, mas ainda precisa de validação episódio a episódio. Isis permanece com alerta de agência/coerção; Jack-Jack é limitado pela idade e pelo material disponível. Jack of Hearts, James Bond, Jason Bourne, Jean-Luc Picard e Jennifer Kale seguem sem base narrativa suficiente para pontuação. Nenhuma nota numérica foi atribuída.
+
 ## Próximas passagens
 
 1. **Média:** reunir sinopses, arcos e decisões narrativas para cada personagem, mantendo a continuidade fixa.
