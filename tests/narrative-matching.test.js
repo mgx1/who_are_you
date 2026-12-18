@@ -200,4 +200,6 @@ test("perfis-alvo usam traços derivados das perguntas específicas sem afetar o
   assert.equal(ranked.find(item => item.apiId === "999").comparisonMode, "starred-questions");
   assert.equal(ranked.find(item => item.apiId === "8").shared[0].value, 90);
   assert.equal(ranked.find(item => item.apiId === "28").shared[0].value, 90);
+  assert.equal(ranked.find(item => item.apiId === "8").coverageFactor, 0.75);
+  assert.equal(ranked.find(item => item.apiId === "28").coverageFactor, 0.75);
 });
