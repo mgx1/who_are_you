@@ -47,6 +47,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Hela (Asgardian death goddess), 616 baseline; do not conflate with MCU adaptation.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://latency.marvel.com/comics/discover/499/hela",
+            "description": "Marvel official reading list: role and selected Thor/Hulk stories"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official list frames Hela as ruler of Hel/Niffleheim and includes stories in which her control of Hel is challenged or her actions threaten Asgard. This establishes conflicts around sovereignty, death, and power, but the summaries alone do not demonstrate her internal motivations or emotional regulation.",
+        "openQuestions": "Need issue-level narrative evidence for decisions, loyalty, empathy, and self-control. Do not convert villain label or rulership into ambition/justice scores.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -79,6 +92,27 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Hellboy comic continuity by Mike Mignola / Dark Horse; use the comics timeline, not film adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://digital.darkhorse.com/series/29/hellboy",
+            "description": "Dark Horse official Hellboy series page"
+          },
+          {
+            "url": "https://images.darkhorse.com/darkhorse/index_images/blog/hellboy_timeline.pdf",
+            "description": "Dark Horse official chronology with key actions and story events"
+          },
+          {
+            "url": "https://digital.darkhorse.com/books/73640e4e05c24cdda72366c6ef9abcc7/hellboy-omnibus-volume-4-hellboy-in-hell-tpb",
+            "description": "Dark Horse synopsis of Hellboy in Hell"
+          }
+        ],
+        "narrativeEvidence": "Dark Horse's chronology records Hellboy rescuing Alice Monaghan, intervening to stop the B.P.R.D. from testing on Abe Sapien, confronting his foretold apocalyptic role, and ultimately choosing to fight Nimue. The publisher's synopsis of Hellboy in Hell highlights a consequential choice about his origins and role. These are concrete leads for compassion, independent judgment, and resistance to imposed destiny, but individual issues must be examined before scoring.",
+        "openQuestions": "Distinguish one-off rescue actions from stable traits; investigate his refusal/acceptance of destiny and relationships across the comic chronology.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -102,6 +136,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Patsy Walker / Hellcat; mainstream comics baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Z-c_IvEJs0s",
+            "description": "Marvel Entertainment: Marvel 101 official character feature"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/628/she-hulk-hits",
+            "description": "Marvel official reading list including Patsy Walker, A.K.A. Hellcat!"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official feature describes Patsy moving from a star-struck teenager who dreams of becoming a superhero to a hero in her own right, and says she demonstrates her mettle on the teams she joins. This supports a developmental arc and commitment to a chosen identity, but is too broad to score courage, loyalty, or independence without specific story actions.",
+        "openQuestions": "Read Patsy Walker, A.K.A. Hellcat! (2015) and her Avengers/Defenders appearances for specific decisions, relationships, and coping with trauma.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -125,6 +176,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Hercules/Heracles, mainstream Marvel continuity; not the mythological figure or other adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/series",
+            "description": "Marvel official series catalogue: Hercules, Incredible Hercules and related titles"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/1015/amadeus-cho",
+            "description": "Marvel official reading list includes Hercules and Amadeus Cho's partnership and Chaos War"
+          }
+        ],
+        "narrativeEvidence": "Marvel's catalogue confirms multiple dedicated Hercules series, while its Amadeus Cho reading list describes Hercules leading heroes against the Chaos King and records a long-running partnership with Cho. These are useful story leads but not enough, from the available synopsis alone, to infer stable psychological dimensions.",
+        "openQuestions": "Review Incredible Hercules (2008–2010), Hercules: Prince of Power and Chaos War directly; avoid treating mythic reputation, strength, or heroic label as evidence.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -148,6 +216,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Hit-Girl / Mindy McCready, comic series by Mark Millar and collaborators; do not merge film adaptation.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://imagecomics.com/comics/series/hit-girl",
+            "description": "Image Comics official series page"
+          }
+        ],
+        "narrativeEvidence": "Image's official series page describes Mindy travelling internationally, responding to a mother's request for vengeance, and having a larger plan for confronting a feared criminal. This provides a concrete investigative lead for independent goal-setting and justice conceptions, but the synopsis is insufficient to determine whether her motives are consistently altruistic or revenge-driven.",
+        "openQuestions": "Examine the original Kick-Ass and Hit-Girl series and distinguish revenge, duty, and empathy toward victims; do not infer courage from combat skill.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -171,6 +252,27 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Hope Summers, mainstream X-Men continuity; exclude adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/239/x-men-messiah-complex",
+            "description": "Marvel official reading list: Messiah Complex"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/373/x-men-second-coming",
+            "description": "Marvel official reading list: Second Coming"
+          },
+          {
+            "url": "https://staging.marvelsnap.com/character-spotlight-hope-summers/",
+            "description": "Marvel Snap official character feature"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official summaries establish Hope as a child pursued from birth and the centre of a conflict in which factions disagree over whether she represents salvation or catastrophe. Second Coming describes Cable returning with Hope while she is targeted by an eradication initiative. These sources establish sustained external pressure and contested expectations, but do not establish her own personality without examining her choices in those stories.",
+        "openQuestions": "Prioritize Hope's decisions and agency in Messiah Complex, Second Coming, Avengers vs. X-Men, and later Krakoa-era stories; do not equate her role as 'mutant messiah' with ambition or justice.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -194,6 +296,27 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Johnny Storm as Human Torch, Earth-616 baseline; exclude Jim Hammond and film versions.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/27/fantastic-four-must-reads",
+            "description": "Marvel official Fantastic Four reading list"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/622/prelude-to-inhumans-vs-x-men",
+            "description": "Marvel official reading list including Johnny Storm's relationship with the Inhumans"
+          },
+          {
+            "url": "https://prhcomics.com/wp-content/uploads/2024/12/PREVIEWS2021040_March_2025_FINAL.pdf#page=111",
+            "description": "Publisher preview synopsis for Human Torch: Burn"
+          }
+        ],
+        "narrativeEvidence": "Marvel's Fantastic Four reading list records Johnny repeatedly participating in team crises, including rescue situations and conflicts involving hostages. A publisher synopsis for Human Torch: Burn explicitly characterizes him as impulsive, restless, and thrill-seeking, and describes a story in which he must help solve a mystery affecting firefighters. This is explicit characterization, but a stable score requires examples showing how he responds to consequences and other people.",
+        "openQuestions": "Compare impulsive decisions with later responsibility and team loyalty; do not infer control from mastery of fire or courage from risk-taking alone.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -222,6 +345,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Helena Bertinelli as Huntress; keep separate from Helena Wayne and film version.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/huntress",
+            "description": "DC official character profile"
+          },
+          {
+            "url": "https://www.dc.com/blog/2020/02/07/getting-to-know-helena-bertinellis-huntress",
+            "description": "DC editorial history of Helena Bertinelli"
+          }
+        ],
+        "narrativeEvidence": "DC's profile says Helena's family was murdered when she was young, that she initially adopted a revenge code, and that after seeing Batman she sought to fight Gotham's corruption even when that meant crossing lines he would not. DC's editorial history describes a later evolution away from her violent past toward a role as a hero and teammate. This offers direct evidence of evolving motives and conflict between revenge and justice.",
+        "openQuestions": "Do not flatten early and later characterization into one static value; inspect the chosen continuity period and distinguish vengeance from justice and teamwork from generalized loyalty.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -245,6 +385,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Paige Guthrie / Husk, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marveldirectory.com/profile.php?slug=paige-guthrie-616",
+            "description": "Secondary character reference for identity and biography"
+          },
+          {
+            "url": "https://www.mightyavengers.net/characters/husk/biography",
+            "description": "Secondary detailed biography and issue chronology"
+          }
+        ],
+        "narrativeEvidence": "The official-source search did not surface a sufficiently detailed Marvel biography or story synopsis for Paige. Secondary references identify her as Sam Guthrie's younger sister and trace her path from the family farm into mutant teams, but these are leads rather than adequate evidence for psychological scores.",
+        "openQuestions": "Retrieve primary issues from Generation X, X-Corps, and later X-Men appearances; keep all eight scores null until specific choices and actions are sourced.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -268,6 +425,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Scott Washington as Hybrid, Earth-616; distinguish the human host from the combined symbiote identity.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://newwarriors.com/team_roster/team_members_i-2/justice/hybrid",
+            "description": "Secondary New Warriors reference with Scott Washington's history"
+          },
+          {
+            "url": "https://www.figurerealm.com/characterprofile?action=view&id=585",
+            "description": "Secondary character reference"
+          }
+        ],
+        "narrativeEvidence": "Available material identifies Scott Washington as a former prison guard and security guard who became associated with the Guardsmen and later Hybrid, but the surfaced summaries are secondary and provide little primary narrative detail. The origin alone does not support any trait score.",
+        "openQuestions": "Need primary New Warriors and Venom: Along Came a Spider issues to examine his relationship to Vance Astrovik, his choices as a guard, and the consequences of the symbiotes' influence. Keep all dimensions null.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1258,5 +1432,6 @@
         "decision": "pending-medium-and-detailed-review"
       }
     }
-  ]
+  ],
+  "mediumPassStatus": "first 10 of 50 reviewed; remaining 40 pending"
 }
