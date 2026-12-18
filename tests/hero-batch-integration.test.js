@@ -74,10 +74,14 @@ test("metadados deixam explícito que a base continua pendente de validação na
   assert.equal(catalog.profileEstimationPolicy?.status, "unvalidated-estimates");
 });
 
-test("o ranking do quiz contém somente heróis segundo o alinhamento da API", async () => {
-  const eligibility = JSON.parse(await readFile(new URL("../research/hero-eligibility-snapshot-001.json", import.meta.url), "utf8"));
-  assert.equal(eligibility.catalogProfileCount, 138);
-  assert.equal(eligibility.eligibleHeroCount, 102);
-  assert.equal(new Set(eligibility.heroProfileIds).size, 102);
-  assert.ok(eligibility.heroProfileIds.every(id => byId.has(String(id))));
+
+test("a seleção editorial principal está separada do filtro de alinhamento da API", async () => {
+  const selection = JSON.parse(await readFile(new URL("../research/hero-eligibility-snapshot-001.json", import.meta.url), "utf8"));
+  assert.equal(selection.selectedHeroCount, 141);
+  assert.equal(selection.availableHeroCount, 75);
+  assert.equal(selection.missingHeroProfileCount, 66);
+  assert.equal(selection.selectedHeroIds.length, 141);
+  assert.equal(new Set(selection.selectedHeroIds).size, 141);
+  assert.ok(selection.availableHeroIds.every(id => selection.selectedHeroIds.includes(id) && byId.has(String(id))));
+  assert.equal(selection.availableHeroIds.length + selection.missingHeroProfileIds.length, selection.selectedHeroIds.length);
 });
