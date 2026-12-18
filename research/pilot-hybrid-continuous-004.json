@@ -465,6 +465,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Morris Bench / Hydro-Man, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.figurerealm.com/characterprofile?action=view&id=567&mode=2",
+            "description": "Secondary profile; identity and origin only"
+          }
+        ],
+        "narrativeEvidence": "The available search surfaced a secondary profile describing Morris Bench as a ship worker transformed by an accident and subsequently choosing crime and theft. This is a possible lead about choices after transformation, but it is not a primary source and offers no sufficiently detailed arc.",
+        "openQuestions": "Retrieve Amazing Spider-Man #212 and later appearances; examine why he chooses crime and how he responds to consequences. No scores from villain label, powers, or criminal role.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -488,6 +501,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Hyperion/Mark Milton, likely Squadron Supreme Earth-712 entry; the codename has multiple unrelated incarnations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/26961/",
+            "description": "Grand Comics Database disambiguation across multiple Hyperion versions"
+          }
+        ],
+        "narrativeEvidence": "The character-reference record explicitly separates Mark Milton of Earth-712 from other Hyperions and King Hyperion variants. This confirms a continuity problem, not a psychological profile. The search did not surface an authoritative story synopsis sufficient for scoring.",
+        "openQuestions": "Confirm the exact catalog mapping to Earth-712 before proceeding; then read Squadron Supreme (1985) and its resolution. Keep scores null until the continuity is fixed.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -511,6 +537,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Bobby Drake / Iceman, Earth-616 baseline; exclude film and alternate-universe versions.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/series",
+            "description": "Marvel official series catalogue; confirms Iceman-related titles and publication context"
+          }
+        ],
+        "narrativeEvidence": "The official Marvel search did not return a substantive biography or plot synopsis for Bobby Drake in this pass. A catalogue entry alone is not evidence of personality or behavior.",
+        "openQuestions": "Retrieve official Marvel character profile and primary stories, especially major decisions in X-Men and Iceman solo runs. All dimensions remain unknown pending narrative evidence.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -534,6 +573,27 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Bart Allen / Impulse, comic continuity; distinguish from the Arrowverse adaptation and from Wally West's Kid Flash identity.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/graphic-novels/flash/impulse-runs-in-the-family",
+            "description": "DC official collection synopsis for Impulse #1-12 and The Flash #108-111"
+          },
+          {
+            "url": "https://www.dc.com/blog/2014/10/02/catching-up-with-the-flashes",
+            "description": "DC editorial overview of Bart Allen's comic history"
+          },
+          {
+            "url": "https://www.dc.com/blog/2023/06/14/flash-facts-things-you-may-not-know-about-the-scarlet-speedster",
+            "description": "DC official explanation of Bart's family identity and Impulse codename"
+          }
+        ],
+        "narrativeEvidence": "DC's collection synopsis describes Bart arriving from a future virtual-reality upbringing, seeing the present as a game, and learning to adjust with Max Mercury's mentorship while protecting Manchester. DC's editorial history explicitly notes his learning curve and mistakes. These are useful developmental leads for independence, control, and responsibility, but the synopsis alone does not justify numerical scores.",
+        "openQuestions": "Review Impulse #1-12 and Young Justice appearances; distinguish impulsiveness from poor self-control and growth from stable personality.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -557,6 +617,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Indiana Jones, Lucasfilm film continuity as the likely catalog baseline; novels, games, and television may diverge.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "No suitable official Lucasfilm source with concrete narrative detail was retrieved in this pass. The character's occupation, adventurous reputation, and skills cannot substitute for evidence.",
+        "openQuestions": "Fix a continuity scope (prefer original film continuity) and gather official film synopses plus scene-level evidence from Raiders, Temple of Doom, Last Crusade, and later films.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -580,6 +648,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "DC Comics, Iroque / Indigo-1, Earth-0/New Earth history requires careful separation from the Indigo Tribe as a collective.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://dcuguide.com/Indigo-1_%28Iroque%29",
+            "description": "Secondary continuity reference for Iroque and Indigo-1 identity"
+          },
+          {
+            "url": "https://www.greenlanternwatch.com/characters/indigo-1",
+            "description": "Secondary character reference and storyline guide"
+          }
+        ],
+        "narrativeEvidence": "The available secondary references state that Iroque's past identity was abandoned after her encounter with Abin Sur and that she became a leader of the Indigo Tribe, whose central emotional theme is compassion. Because the Indigo light and its effects can alter behavior, this is not sufficient to treat compassion as her freely expressed stable trait.",
+        "openQuestions": "Read Blackest Night: Tales of the Corps and Green Lantern issues revealing Iroque's past and the Tribe's influence. Separate coerced/emotionally induced behavior from autonomous values.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -603,6 +688,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Eric Gitter / Ink, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://uncannyxmen.net/characters/ink/biography",
+            "description": "Secondary detailed character biography and issue chronology"
+          }
+        ],
+        "narrativeEvidence": "A secondary biography depicts Eric as a petty criminal before his mutation, then shows him testing tattoo-based abilities and being arrested. This suggests a starting point for examining responsibility and change, but no official source or sufficiently rich sequence of later decisions was retrieved.",
+        "openQuestions": "Retrieve New X-Men and Young X-Men primary issues; examine whether his behavior changes through team relationships. Do not treat criminal past or mutation as a trait score.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -626,6 +724,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Susan Storm Richards / Invisible Woman, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/2513/the-children-of-the-fantastic-four",
+            "description": "Marvel official reading list with Sue's family and rescue-related story summaries"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/27/fantastic-four-must-reads",
+            "description": "Marvel official Fantastic Four reading list"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official reading list describes Sue going into labor while Reed must obtain a life-saving element from the Negative Zone, and later lists a crisis in which Sue and others are held hostage. These summaries establish high-stakes family and team conflicts, but do not by themselves show Sue's own choices in enough detail for scores.",
+        "openQuestions": "Read Fantastic Four Annual #6, Fantastic Four #141 and later arcs focused on Sue's agency and leadership; avoid inferring strategy or control from her powers or team role.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -654,6 +769,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Danny Rand / Iron Fist, Earth-616 baseline; explicitly exclude Lin Lie and television adaptation.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Zsd-LPGWFUE",
+            "description": "Marvel Entertainment official Marvel 101 feature for Danny Rand"
+          },
+          {
+            "url": "https://www.abcnews.com/Entertainment/iron-fist/story?id=46199678",
+            "description": "Interview with Marvel editorial/creative staff explaining Danny's comic origin; secondary publication"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official feature confirms Danny Rand's origin in K'un-Lun and frames him as becoming both hero and legend, but offers little specific psychological detail. The ABC News interview with Marvel editorial and a series writer provides contextual comments on the comic character, while warning that the show and comics differ. The surfaced material does not yet establish a trait score.",
+        "openQuestions": "Read The Immortal Iron Fist (2006) and Heroes for Hire/Defenders stories; separate discipline as martial-arts training from psychological self-control, and distinguish vengeance from justice.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -682,6 +814,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Obadiah Stane / Iron Monger, Earth-616 baseline; do not mix with MCU adaptation or later Iron Monger successors.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/2505/iron-monger",
+            "description": "Marvel official reading list for Iron Monger and Obadiah Stane"
+          },
+          {
+            "url": "https://www.figurerealm.com/characterprofile?action=view&id=141",
+            "description": "Secondary profile; limited biographical summary"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official reading list explicitly frames Obadiah as a dark reflection of Tony Stark who weaponizes Iron Man technology and describes a long-running legacy of antagonism. It points to Iron Man #200 and #212 as central conflicts. The summary is enough to identify the relevant arc but not to assign numerical ambition, strategy, or control without reading the issues.",
+        "openQuestions": "Read Iron Man #163, #200 and #212 for concrete choices and motives. Do not infer strategy from engineering or business success.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1433,5 +1582,5 @@
       }
     }
   ],
-  "mediumPassStatus": "first 10 of 50 reviewed; remaining 40 pending"
+  "mediumPassStatus": "first 20 of 50 reviewed; remaining 30 pending"
 }
