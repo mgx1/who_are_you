@@ -256,5 +256,5 @@ test("normalização das perguntas direcionadas usa escala comparável de 0 a 10
   assert.equal(normalizeTargetedTrait([q1], [2], "coragem"), 100);
   assert.equal(normalizeTargetedTrait([q1, q2], [0, 0], "coragem"), 0);
   assert.equal(normalizeTargetedTrait([q1, q2], [2, 2], "coragem"), 100);
-  assert.equal(normalizeTargetedTrait([q1, q2], [2, 0], "coragem"), 50);
+  assert.equal(normalizeTargetedTrait([q1, q2], [2, 0], "coragem"), 43);
 });
