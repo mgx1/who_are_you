@@ -290,6 +290,23 @@
           "https://www.dc.com/blog/2023/04/06/seven-orphans-batman-has-adopted-legally-or-otherwise"
         ],
         "note": "A DC registra que Cassandra passou o manto de Batgirl a Stephanie para que outra heroína continuasse protegendo Gotham, e depois atuou com Steph numa parceria baseada em respeito mútuo. Isso oferece evidência de cooperação e vínculo específico; não prova lealdade generalizada nem uma nota numérica calibrada. Manter as sugestões existentes sem alteração e registrar a evidência como contextual."
+      },
+      "calibrationPass11": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "independencia",
+          "empatia"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/cassandra-cain",
+          "https://www.dc.com/blog/2022/05/23/how-cassandra-cain-defies-a-stereotype",
+          "https://www.dc.com/comics/batgirl-2008/batgirl-2008-1",
+          "https://www.dc.com/comics/batman-and-the-outsiders-8",
+          "https://www.dc.com/comics/batgirls-2021/batgirls-1",
+          "https://www.dc.com/blog/2025/01/27/in-batgirl-the-real-battle-is-one-we-all-share"
+        ],
+        "note": "A DC retrospectiva descreve a ruptura de Cassandra com o destino imposto pelo pai e sua escolha de não permanecer uma arma; a página oficial também registra que ela foge de David Cain ao compreender o que ele fez com ela. Isso oferece apoio narrativo à independência. Para empatia, a história de origem destaca que a reação emocional de um alvo ao falar da filha o fez perceber o significado de matar; histórias posteriores enfatizam vínculos e respeito mútuo com Stephanie. Há material promissor em mais de uma fase, mas os resumos/editoriais não documentam três decisões completas nem contraevidência suficiente para calibrar 88 e 84. A edição #8 de Batman and the Outsiders ainda situa Cass entre amizade, família e julgamento moral, sinalizando conflito contextual. Manter as duas notas apenas como hipóteses antigas; nenhuma dimensão validada sob a escala. Continuidade: Cassandra Cain dos quadrinhos DC; não usar Shadow of the Batgirl como prova da continuidade principal."
       }
     },
     {
@@ -325,6 +342,22 @@
           "https://www.dc.com/comics/batgirls-2021/batgirls-2"
         ],
         "note": "A DC descreve Stephanie sabotando os planos criminosos do pai, compartilhando informações com Batman, Robin e a polícia; em Batgirls #2, ela investiga por iniciativa própria possíveis assassinatos apesar da instrução para ficar discreta. São ações específicas que corroboram iniciativa/independência e preocupação com vítimas. A sugestão de independência já existente permanece provisória; não criar novas notas sem escala ancorada."
+      },
+      "calibrationPass11": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "independencia",
+          "justica"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/stephanie-brown",
+          "https://www.dc.com/comics/batgirl-2009/batgirl-2009-6",
+          "https://www.dc.com/comics/batgirl-2009/batgirl-12",
+          "https://www.dcuniverseinfinite.com/comics/book/batgirl-stephanie-brown-vol-2/76b9d082-1977-4368-9f59-5f3adc3dc45e/c",
+          "https://www.dc.com/comics/batgirls-2021/batgirls-1"
+        ],
+        "note": "A DC character profile descreve Stephanie criando a identidade Spoiler por iniciativa própria, sabotando os planos do pai e entregando informações a Batman, Robin e à polícia. Batgirl #6 a coloca numa missão para salvar civis de um jogo mortal; Batgirl #12 a descreve arriscando a vida para salvar Oracle e Gotham. A coleção Batgirl: Stephanie Brown Vol. 2 também a coloca investigando uma armação de assassinato e operando sob pressão quando percebe que talvez só possa contar consigo mesma. O conjunto sustenta hipóteses de iniciativa/independência e compromisso com proteção/justiça, mas as sinopses não mostram as decisões completas nem permitem avaliar contraprovas e consistência em detalhe. A própria DC descreve Steph como às vezes precipitada em Batgirls #1, contraevidência contextual para controle, não para as duas dimensões em avaliação. Manter 86 e 82 como hipóteses provisórias, sem validar pontuação final."
       }
     },
     {
@@ -386,6 +419,22 @@
           "https://www.dc.com/characters/batman"
         ],
         "note": "Esta passagem não adiciona evidência nova para Bruce Wayne. As sugestões já registradas de justiça e estratégia permanecem provisórias e precisam de âncoras de escala; não ampliar o perfil por reputação ou por ser estrategista famoso."
+      },
+      "calibrationPass11": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "justica",
+          "estrategia"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/batman",
+          "https://www.dc.com/blog/2022/02/28/the-terrible-twos-stories-of-batmans-second-year",
+          "https://www.dc.com/blog/2022/03/02/why-batman-doesnt-kill",
+          "https://www.dc.com/graphic-novels/batman-no-mans-land-1999/batman-no-mans-land-vol-1",
+          "https://www.dc.com/blog/2024/04/22/how-red-hood-made-parenthood-a-part-of-batman"
+        ],
+        "note": "A DC documenta o código de não matar e o conflito interno de Batman em Ego, além de sua atuação na restauração da ordem em No Man's Land. Isso é relevante à justiça, mas a própria DC reconhece falhas e tensões na relação com Jason Todd e a dificuldade de Bruce como pai, lembrando que o compromisso com justiça não equivale a decisões sempre justas. Para estratégia, o perfil oficial lista preparação e contingências, mas isso é descrição de capacidades, não decisões observáveis; não serve para validar a nota 86. As fontes consultadas ainda são retrospectivas e sinopses, sem três decisões completas em arcos distintos e contraevidência sistematizada. Manter 88/86 somente como hipóteses de pesquisa; não validar nenhuma das duas dimensões."
       }
     },
     {
@@ -419,6 +468,21 @@
           "https://www.dc.com/blog/2024/05/29/for-nightwing-to-soar-dick-grayson-needs-to-fall"
         ],
         "note": "A DC character profile descreve Dick rompendo com a posição subordinada de Robin para construir identidade própria, preservando o que aprendeu sem reproduzir o lado controlador e solitário de Bruce. A retrospectiva editorial registra a decisão de deixar o manto de Robin, assumir Nightwing, resgatar os Titãs e construir uma vida em Blüdhaven; também registra que liderou os Titãs e investiu em soluções para a cidade. Isso reforça a sugestão já existente de independência, mas não justifica acrescentar estratégia, empatia ou justiça sem examinar as cenas em detalhe. Continuidade: Dick Grayson principal dos quadrinhos DC; não misturar com versões televisivas."
+      },
+      "calibrationPass11": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "independencia"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/nightwing",
+          "https://www.dc.com/blog/2020/03/19/boy-wonderful-twelve-moments-that-defined-dick-grayson",
+          "https://www.dc.com/graphic-novels/nightwing-1996/nightwing-a-knight-in-bludhaven",
+          "https://www.dc.com/blog/2016/12/07/a-return-to-bludhaven",
+          "https://www.dc.com/blog/2023/01/19/ten-things-nightwings-done-that-batman-never-has"
+        ],
+        "note": "A DC descreve Dick deixando a posição de Robin para construir uma identidade própria; depois ele estabelece Blüdhaven como base e, em Nightwing #31, ingressa na academia de polícia para enfrentar a corrupção também por dentro. São decisões concretas em diferentes momentos, apoiadas por mais de uma retrospectiva editorial. Como contraevidência/contexto, a DC registra que a mudança inicial para Blüdhaven também foi feita como favor a Bruce, e Dick continua usando ensinamentos do mentor. O conjunto é forte para independência, mas as fontes consultadas ainda não fornecem leitura direta e suficientemente detalhada de três decisões, seus custos e exceções para justificar a nota 88 na faixa 81–100. Manter a sugestão como hipótese; não validar número. Continuidade: Dick Grayson principal dos quadrinhos."
       }
     },
     {
@@ -453,6 +517,21 @@
           "https://www.dc.com/blog/2011/06/27/dc-comics-the-new-52-batwoman"
         ],
         "note": "Fontes editoriais da DC descrevem Kate como combatente contra a injustiça e detalham sua recusa em negar a própria identidade para preservar a carreira militar, além de escolhas em que enfrenta o pai e Batman. O artigo de 2026 ressalta que costuma preferir atuar sozinha e construir o próprio caminho; isso é evidência contextual de autonomia, mas não deve ser convertido automaticamente em uma nova nota sem âncoras comportamentais comparáveis. A sugestão existente de justiça permanece; nenhuma dimensão nova foi adicionada. Continuidade: Kate Kane dos quadrinhos, sem importar elementos exclusivos da série de TV."
+      },
+      "calibrationPass11": {
+        "reviewed": true,
+        "decision": "retain-as-hypothesis-not-calibrated",
+        "candidateDimensions": [
+          "justica"
+        ],
+        "sources": [
+          "https://www.dc.com/characters/batwoman",
+          "https://www.dc.com/blog/2026-03-12/becoming-batwoman-five-defining-kate-kane-moments",
+          "https://www.dc.com/comics/detective-comics-1937/detective-comics-860",
+          "https://www.dc.com/comics/batwoman-2017/batwoman-18",
+          "https://www.dcuniverseinfinite.com/collections/gtk-batwoman"
+        ],
+        "note": "A DC associa Kate a uma cruzada por justiça e descreve decisões de origem em que ela se recusa a negar sua identidade para preservar a carreira militar, deixando a academia. Detective Comics #860 a situa enfrentando uma célula terrorista e confrontando o pai; Batwoman #18 apresenta um dilema explícito sobre retirar do mercado uma droga que prevê crimes ou usá-la para impedir delitos. Esses conflitos oferecem material real para avaliar justiça, mas as sinopses não revelam a resolução completa do dilema nem uma sequência de pelo menos três decisões em dois arcos. A recusa de negar a identidade sustenta autonomia pessoal, mas não deve ser confundida automaticamente com justiça. Manter 84 apenas como hipótese; não validar a nota nesta etapa. Continuidade: Kate Kane dos quadrinhos, sem importar a série de TV."
       }
     },
     {
