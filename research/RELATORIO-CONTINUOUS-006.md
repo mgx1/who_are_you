@@ -7,11 +7,13 @@
 - Personagens: 50/50.
 - Campos dimensionais numéricos: 400/400.
 - Valores ausentes: 0.
+- Perfis com referência específica confirmada nesta passagem: 19/50.
+- Perfis sem fonte específica confirmada: 31/50; explicitamente marcados como cobertura insuficiente.
 - Placeholders explicitamente não comparáveis/insuficientemente identificados: 3 — Nina Theroux, One-Above-All, Parademon.
 - Todos os demais valores são estimativas provisórias de baixa ou muito baixa confiança; não são notas validadas.
 
 ## Ressalvas metodológicas
-1. As referências do passe médio têm qualidade desigual: fontes oficiais/editoriais, material de catálogo e algumas fontes secundárias. Uma página de identificação não equivale a evidência psicológica.
+1. As referências do passe médio têm qualidade desigual: fontes oficiais/editoriais, material de catálogo e algumas fontes secundárias. Uma página de identificação não equivale a evidência psicológica. Links genéricos de editoras foram removidos; perfis sem referência específica confirmada estão marcados como cobertura insuficiente.
 2. Vários perfis ainda precisam de confronto com cenas primárias e contraexemplos. As notas numéricas foram preenchidas para cobertura, mas não devem alimentar produção, ranking ou matching antes da revisão.
 3. Continuidade e adaptação são riscos especiais em Miss Martian, Mister Mxyzptlk, Mister Freeze, Mister Knife, Moon Knight, Mystique, Namor, Nebula, Nick Fury, Phoenix e outros personagens com múltiplas fases.
 4. Niki Sanders envolve identidade/agência dissociada; One-Above-All e Parademon não são comparáveis a indivíduos comuns; Nina Theroux está insuficientemente identificada. Placeholders neutros não representam traços reais.
