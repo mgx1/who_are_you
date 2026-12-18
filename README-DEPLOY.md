@@ -6,7 +6,7 @@ Este projeto foi preparado para hospedagem online. Depois de publicado, qualquer
 
 O quiz apresenta **50 perguntas** e carrega o catálogo completo de **731 personagens** do projeto comunitário `akabab/superhero-api`, por meio do arquivo `all.json`. O servidor mantém uma cópia em memória por 24 horas e entrega os dados ao navegador pelo endpoint `/api/characters/catalog`.
 
-A API oficial `superheroapi.com` documenta consulta por ID e busca por nome, mas não documenta um endpoint de listagem integral. Por isso, o catálogo de 731 personagens é obtido do dataset público complementar `akabab/superhero-api` (GitHub Pages / jsDelivr). Os atributos de poder e alinhamento disponíveis no dataset são convertidos em dimensões lúdicas de personalidade para o cálculo do quiz; isso não representa uma avaliação psicológica.
+A API oficial `superheroapi.com` documenta consulta por ID e busca por nome, mas não documenta um endpoint de listagem integral. Por isso, o catálogo de identificação e imagens é obtido do dataset público complementar `akabab/superhero-api` (GitHub Pages / jsDelivr). **Powerstats e alinhamento não participam do cálculo de personalidade.** O quiz usa exclusivamente os dossiês narrativos versionados em `public/data/narrative-profiles.json` e o adaptador `public/narrative-matching.js`.
 
 Fontes:
 - https://www.superheroapi.com/
@@ -23,9 +23,9 @@ Fontes:
 
 ## Revisão do questionário e simulação
 
-As 50 perguntas usam quatro alternativas cada. As perguntas 11 a 50 receberam pontuações secundárias específicas para diferenciar melhor os oito traços, evitando que quase todas as respostas repitam exatamente os mesmos quatro perfis. A comparação percorre todos os registros carregados, não uma shortlist fixa.
+As 50 perguntas usam quatro alternativas cada. As perguntas 11 a 50 receberam pontuações secundárias específicas para diferenciar melhor os oito traços, evitando que quase todas as respostas repitam exatamente os mesmos quatro perfis. O matching usa somente perfis com pelo menos três dimensões narrativas válidas em comum. Na versão atual, os dossiês 004–011 reúnem 400 registros, dos quais 75 atingem o limiar após deixar nove casos com continuidade pendente fora do ranking. Placeholders e dimensões sem fonte/justificativa são tratados como desconhecidos, não como nota 50. A afinidade é uma estimativa do algoritmo, não uma probabilidade.
 
-Para simular a distribuição usando o catálogo real, inicie o servidor com `npm start` e, em outro terminal, execute `npm run simulate`. O script busca `/api/characters/catalog`, exige pelo menos 731 registros e roda 50.000 combinações aleatórias (ajustável por `SIM_RUNS`). A simulação mede a frequência de cada personagem como resultado em respostas aleatórias; não é uma previsão de comportamento de usuários reais.
+Execute `npm test` para validar o adaptador e o dataset. Para simular a distribuição, execute `npm run simulate` com `CATALOG_URL` apontando para `/api/characters/catalog`. O script usa o mesmo dataset e o mesmo adaptador narrativo do runtime, e roda 50.000 combinações aleatórias (ajustável por `SIM_RUNS`). A simulação mede a frequência de cada personagem como resultado em respostas aleatórias; não é uma previsão de comportamento de usuários reais.
 
 ## Observações
 

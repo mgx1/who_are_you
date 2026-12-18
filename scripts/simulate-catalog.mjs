@@ -1,40 +1,10 @@
+import { readFile } from "node:fs/promises";
 import { dimensions, questions } from "../public/quiz-data.js";
+import { MIN_COMMON_DIMENSIONS, buildNarrativeProfile, rankNarrativeProfiles } from "../public/narrative-matching.js";
 
-const API_URL = process.env.CATALOG_URL || "https://who-are-you.<sua-conta>.workers.dev/api/characters/catalog";
 const RUNS = Math.max(1000, Math.min(250000, Number(process.env.SIM_RUNS || 50000)));
+const average = values => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0;
 
-const average = values => values.reduce((sum, value) => sum + value, 0) / values.length;
-function statValue(stats, key) {
-  const raw = stats?.[key];
-  if (raw === null || raw === undefined || raw === "" || raw === "null") return 50;
-  const value = Number(raw);
-  return Number.isFinite(value) ? Math.max(0, Math.min(100, value)) : 50;
-}
-function apiToProfile(character) {
-  const p = character.powerstats || {};
-  const alignment = String(character.alignment || "neutral").toLowerCase();
-  const good = alignment === "good", bad = alignment === "bad";
-  const intelligence = statValue(p, "intelligence");
-  const strength = statValue(p, "strength");
-  const speed = statValue(p, "speed");
-  const durability = statValue(p, "durability");
-  const power = statValue(p, "power");
-  const combat = statValue(p, "combat");
-  const moral = good ? 78 : bad ? 22 : 50;
-  return {
-    id: String(character.id), name: character.name,
-    v: {
-      estrategia: Math.round(intelligence * .75 + combat * .25),
-      coragem: Math.round(strength * .25 + durability * .35 + combat * .40),
-      ambicao: Math.round(power * .40 + strength * .30 + intelligence * .30),
-      empatia: moral,
-      independencia: Math.round(speed * .40 + power * .35 + combat * .25),
-      controle: Math.round(intelligence * .45 + combat * .30 + durability * .25),
-      lealdade: good ? 72 : bad ? 28 : 50,
-      justica: good ? 82 : bad ? 18 : 50
-    }
-  };
-}
 function questionStats() {
   return Object.fromEntries(dimensions.map(d => {
     let mean = 0, variance = 0;
@@ -47,6 +17,7 @@ function questionStats() {
     return [d, { mean, sd: Math.sqrt(variance) || 1 }];
   }));
 }
+
 function getTraits(random, stats) {
   const raw = Object.fromEntries(dimensions.map(d => [d, 0]));
   for (const q of questions) {
@@ -55,9 +26,10 @@ function getTraits(random, stats) {
   }
   return Object.fromEntries(dimensions.map(d => {
     const z = (raw[d] - stats[d].mean) / stats[d].sd;
-    return [d, 100 / (1 + Math.exp(-z))];
+    return [d, Math.round(100 / (1 + Math.exp(-z)))];
   }));
 }
+
 function seededRandom(seed = 20261217) {
   let state = seed >>> 0;
   return () => {
@@ -66,44 +38,48 @@ function seededRandom(seed = 20261217) {
   };
 }
 
-const response = await fetch(API_URL, { signal: AbortSignal.timeout(30000) });
-if (!response.ok) throw new Error(`Catálogo respondeu HTTP ${response.status}. Confira CATALOG_URL e tente novamente.`);
-const payload = await response.json();
-if (!Array.isArray(payload.characters) || payload.characters.length < 500) {
-  throw new Error(`Esperava pelo menos 500 personagens válidos; recebi ${payload.characters?.length || 0}.`);
-}
-const characters = payload.characters.map(apiToProfile);
+const profileData = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
+if (!Array.isArray(profileData.profiles)) throw new Error("Dataset de perfis narrativos inválido.");
+const characters = profileData.profiles.map(profile => buildNarrativeProfile(profile));
+const eligibleCharacters = characters.filter(profile => profile.continuityEligible && profile.validDimensionCount >= MIN_COMMON_DIMENSIONS);
+const pendingContinuity = characters.filter(profile => !profile.continuityEligible).length;
+const insufficientEvidence = characters.filter(profile => profile.continuityEligible && profile.validDimensionCount < MIN_COMMON_DIMENSIONS).length;
+if (eligibleCharacters.length < 3) throw new Error("Nenhum conjunto suficiente de perfis narrativos elegíveis.");
+
 const stats = questionStats();
 const random = seededRandom();
 const wins = new Map();
+const coverageCounts = new Map();
 const topScores = [];
 
 for (let run = 0; run < RUNS; run++) {
   const traits = getTraits(random, stats);
-  let winner = null, bestScore = -1;
-  for (const character of characters) {
-    let distance = 0;
-    for (const d of dimensions) {
-      const delta = (traits[d] - character.v[d]) / 25;
-      distance += delta * delta;
-    }
-    const score = 100 * Math.exp(-0.5 * distance / dimensions.length);
-    if (score > bestScore) { bestScore = score; winner = character; }
-  }
+  const ranking = rankNarrativeProfiles(traits, characters, MIN_COMMON_DIMENSIONS);
+  const winner = ranking[0];
+  if (!winner) continue;
   wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
-  topScores.push(bestScore);
+  coverageCounts.set(winner.coverage, (coverageCounts.get(winner.coverage) || 0) + 1);
+  topScores.push(winner.score);
 }
 
 const ranking = [...wins.entries()].sort((a, b) => b[1] - a[1]);
-const total = name => ranking.filter(([n]) => n === name).reduce((sum, [, count]) => sum + count, 0);
 const top3Share = ranking.slice(0, 3).reduce((sum, [, count]) => sum + count, 0) / RUNS * 100;
 topScores.sort((a, b) => a - b);
 const percentile = p => topScores[Math.floor((topScores.length - 1) * p)];
-console.log(`Catálogo recebido: ${characters.length} personagens`);
+console.log("Simulação offline: sem depender da API de catálogo ou de imagens.");
+console.log(`Dossiês narrativos: ${profileData.profiles.length}`);
+console.log(`Perfis carregados no teste: ${characters.length}`);
+console.log(`Elegíveis para ranking: ${eligibleCharacters.length}`);
+console.log(`Excluídos por continuidade pendente: ${pendingContinuity}`);
+console.log(`Excluídos por evidência insuficiente: ${insufficientEvidence}`);
 console.log(`Simulações: ${RUNS.toLocaleString("pt-BR")}`);
 console.log(`Personagens diferentes que venceram ao menos uma vez: ${ranking.length}`);
 console.log(`Concentração dos 3 resultados mais frequentes: ${top3Share.toFixed(2)}%`);
-console.log(`Índice de similaridade: P10 ${percentile(.10).toFixed(1)} | mediana ${percentile(.50).toFixed(1)} | P90 ${percentile(.90).toFixed(1)}`);
+console.log(`Afinidade estimada: P10 ${percentile(.10).toFixed(1)} | mediana ${percentile(.50).toFixed(1)} | P90 ${percentile(.90).toFixed(1)}`);
+console.log("Cobertura dos resultados vencedores:");
+for (const [coverage, count] of [...coverageCounts.entries()].sort((a, b) => a[0] - b[0])) {
+  console.log(`${coverage}/8 dimensões: ${(count / RUNS * 100).toFixed(2)}%`);
+}
 console.log("\n10 personagens mais frequentes em respostas aleatórias:");
 for (const [name, count] of ranking.slice(0, 10)) {
   console.log(`${name}: ${(count / RUNS * 100).toFixed(2)}%`);
