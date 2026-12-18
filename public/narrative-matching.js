@@ -1,4 +1,3 @@
-export const MIN_COMMON_DIMENSIONS = 0;
 export const PROFILE_DIMENSION_COUNT = 8;
 
 const CONFIDENCE_WEIGHTS = { high: 1, medium: 0.75, low: 0.5, "very-low": 0.25 };
@@ -64,7 +63,7 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
  * Coverage is a reliability indicator, not a bonus or penalty: it controls only how
  * far a partial observation may move away from the neutral cohort baseline.
  */
-export function rankNarrativeProfiles(userTraits, profiles, minimum = MIN_COMMON_DIMENSIONS) {
+export function rankNarrativeProfiles(userTraits, profiles) {
   const dimensionCount = Math.max(1, Object.keys(userTraits || {}).length || PROFILE_DIMENSION_COUNT);
   const scored = profiles.map(profile => {
     const shared = Object.entries(profile.dimensions || {})
