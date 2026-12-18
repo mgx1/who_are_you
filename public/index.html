@@ -359,56 +359,38 @@ let generatedShareCard=null;
 function roundedRect(ctx,x,y,w,h,r,fill){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle=fill;ctx.fill();}
 function drawShareCard(result){
  const canvas=document.createElement("canvas");canvas.width=1080;canvas.height=1350;
- const ctx=canvas.getContext("2d");
- const W=1080,H=1350;
+ const ctx=canvas.getContext("2d"),W=1080,H=1350;
  const bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#090812");bg.addColorStop(.55,"#21152f");bg.addColorStop(1,"#08070e");ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
- // Arte principal: retrato em tela cheia com vinheta cinematográfica.
  const image=$("apiPortrait");
  if(image&&image.complete&&image.naturalWidth){
-  const scale=Math.max(W/image.naturalWidth,960/image.naturalHeight);
-  const iw=image.naturalWidth*scale,ih=image.naturalHeight*scale;
-  ctx.save();ctx.beginPath();ctx.rect(0,0,W,970);ctx.clip();
-  ctx.drawImage(image,(W-iw)/2,(940-ih)/2,iw,ih);ctx.restore();
+  const scale=Math.max(W/image.naturalWidth,970/image.naturalHeight),iw=image.naturalWidth*scale,ih=image.naturalHeight*scale;
+  ctx.save();ctx.beginPath();ctx.rect(0,0,W,940);ctx.clip();ctx.drawImage(image,(W-iw)/2,(940-ih)/2,iw,ih);ctx.restore();
  }else{
-  const glow=ctx.createRadialGradient(540,390,40,540,390,620);glow.addColorStop(0,"#60417c");glow.addColorStop(1,"#151020");ctx.fillStyle=glow;ctx.fillRect(0,0,W,970);
-  ctx.fillStyle="#ffe14a";ctx.font="300px Bangers, Arial";ctx.textAlign="center";ctx.fillText("?",540,590);ctx.textAlign="left";
+  const glow=ctx.createRadialGradient(540,380,40,540,380,650);glow.addColorStop(0,"#69428d");glow.addColorStop(1,"#100b1b");ctx.fillStyle=glow;ctx.fillRect(0,0,W,940);
+  ctx.fillStyle="#ffe14a";ctx.font="300px Bangers,Arial";ctx.textAlign="center";ctx.fillText("?",540,590);ctx.textAlign="left";
  }
- // Escurecimento gradual para destacar o título sobre qualquer retrato.
- const shade=ctx.createLinearGradient(0,350,0,980);shade.addColorStop(0,"rgba(8,6,15,0)");shade.addColorStop(.55,"rgba(8,6,15,.35)");shade.addColorStop(1,"rgba(8,6,15,1)");ctx.fillStyle=shade;ctx.fillRect(0,300,W,680);
- const side=ctx.createLinearGradient(0,0,W,0);side.addColorStop(0,"rgba(8,6,15,.62)");side.addColorStop(.6,"rgba(8,6,15,0)");ctx.fillStyle=side;ctx.fillRect(0,0,W,850);
- // Marca e etiqueta superior.
- ctx.fillStyle="#ffe14a";ctx.fillRect(58,58,9,54);
- ctx.fillStyle="#fff8e9";ctx.font="bold 30px Inter, Arial";ctx.fillText("WHO ARE YOU?",84,88);
- ctx.fillStyle="#ffe14a";ctx.font="bold 18px Inter, Arial";ctx.fillText("MULTIVERSE CHARACTER FILE  /  RESULTADO",84,119);
- // Nome do personagem em destaque.
- let name=String(result.top.name||"PERSONAGEM").toUpperCase();
- ctx.fillStyle="#ffe14a";ctx.font="bold 20px Inter, Arial";ctx.fillText("SEU ALTER EGO É",64,690);
- ctx.fillStyle="#fff8e9";ctx.font="108px Bangers, Impact, Arial";
+ const shade=ctx.createLinearGradient(0,300,0,970);shade.addColorStop(0,"rgba(8,6,15,.1)");shade.addColorStop(.6,"rgba(8,6,15,.25)");shade.addColorStop(1,"#100b1b");ctx.fillStyle=shade;ctx.fillRect(0,250,W,720);
+ ctx.fillStyle="#ffe14a";ctx.fillRect(58,58,9,54);ctx.fillStyle="#fff8e9";ctx.font="bold 30px Arial";ctx.fillText("WHO ARE YOU?",84,88);
+ ctx.fillStyle="#ffe14a";ctx.font="bold 18px Arial";ctx.fillText("MULTIVERSE CHARACTER FILE / 001",84,119);
+ ctx.fillStyle="#ffe14a";ctx.font="bold 22px Arial";ctx.fillText("SEU ALTER EGO É",64,690);
+ const name=String(result.top.name||"PERSONAGEM").toUpperCase();ctx.fillStyle="#fff8e9";ctx.font="108px Arial";
  const words=name.split(/\\s+/);let lines=[],line="";
- for(const word of words){const test=line?line+" "+word:word;if(ctx.measureText(test).width>930&&line){lines.push(line);line=word;}else line=test;}if(line)lines.push(line);
- if(lines.length>2){ctx.font="82px Bangers, Impact, Arial";}
- lines.slice(0,2).forEach((t,i)=>ctx.fillText(t,60,795+i*90));
- // Painel de resultado inferior.
- ctx.fillStyle="#0d0a15";ctx.fillRect(0,930,W,420);
- ctx.fillStyle="#f04438";ctx.fillRect(0,930,W,8);
- ctx.fillStyle="#ffe14a";ctx.font="bold 18px Inter, Arial";ctx.fillText(String(result.top.universe||"UNIVERSO").toUpperCase().slice(0,48),64,985);
- ctx.fillStyle="#fff8e9";ctx.font="bold 19px Inter, Arial";ctx.fillText("AFINIDADE ESTIMADA",64,1050);
- ctx.fillStyle="#ffe14a";ctx.font="160px Bangers, Impact, Arial";ctx.fillText(result.pct+"%",55,1190);
- ctx.fillStyle="#8f879d";ctx.font="bold 15px Inter, Arial";ctx.fillText("COMPATIBILIDADE COM SEU PERFIL",66,1224);
- // Três traços principais como atributos de personagem.
- const traits=(result.userTraits||[]).slice(0,3);
- ctx.fillStyle="#fff8e9";ctx.font="bold 20px Inter, Arial";ctx.fillText("SEUS ATRIBUTOS",510,1040);
- traits.forEach((trait,i)=>{
-  const y=1085+i*78;
-  ctx.fillStyle="#c9c2d5";ctx.font="bold 19px Inter, Arial";ctx.fillText(String(trait.label).toUpperCase(),510,y);
-  ctx.fillStyle="#3b3347";ctx.fillRect(510,y+14,500,10);
-  ctx.fillStyle=i===0?"#ffe14a":i===1?"#f04438":"#a78bfa";ctx.fillRect(510,y+14,500*Math.max(0,Math.min(100,Number(trait.value)||0))/100,10);
-  ctx.fillStyle="#fff8e9";ctx.font="bold 19px Inter, Arial";ctx.textAlign="right";ctx.fillText((Number(trait.value)||0)+"/100",1010,y);ctx.textAlign="left";
+ for(const word of words){const test=line?line+" "+word:word;if(ctx.measureText(test).width>940&&line){lines.push(line);line=word;}else line=test;}if(line)lines.push(line);
+ if(lines.length>2)ctx.font="82px Arial";lines.slice(0,2).forEach((t,i)=>ctx.fillText(t,60,795+i*90));
+ ctx.fillStyle="#100b1b";ctx.fillRect(0,940,W,410);ctx.fillStyle="#f04438";ctx.fillRect(0,940,W,7);
+ ctx.fillStyle="#bcb6ca";ctx.font="bold 18px Arial";ctx.fillText(String(result.top.universe||"UNIVERSO").toUpperCase().slice(0,50),64,990);
+ ctx.fillStyle="#bcb6ca";ctx.font="bold 18px Arial";ctx.fillText("AFINIDADE ESTIMADA",64,1050);
+ ctx.fillStyle="#ffe14a";ctx.font="160px Arial";ctx.fillText(result.pct+"%",58,1195);
+ ctx.fillStyle="#938aa4";ctx.font="bold 15px Arial";ctx.fillText("COMPATIBILIDADE COM SEU PERFIL",66,1230);
+ ctx.fillStyle="#fff8e9";ctx.font="bold 20px Arial";ctx.fillText("SEUS ATRIBUTOS",510,1040);
+ (result.userTraits||[]).slice(0,3).forEach((t,i)=>{
+  const y=1085+i*78,v=Math.max(0,Math.min(100,Number(t.value)||0));
+  ctx.fillStyle="#c9c2d5";ctx.font="bold 19px Arial";ctx.fillText(String(t.label).toUpperCase(),510,y);
+  ctx.fillStyle="#3b3347";ctx.fillRect(510,y+14,500,10);ctx.fillStyle=i===0?"#ffe14a":i===1?"#f04438":"#a78bfa";ctx.fillRect(510,y+14,500*v/100,10);
+  ctx.fillStyle="#fff8e9";ctx.font="bold 19px Arial";ctx.textAlign="right";ctx.fillText(v+"/100",1010,y);ctx.textAlign="left";
  });
- // Rodapé compartilhável.
- ctx.fillStyle="#f04438";ctx.fillRect(64,1270,952,2);
- ctx.fillStyle="#fff8e9";ctx.font="bold 20px Inter, Arial";ctx.fillText("E VOCÊ? QUAL É O SEU ALTER EGO?",64,1312);
- ctx.fillStyle="#ffe14a";ctx.font="bold 17px Inter, Arial";ctx.textAlign="right";ctx.fillText("WHO-ARE-YOU.CA-MOTA27-09.WORKERS.DEV",1016,1312);ctx.textAlign="left";
+ ctx.fillStyle="#f04438";ctx.fillRect(64,1270,952,2);ctx.fillStyle="#fff8e9";ctx.font="bold 20px Arial";ctx.fillText("E VOCÊ? QUAL É O SEU ALTER EGO?",64,1312);
+ ctx.fillStyle="#ffe14a";ctx.font="bold 17px Arial";ctx.textAlign="right";ctx.fillText("WHO-ARE-YOU.CA-MOTA27-09.WORKERS.DEV",1016,1312);ctx.textAlign="left";
  return canvas;
 }
 async function makeShareCard(){
