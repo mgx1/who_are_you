@@ -203,7 +203,10 @@
       "firstAppearance": "The Amazing Spider-Man #15 (1964)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/kraven-the-hunter-sergei-kravinoff",
+        "https://www.comics.org/character/9354/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -219,11 +222,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/kraven-the-hunter-sergei-kravinoff",
+            "description": "Official or specialist identity/editorial source"
+          },
+          {
+            "url": "https://www.comics.org/character/9354/",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel/GCD material identifies Sergei Kravinoff and points to Kraven's Last Hunt as a defining story. The story's central choice to stage his apparent victory over Spider-Man and then take his own life is a concrete, extreme narrative decision, but not a simple measure of courage or control.",
+        "openQuestions": "Review Kraven's Last Hunt in full and distinguish Sergei from Alyosha/other successors and the Sony film.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -378,7 +390,9 @@
       "firstAppearance": "Alpha Flight Vol. 1 #33 (1985)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/lady-deathstrike-yuriko-oyama"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -394,11 +408,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/lady-deathstrike-yuriko-oyama",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official character material identifies Yuriko Oyama's fixation on restoring her father's honor and her pursuit of Wolverine. This supplies a motive and revenge arc as candidates, but must be checked against the stories and separated from film adaptations.",
+        "openQuestions": "Review Alpha Flight and X-Men stories; distinguish Yuriko's personal agency from conditioning and the Reavers' influence.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -414,7 +433,9 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/leader-samuel-sterns"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -430,11 +451,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/leader-samuel-sterns",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official profile identifies Samuel Sterns as the Leader and frames his intellect as a source of schemes against the Hulk. This is role-focused and cannot establish all eight dimensions.",
+        "openQuestions": "Review Tales to Astonish and Hulk stories for actual plans, setbacks, relationships, and motives; do not equate intelligence with strategy.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -450,7 +476,9 @@
       "firstAppearance": "Uncanny X-Men #179",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/leech"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -466,11 +494,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/leech",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official X-Men material identifies Leech as a Morlock child whose power can nullify mutant abilities. The role of a vulnerable child and his affiliations are not personality evidence; stories involving his care for other Morlocks are needed.",
+        "openQuestions": "Review Morlock and Power Pack/X-Men stories involving Leech's choices; avoid inferring empathy from age or victim status.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -529,7 +562,10 @@
       "firstAppearance": "Teenage Mutant Ninja Turtles #1",
       "continuityStatus": "needs-delimitation",
       "identityNote": "TMNT characters have multiple publisher/adaptation continuities; use IDW comics only unless decided otherwise.",
-      "sources": [],
+      "sources": [
+        "https://www.youtube.com/watch?v=GYgCMy6Uzhs",
+        "https://www.youtube.com/watch?v=pDWoWFCLwAk"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -545,11 +581,20 @@
       },
       "continuity": "IDW Publishing comics; keep separate from other TMNT continuities.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=GYgCMy6Uzhs",
+            "description": "Official or specialist identity/editorial source"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pDWoWFCLwAk",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Nickelodeon's official TMNT channel describes Leonardo in the 2012 animated continuity as an older brother and leader who supports his brothers through conflict. This is adaptation-specific L2 framing, not evidence for IDW comics.",
+        "openQuestions": "Catalog publisher says IDW; obtain IDW issue-level evidence or decide to use the 2012 show as a separate version. Do not blend versions.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -565,7 +610,10 @@
       "firstAppearance": "Teen Titans/Legion Special #1",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.comics.org/character/304/",
+        "https://www.cosmicteams.com/legion/profiles/LightningLass.html"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -581,11 +629,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/304/",
+            "description": "Official or specialist identity/editorial source"
+          },
+          {
+            "url": "https://www.cosmicteams.com/legion/profiles/LightningLass.html",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "The Rebirth-era Legion summary describes Ayla and Garth defending non-native Winathians from relocation by the Science Police; Ayla is described as the more forceful activist and refuses a political invitation. Classic material records her taking Garth's place in the Legion after his apparent death. These are specific leads for justice, independence, and loyalty, but continuities differ.",
+        "openQuestions": "Select classic or Rebirth Legion continuity before scoring; do not blend her multiple codenames/versions.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -601,7 +658,10 @@
       "firstAppearance": "Teen Titans/Legion Special #1",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.comics.org/character/219/",
+        "https://dcuguide.com/Lightning_Lad_%28Garth_Ranzz%29"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -617,11 +677,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.comics.org/character/219/",
+            "description": "Official or specialist identity/editorial source"
+          },
+          {
+            "url": "https://dcuguide.com/Lightning_Lad_%28Garth_Ranzz%29",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "GCD confirms Garth as one of the Legion's founders, but the retrieved material does not yet provide enough specific choices to assess the eight dimensions. Origin and team role alone are not evidence.",
+        "openQuestions": "Review Adventure Comics #247/#267 and Legion stories about his sacrifice, leadership, and relationships; do not infer courage from his powers.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -637,7 +706,9 @@
       "firstAppearance": "Supergirl and the Legion of Super-Heroes #25 (Feb. 2007)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://dcuguide.com/Lightning_Lord_%28Mekt_Ranzz%29"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -653,11 +724,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://dcuguide.com/Lightning_Lord_%28Mekt_Ranzz%29",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Available profile material confirms Mekt Ranzz's identity and Legion of Super-Villains association but offers no reliable narrative account of his motives or decisions.",
+        "openQuestions": "Review stories of the Ranzz siblings and Legion of Super-Villains; separate Mekt's choices from the family's shared origin.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -709,7 +785,9 @@
       "firstAppearance": "Strange Tales #157",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Cosmic/entity character; verify whether the eight human-centered dimensions can be meaningfully applied.",
-      "sources": [],
+      "sources": [
+        "https://marvelsnap.com/character-spotlight-the-living-tribunal/"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -725,11 +803,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://marvelsnap.com/character-spotlight-the-living-tribunal/",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel Snap's official character spotlight describes the Living Tribunal as an impartial arbiter acting for multiversal balance and not guided by personal desires. This makes the human-centered ambition/independence dimensions questionable; it is editorial/game framing rather than a conventional narrative arc.",
+        "openQuestions": "Decide whether the instrument applies to a conceptual cosmic entity. If retained, treat impartiality as a special-case dimension interpretation, not an ordinary human score.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -745,7 +828,9 @@
       "firstAppearance": "Amazing Spider-Man #6",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.marvel.com/characters/lizard-curt-connors"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -761,11 +846,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.marvel.com/characters/lizard-curt-connors",
+            "description": "Official or specialist identity/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official profile describes Curt Connors's attempt to regenerate his lost arm and his struggle with the Lizard transformation. The central issue is agency across two states, not a stable single personality.",
+        "openQuestions": "Separate Connors's deliberate choices from actions under the Lizard transformation; review Amazing Spider-Man and family-centered stories.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1940,5 +2030,5 @@
       }
     }
   ],
-  "mediumPassStatus": "11 of 50 have initial official-source reviews recorded; remaining 39 are queued for source research. All 50 have identity/continuity triage."
+  "mediumPassStatus": "20 of 50 have initial source reviews recorded; remaining 30 are queued. Some reviews are official/editorial, others specialist secondary references, all explicitly continuity-limited."
 }
