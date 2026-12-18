@@ -144,6 +144,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://www.dc.com/characters/atom"
+        ],
+        "note": "A página oficial da DC mistura informações de diferentes versões do Atom e descreve Ray Palmer como cientista e membro da Liga. Isso confirma identidade e contexto, mas inteligência/carreira científica não são evidência de estratégia no sentido psicológico do quiz. Manter null."
       }
     },
     {
@@ -420,6 +428,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "source-scope-restricted",
+        "sources": [
+          "https://cdn.marvel.com/u/prod/marvel/i/pdf/FRPGDMARRPG2024001_fullbook_LR.pdf"
+        ],
+        "note": "O livro oficial de RPG da Marvel descreve Bishop como alguém que cresceu em campo de concentração mutante, juntou-se à X.S.E. e depois aos X-Men para tentar impedir o futuro distópico. Também registra que ele acreditava erroneamente que Hope Summers causaria aquele futuro e tentou matá-la, depois reconhecendo o erro e buscando reparar relações. Material é RPG/licenciamento, não fonte narrativa primária; usar apenas como pista de arcos a verificar em quadrinhos, sem pontuar."
       }
     },
     {
@@ -693,6 +709,12 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [],
+        "note": "Nesta passagem não foi localizada fonte editorial primária com decisões concretas de Samuel Guthrie. Manter todas as dimensões null; não inferir coragem ou lealdade pelo papel de membro dos X-Men."
       }
     },
     {
@@ -710,6 +732,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/2376/captain-americas-of-the-multiverse"
+        ],
+        "note": "A página editorial lista Sentinel of Liberty (2022) e apresenta o escudo como símbolo de esperança, justiça e proteção dos inocentes, mas essa é a simbologia do escudo e a sinopse do arco, não evidência suficiente de padrão psicológico de Steve Rogers. Manter null."
       }
     },
     {
@@ -744,6 +774,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "source-scope-restricted",
+        "sources": [
+          "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_Excalibur_20240807.pdf",
+          "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_Excalibur_20240819.pdf"
+        ],
+        "note": "Os materiais de RPG da Marvel confirmam Brian Braddock como Captain Britain e descrevem liderança da Excalibur e atuação como guardião. Porém, são materiais de RPG e incluem fases/identidades alteradas (Britanic/Captain Avalon). Não converter liderança ou título em estratégia/justiça sem consultar as histórias específicas. Manter null."
       }
     },
     {
@@ -891,6 +930,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "adaptation-excluded",
+        "sources": [
+          "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240520.pdf"
+        ],
+        "note": "A fonte oficial encontrada é explicitamente do RPG X-Men '97. Ela descreve Scott como líder, corajoso e tático, mas é material de adaptação e não deve ser transferido para a continuidade principal dos quadrinhos sem decisão metodológica. Manter null no perfil de quadrinhos."
       }
     },
     {
@@ -965,6 +1012,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "no-score",
+        "sources": [
+          "https://share.marvel.com/comics/discover/2502/zelma-stanton"
+        ],
+        "note": "A lista editorial de Doctor Strange identifica arcos em que Stephen perde o título de Sorcerer Supreme e enfrenta o custo da magia, incluindo dilemas envolvendo pessoas próximas. As sinopses ainda não descrevem escolhas com detalhe suficiente para pontuar controle, empatia ou justiça. Manter null."
       }
     },
     {
@@ -1033,6 +1088,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass4": {
+        "reviewed": true,
+        "decision": "identity-mismatch-excluded",
+        "sources": [
+          "https://share.marvel.com/comics/discover/2091/falcon-joaquin-torres",
+          "https://share.marvel.com/comics/discover/2473/joaquin-torres-falcon"
+        ],
+        "note": "Os resultados editoriais recuperados para Falcon são sobre Joaquín Torres, não Sam Wilson (ID 251). Não transferir essas evidências ao personagem da API. A fonte não valida o perfil psicológico de Sam; manter null e buscar uma fonte específica de Sam Wilson."
       }
     },
     {
