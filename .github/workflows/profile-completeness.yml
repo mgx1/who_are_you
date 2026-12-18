@@ -18,3 +18,4 @@ jobs:
         with:
           node-version: 22
       - run: node --test tests/hero-batch-integration.test.js
+      - run: SIM_RUNS=1000 npm run simulate
