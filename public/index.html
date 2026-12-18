@@ -69,14 +69,14 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
     <section id="home" class="panel hero">
       <div class="kicker">ARQUIVO CLASSIFICADO // MULTIVERSO</div>
       <h1>QUAL É O<br><span>SEU ALTER EGO?</span></h1>
-      <p class="lead">Heróis, vilões, anti-heróis e lendas de universos diferentes. Responda às situações, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
+      <p class="lead">Heróis, protagonistas, aliados e personagens marcantes de universos diferentes. Responda às perguntas, revele seu jeito de pensar e descubra com qual personagem você mais se parece.</p>
       <div class="stamps"><span class="stamp">MARVEL & DC</span><span class="stamp">ANIMES</span><span class="stamp">GAMES + CINEMA</span></div>
       <button class="btn" id="start">INICIAR TESTE →</button>
-      <div class="note" id="catalogStatus">90 perguntas · 40 perguntas especiais marcadas com ★ · aproximadamente 15 a 20 minutos · comparação com perfis narrativos documentados</div>
+      <div class="note" id="catalogStatus">30 perguntas · formatos variados e situações complexas · comparação com personagens de alinhamento bom ou neutro</div>
     </section>
 
     <section id="quiz" class="hidden">
-      <div class="quiz-head"><span id="counter">PERGUNTA 01 / 50</span><span>SEU PERFIL ESTÁ SENDO ANALISADO</span></div>
+      <div class="quiz-head"><span id="counter">PERGUNTA 01 / 30</span><span>SEU PERFIL ESTÁ SENDO ANALISADO</span></div>
       <div class="progress"><div id="progress"></div></div>
       <div class="panel question-card">
         <div class="qnum" id="qnum">DOSSIÊ 01</div>
@@ -101,7 +101,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
   <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A afinidade compara suas respostas com dimensões de personalidade sustentadas por evidências narrativas disponíveis. Não representa probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
 </div>
 <script type="module">
-import { dimensions, questions, originalQuestions, starredQuestions } from "/quiz-data.js";
+import { dimensions, questions, originalQuestions, starredQuestions } from "/quiz-v2.js";
 import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait, selectFairTopN } from "/narrative-matching.js";
 
 let characters=[];
@@ -137,12 +137,15 @@ async function loadCharacterCatalog(){
    const narrativeData=await narrativeResponse.json().catch(()=>({}));
    if(!narrativeResponse.ok||!Array.isArray(narrativeData.profiles))throw new Error("Os perfis narrativos não foram carregados.");
    const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
-   narrativeProfileCount=narrativeData.profiles.length;
-   characters=narrativeData.profiles
-    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))||null));
-   if(characters.length!==narrativeProfileCount||characters.length!==400)throw new Error("O conjunto de dossiês está incompleto: o ranking exige os 400 personagens.");
+   const eligibleProfiles=narrativeData.profiles.filter(profile=>{
+    const alignment=String(catalogById.get(String(profile.apiId))?.biography?.alignment||"").trim().toLowerCase();
+    return alignment==="good"||alignment==="neutral";
+   });
+   narrativeProfileCount=eligibleProfiles.length;
+   characters=eligibleProfiles.map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))));
+   if(characters.length<3)throw new Error("Não há personagens suficientes com alinhamento bom ou neutro e dossiê narrativo.");
    catalogLoaded=true;
-   status.textContent=`${characters.length}/400 personagens participam do ranking · ${narrativeProfileCount} dossiês · evidências ausentes tratadas como desconhecidas`;
+   status.textContent=`${characters.length} personagens elegíveis · alinhamento bom ou neutro · evidências ausentes tratadas como desconhecidas`;
    return true;
   }catch(error){
    characters=[];
@@ -156,7 +159,8 @@ const $=id=>document.getElementById(id);
 function show(id){["home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id));window.scrollTo({top:0,behavior:"smooth"});}
 function renderQuestion(){
  const q=questions[current];$("counter").textContent=`PERGUNTA ${String(current+1).padStart(2,"0")} / ${questions.length}`;
- $("qnum").textContent=q.star?"★ PERGUNTA ESPECIAL":"DOSSIÊ";$("qnum").classList.toggle("starred",Boolean(q.star));$("prompt").textContent=q.q;
+ const typeLabels={complete:"COMPLETE A FRASE", "true-false":"VERDADEIRO OU FALSO", "yes-no-maybe":"SIM, NÃO OU TALVEZ", complex:"SITUAÇÃO COMPLEXA"};
+ $("qnum").textContent=(q.star?"★ ":"")+(typeLabels[q.type]||"PERGUNTA");$("qnum").classList.toggle("starred",Boolean(q.star));$("prompt").textContent=q.q;
  $("progress").style.width=`${current/questions.length*100}%`;
  $("answers").innerHTML="";
  q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{window.clearTimeout(advanceTimer);answers[current]=i;renderQuestion();const answeredAt=current;advanceTimer=window.setTimeout(()=>{if(current!==answeredAt)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();},140);};$("answers").appendChild(b);});
@@ -276,11 +280,11 @@ async function showResult(){
  try{r=calculate();}catch(error){alert(error.message||"Não foi possível calcular o resultado.");return;}
  const c=r.top;
  $("charName").textContent=c.name;$("universe").textContent=c.universe;$("match").textContent=r.pct+"%";
- $("matchContext").textContent=`${r.catalogCount}/400 PERSONAGENS CONSIDERADOS · ${c.coverage}/8 DIMENSÕES`;
+ $("matchContext").textContent=`${r.catalogCount} PERSONAGENS ELEGÍVEIS · ${c.coverage}/8 DIMENSÕES`;
  $("description").textContent=`Perfil narrativo provisório de ${c.name}, limitado à continuidade descrita no dossiê e às dimensões com evidência disponível.`;
  const best=r.shared.slice(0,3);
  const matchExplanation=best.length?`<p>O cálculo comparou somente dimensões com evidência narrativa válida em comum. As aproximações mais próximas foram:</p><div class="trait-tags">${best.map(t=>`<span class="trait-tag">${escapeHtml(t.label)}</span>`).join("")}</div><p>${best.map(t=>`<strong>${escapeHtml(t.label)}:</strong> suas respostas indicaram ${t.value}/100 e o dossiê registra ${t.characterValue}/100.`).join(" ")}</p>`:`<p>Este dossiê ainda não contém dimensões narrativas válidas. Por isso, ele recebe apenas a referência neutra do conjunto nesta rodada; nenhuma característica foi presumida.</p>`;
- $("whyMatch").innerHTML=`${matchExplanation}<p><strong>Cobertura:</strong> ${c.coverage}/8 dimensões. <strong>Confiança média da evidência:</strong> ${Math.round(c.evidenceConfidence*100)}%. <strong>Referência neutra:</strong> ${Math.round(c.neutralBaseline)}%. ${c.coverage<8?"Este dossiê é incompleto: as respostas ★ foram usadas para refinar somente as dimensões documentadas nele.":"Este dossiê completo foi comparado com seu perfil formado pelas 50 perguntas originais."}</p>`;
+ $("whyMatch").innerHTML=`${matchExplanation}<p><strong>Cobertura:</strong> ${c.coverage}/8 dimensões. <strong>Confiança média da evidência:</strong> ${Math.round(c.evidenceConfidence*100)}%. <strong>Referência neutra:</strong> ${Math.round(c.neutralBaseline)}%. ${c.coverage<8?"Este dossiê é incompleto: as perguntas de situação complexa ajudaram a refinar as dimensões avaliadas.":"Este dossiê foi comparado com seu perfil formado pelas 30 perguntas."}</p>`;
  const strongest=r.userTraits.slice(0,3);
  $("answerReading").innerHTML=`<p>O resultado sugere pontos de aproximação entre seu jeito de responder e o perfil narrativo de <strong>${escapeHtml(c.name)}</strong>. Não significa que vocês sejam iguais: é uma leitura de tendências, não um diagnóstico.</p>`+strongest.map(t=>{const item=r.shared.find(x=>x.key===t.key);return `<p><strong>${escapeHtml(t.label[0].toUpperCase()+t.label.slice(1))} (${t.value}/100):</strong> ${escapeHtml(t.meaning)}${item?` No personagem, essa dimensão aparece como ${item.characterValue}/100.`:""}</p>`;}).join("");
  const evidenceHtml=r.shared.length?r.shared.slice(0,3).map(item=>`<p><strong>${escapeHtml(item.label)}:</strong> ${escapeHtml(item.rationale)} <small>Confiança da evidência: ${escapeHtml(item.confidence)}.</small></p>`).join(""):"<p>O dossiê ainda não tem evidências suficientes para uma comparação detalhada. Nenhuma característica foi presumida.</p>";
