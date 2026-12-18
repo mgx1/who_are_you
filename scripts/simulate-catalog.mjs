@@ -145,7 +145,7 @@ function runScenario(mode, scenarioSeed) {
       partialUserTraits: partialTraits,
       partialUserTraitsByProfile
     });
-    if (ranking.length !== 400) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/400`);
+    if (ranking.length !== 102) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/102`);
     const winner = ranking[0];
     wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
     const fairTopTen = selectFairTopN(ranking, { topN: 10, relevanceSlots: 4, random });
@@ -202,10 +202,10 @@ for (const [mode, seed] of scenarios) {
   const label = mode === "random" ? "ALEATÓRIO" : mode === "human-trend" ? "TENDÊNCIA HUMANA" : "PERFIL COERENTE";
   console.log(`\n=== ${label} ===`);
   const distinctWinners = result.sorted.filter(([, count]) => count > 0).length;
-  console.log(`Personagens distintos vencedores: ${distinctWinners}/400`);
-  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/400`);
+  console.log(`Personagens distintos vencedores: ${distinctWinners}/102`);
+  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/102`);
   console.log(`Menor frequência observada no top 10: ${result.minimumTopTenRate.toFixed(2)}%`);
-  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/400`);
+  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/102`);
   console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(102,4,6)*100).toFixed(3)}%`);
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
