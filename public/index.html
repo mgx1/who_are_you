@@ -199,7 +199,7 @@ function calculate(){
  if(ranked.length!==characters.length)throw new Error("O ranking não incluiu todos os personagens do catálogo.");
  const top=ranked[0],pct=Math.round(top.score);
  const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:standard.traits[d],meaning:traitMeaning[d][standard.traits[d]>=60?"high":"low"],evidence:standard.evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
- const shared=top.shared.map(item=>({...item,label:traitLabels[item.key],meaning:traitMeaning[item.key][standard.traits[item.key]>=60?"high":"low"]}));
+ const shared=top.shared.map(item=>({...item,label:traitLabels[item.key],meaning:traitMeaning[item.key][item.value>=60?"high":"low"]}));
  lastResult={top,ranked,scores:standard.zScores,traits:standard.traits,partialTraits:targeted,pct,catalogCount:characters.length,profileCount:narrativeProfileCount,userTraits,shared,evidence:standard.evidence};
  return lastResult;
 }
