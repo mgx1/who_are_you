@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "1.0",
+  "researchBatch": "evidence-expansion-007",
+  "baseBranch": "research/hybrid-profile-continuous-013",
+  "scope": "First 50 previously unreviewed placeholder profiles in catalog-order review queue; selection excludes IDs already handled in evidence-expansion-003 through 006.",
+  "selection": [
+    {
+      "apiId": "393",
+      "name": "Kool-Aid Man"
+    },
+    {
+      "apiId": "409",
+      "name": "Living Brain"
+    },
+    {
+      "apiId": "410",
+      "name": "Living Tribunal"
+    },
+    {
+      "apiId": "426",
+      "name": "Man of Miracles"
+    },
+    {
+      "apiId": "493",
+      "name": "Nina Theroux"
+    },
+    {
+      "apiId": "503",
+      "name": "One-Above-All"
+    },
+    {
+      "apiId": "509",
+      "name": "Parademon"
+    },
+    {
+      "apiId": "526",
+      "name": "Predator"
+    },
+    {
+      "apiId": "533",
+      "name": "Q"
+    },
+    {
+      "apiId": "537",
+      "name": "Quill"
+    },
+    {
+      "apiId": "539",
+      "name": "Rachel Pirzad"
+    },
+    {
+      "apiId": "580",
+      "name": "Scorpia"
+    },
+    {
+      "apiId": "613",
+      "name": "Spectre"
+    },
+    {
+      "apiId": "631",
+      "name": "Stardust"
+    },
+    {
+      "apiId": "639",
+      "name": "Stormtrooper"
+    },
+    {
+      "apiId": "646",
+      "name": "Swarm"
+    },
+    {
+      "apiId": "652",
+      "name": "T-X"
+    },
+    {
+      "apiId": "681",
+      "name": "Utgard-Loki"
+    },
+    {
+      "apiId": "702",
+      "name": "Walrus"
+    },
+    {
+      "apiId": "709",
+      "name": "Watcher"
+    },
+    {
+      "apiId": "711",
+      "name": "White Canary"
+    },
+    {
+      "apiId": "2",
+      "name": "Abe Sapien"
+    },
+    {
+      "apiId": "3",
+      "name": "Abin Sur"
+    },
+    {
+      "apiId": "8",
+      "name": "Adam Strange"
+    },
+    {
+      "apiId": "28",
+      "name": "Animal Man"
+    },
+    {
+      "apiId": "40",
+      "name": "Archangel"
+    },
+    {
+      "apiId": "69",
+      "name": "Batman (Terry McGinnis)"
+    },
+    {
+      "apiId": "71",
+      "name": "Batman II (Dick Grayson)"
+    },
+    {
+      "apiId": "75",
+      "name": "Beast"
+    },
+    {
+      "apiId": "87",
+      "name": "Bionic Woman"
+    },
+    {
+      "apiId": "88",
+      "name": "Bird-Brain"
+    },
+    {
+      "apiId": "93",
+      "name": "Bizarro"
+    },
+    {
+      "apiId": "96",
+      "name": "Black Bolt"
+    },
+    {
+      "apiId": "97",
+      "name": "Black Canary (Laurel Lance)"
+    },
+    {
+      "apiId": "100",
+      "name": "Black Flash"
+    },
+    {
+      "apiId": "102",
+      "name": "Black Knight III"
+    },
+    {
+      "apiId": "104",
+      "name": "Black Mamba"
+    },
+    {
+      "apiId": "109",
+      "name": "Blackout"
+    },
+    {
+      "apiId": "110",
+      "name": "Blackwing"
+    },
+    {
+      "apiId": "111",
+      "name": "Blackwulf"
+    },
+    {
+      "apiId": "112",
+      "name": "Blade"
+    },
+    {
+      "apiId": "114",
+      "name": "Bling!"
+    },
+    {
+      "apiId": "118",
+      "name": "Blizzard II"
+    },
+    {
+      "apiId": "119",
+      "name": "Blob"
+    },
+    {
+      "apiId": "120",
+      "name": "Bloodaxe"
+    },
+    {
+      "apiId": "121",
+      "name": "Bloodhawk"
+    },
+    {
+      "apiId": "127",
+      "name": "Boba Fett"
+    },
+    {
+      "apiId": "130",
+      "name": "Boom-Boom"
+    },
+    {
+      "apiId": "135",
+      "name": "Box IV"
+    },
+    {
+      "apiId": "137",
+      "name": "Brainiac 5"
+    }
+  ],
+  "reviewedProfiles": [
+    {
+      "apiId": "8",
+      "name": "Adam Strange",
+      "result": "score_added",
+      "addedTrait": {
+        "coragem": 78
+      },
+      "knownDimensions": 1,
+      "rankingEligibleV2": false,
+      "confidence": "low",
+      "evidenceLevel": "L2",
+      "continuity": "DC Comics; recorte de Strange Adventures (Tom King/Evan Shaner), sem extrapolar automaticamente para adaptações.",
+      "rationale": "A sinopse oficial de Strange Adventures descreve Adam como um herói conhecido por bravura e honra e, no mesmo arco, mostra decisões de guerra que produzem consequências posteriores para sua família. A caracterização editorial explícita sustenta coragem em nível provisório; não autoriza inferir estratégia, empatia ou justiça.",
+      "evidence": {
+        "claim": "A sinopse oficial de Strange Adventures descreve Adam como um herói conhecido por bravura e honra e, no mesmo arco, mostra decisões de guerra que produzem consequências posteriores para sua família. A caracterização editorial explícita sustenta coragem em nível provisório; não autoriza inferir estratégia, empatia ou justiça.",
+        "source": "https://www.dc.com/graphic-novels/strange-adventures",
+        "type": "sinopse editorial oficial DC para Strange Adventures #1–12"
+      }
+    },
+    {
+      "apiId": "28",
+      "name": "Animal Man",
+      "result": "score_added",
+      "addedTrait": {
+        "empatia": 78
+      },
+      "knownDimensions": 1,
+      "rankingEligibleV2": false,
+      "confidence": "low",
+      "evidenceLevel": "L2",
+      "continuity": "DC Comics; recorte inicial de Animal Man coletado em Book One.",
+      "rationale": "A DC descreve Buddy Baker como marido cuidadoso, pai dedicado e ativista pelos direitos dos animais; o arco também o coloca diante de atos desumanos durante uma investigação. A caracterização editorial sustenta consideração pelos outros seres e vínculos, embora não prove comportamento uniforme em todas as situações.",
+      "evidence": {
+        "claim": "A DC descreve Buddy Baker como marido cuidadoso, pai dedicado e ativista pelos direitos dos animais; o arco também o coloca diante de atos desumanos durante uma investigação. A caracterização editorial sustenta consideração pelos outros seres e vínculos, embora não prove comportamento uniforme em todas as situações.",
+        "source": "https://www.dc.com/graphic-novels/animal-man-by-grant-morrison-book-one",
+        "type": "sinopse editorial oficial DC para Animal Man #1–13 e Secret Origins #39"
+      }
+    },
+    {
+      "apiId": "71",
+      "name": "Batman II (Dick Grayson)",
+      "result": "score_added",
+      "addedTrait": {
+        "independencia": 82
+      },
+      "knownDimensions": 1,
+      "rankingEligibleV2": false,
+      "confidence": "low",
+      "evidenceLevel": "L2",
+      "continuity": "DC Comics; Dick Grayson na trajetória Robin → Nightwing, aplicada ao registro Batman II apenas por identidade civil confirmada.",
+      "rationale": "A DC relata que Dick Grayson deixa de aceitar o papel subordinado de parceiro, constrói uma identidade própria como Nightwing e procura não reproduzir o estilo sombrio, controlador e solitário de Bruce. Isso é evidência explícita de autonomia de julgamento e identidade; não deve ser generalizada a todas as encarnações de Dick sem recorte.",
+      "evidence": {
+        "claim": "A DC relata que Dick Grayson deixa de aceitar o papel subordinado de parceiro, constrói uma identidade própria como Nightwing e procura não reproduzir o estilo sombrio, controlador e solitário de Bruce. Isso é evidência explícita de autonomia de julgamento e identidade; não deve ser generalizada a todas as encarnações de Dick sem recorte.",
+        "source": "https://www.dc.com/characters/nightwing",
+        "type": "perfil oficial DC de Nightwing/Dick Grayson"
+      }
+    }
+  ],
+  "recheckedWithoutNewScores": [
+    {
+      "apiId": "393",
+      "name": "Kool-Aid Man",
+      "result": "not_comparable",
+      "reason": "Mascote publicitário: as referências reunidas tratam da história da campanha e do personagem como marca, não de decisões em uma narrativa contínua. O instrumento ainda não tem regra de inclusão para mascotes.",
+      "sources": [
+        "https://www.dictionary.com/culture/fictional-characters/kool-aid-man",
+        "https://advertisingweek.com/aw360/news/the-history-of-kool-aid-man/"
+      ]
+    },
+    {
+      "apiId": "409",
+      "name": "Living Brain",
+      "result": "source_gap",
+      "reason": "A referência anterior era enciclopédica secundária. Não foi localizada uma fonte oficial com ações individuais suficientes; a representação como robô também pede critério específico para dimensões humanas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Living_Brain"
+      ]
+    },
+    {
+      "apiId": "410",
+      "name": "Living Tribunal",
+      "result": "not_comparable",
+      "reason": "A referência existente é um spotlight de Marvel Snap, não uma análise narrativa primária dos quadrinhos. Entidade cósmica/arbitral: não extrapolar o rótulo de juiz para justiça, empatia ou controle.",
+      "sources": [
+        "https://marvelsnap.com/character-spotlight-the-living-tribunal/"
+      ]
+    },
+    {
+      "apiId": "426",
+      "name": "Man of Miracles",
+      "result": "source_gap",
+      "reason": "As referências existentes são secundárias/fandom. Man of Miracles é uma entidade metafísica de Spawn, com mudanças de enquadramento e agência; não há base editorial primária suficiente nesta rodada.",
+      "sources": [
+        "https://www.guiadosquadrinhos.com/personagem/senhor-dos-milagres/50113",
+        "https://spawnbrasil.com.br/lista-das-principais-mulheres-em-spawn/"
+      ]
+    },
+    {
+      "apiId": "493",
+      "name": "Nina Theroux",
+      "result": "identity_hold",
+      "reason": "A própria entrada do catálogo não fornece primeira aparição nem identidade civil verificável. Não foi encontrada fonte oficial que confirme Nina Theroux como personagem com agência narrativa individual.",
+      "sources": []
+    },
+    {
+      "apiId": "503",
+      "name": "One-Above-All",
+      "result": "not_comparable",
+      "reason": "Entidade metafísica suprema. A escala e a função cosmológica não tornam as dimensões humanas comparáveis; preservar placeholders.",
+      "sources": []
+    },
+    {
+      "apiId": "509",
+      "name": "Parademon",
+      "result": "not_comparable",
+      "reason": "Parademon é uma categoria de soldados de Apokolips, não um indivíduo narrativo estável. Lealdade de tropa ou obediência imposta não seriam traços pessoais.",
+      "sources": []
+    },
+    {
+      "apiId": "526",
+      "name": "Predator",
+      "result": "continuity_hold",
+      "reason": "A fonte oficial resume o caçador do filme Predator (1987), mas o registro Yautja representa uma espécie/categoria e não identifica um indivíduo específico. Não generalizar um comportamento de um caçador para toda a espécie.",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/predator"
+      ]
+    },
+    {
+      "apiId": "533",
+      "name": "Q",
+      "result": "continuity_hold",
+      "reason": "As fontes oficiais de Star Trek descrevem Q como trickster, juiz/testador da humanidade e, em alguns arcos, mentor/advogado de seu potencial. Essa variação entre episódios não sustenta uma nota estável sem fixar recorte e episódios.",
+      "sources": [
+        "https://www.startrek.com/news/everyone-loves-q-but-which-one",
+        "https://www.startrek.com/news/one-trek-mind-q-the-trickster",
+        "https://www.startrek.com/news/intergalactic-makers-of-mischief",
+        "https://www.startrek.com/news/the-trial-never-ends-qs-approach-to-advocacy"
+      ]
+    },
+    {
+      "apiId": "537",
+      "name": "Quill",
+      "result": "source_gap",
+      "reason": "Maxwell Jordan é uma figura secundária de New X-Men: Academy X. Não foi encontrada nesta rodada uma fonte editorial oficial com decisões/motivações suficientes para uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "539",
+      "name": "Rachel Pirzad",
+      "result": "identity_hold",
+      "reason": "Não foi encontrada fonte oficial para confirmar identidade, série ou arco de Rachel Pirzad. O catálogo não informa primeira aparição.",
+      "sources": []
+    },
+    {
+      "apiId": "580",
+      "name": "Scorpia",
+      "result": "source_gap",
+      "reason": "Elaine Coll é personagem pouco documentada; a busca não localizou fonte oficial acessível com decisões individuais ou motivações suficientes. Não usar o alinhamento do catálogo.",
+      "sources": []
+    },
+    {
+      "apiId": "613",
+      "name": "Spectre",
+      "result": "not_comparable",
+      "reason": "O registro usa Aztar, mas o Spectre é ligado a diferentes hospedeiros humanos. A agência combina mandato sobrenatural e personalidade do hospedeiro; não pontuar sem separar entidade e hospedeiro.",
+      "sources": []
+    },
+    {
+      "apiId": "631",
+      "name": "Stardust",
+      "result": "source_gap",
+      "reason": "O nome Stardust abrange um arauto cósmico, mas não foi localizada fonte oficial específica com escolhas e vínculos individualizados para este registro.",
+      "sources": []
+    },
+    {
+      "apiId": "639",
+      "name": "Stormtrooper",
+      "result": "not_comparable",
+      "reason": "A fonte oficial descreve stormtroopers como força militar imperial coletiva. Categoria de tropa, não indivíduo; lealdade institucional não equivale a lealdade pessoal.",
+      "sources": [
+        "https://www.starwars.com/databank/stormtroopers"
+      ]
+    },
+    {
+      "apiId": "646",
+      "name": "Swarm",
+      "result": "not_comparable",
+      "reason": "Fritz von Meyer funde-se a um enxame de abelhas; a agência e a cognição são coletivas/não humanas. Sem critério para pontuação comparável.",
+      "sources": []
+    },
+    {
+      "apiId": "652",
+      "name": "T-X",
+      "result": "continuity_hold",
+      "reason": "T-X designa uma unidade Terminator programada para uma missão. Estratégia de execução e obediência a programa não devem ser convertidas automaticamente em personalidade humana.",
+      "sources": []
+    },
+    {
+      "apiId": "681",
+      "name": "Utgard-Loki",
+      "result": "identity_hold",
+      "reason": "A identidade da entrada é insuficientemente delimitada; o nome pode gerar confusão com figuras mitológicas/versões diversas. Falta fonte editorial que fixe encarnação e decisões.",
+      "sources": []
+    },
+    {
+      "apiId": "702",
+      "name": "Walrus",
+      "result": "source_gap",
+      "reason": "Hubert Carpent/Walrus é uma figura secundária; não foi localizada sinopse oficial suficiente para sustentar dimensão psicológica específica.",
+      "sources": []
+    },
+    {
+      "apiId": "709",
+      "name": "Watcher",
+      "result": "not_comparable",
+      "reason": "Uatu é um Watcher cósmico sujeito a um juramento de não interferência e a diferentes exceções narrativas. A função cósmica, por si só, não demonstra controle, empatia ou justiça pessoais.",
+      "sources": []
+    },
+    {
+      "apiId": "711",
+      "name": "White Canary",
+      "result": "continuity_hold",
+      "reason": "A fonte oficial consultada identifica Sara Lance da TV (Legends of Tomorrow/Arrow). O catálogo aponta primeira aparição em Birds of Prey #1, ligada a outra personagem/continuidade chamada White Canary. Não transferir notas entre elas.",
+      "sources": [
+        "https://www.dc.com/blog/2021/06/29/dctv-pride-profile-white-canary"
+      ]
+    },
+    {
+      "apiId": "2",
+      "name": "Abe Sapien",
+      "result": "source_gap",
+      "reason": "Abe Sapien é personagem de Dark Horse/Hellboy, mas a busca desta rodada não obteve fonte narrativa oficial suficientemente detalhada para pontuar decisões específicas.",
+      "sources": []
+    },
+    {
+      "apiId": "3",
+      "name": "Abin Sur",
+      "result": "no_change",
+      "reason": "A página oficial da DC relata que Abin Sur, ao morrer, confiou o anel e o dever do setor espacial a Hal Jordan. É uma ação concreta, mas isolada; não justifica uma nota confiável em lealdade, empatia ou justiça.",
+      "sources": [
+        "https://www.dc.com/characters/green-lantern"
+      ]
+    },
+    {
+      "apiId": "40",
+      "name": "Archangel",
+      "result": "continuity_hold",
+      "reason": "Warren Worthington/Angel tem arcos e identidades muito diferentes (Angel, Archangel, Death, War). Sem delimitar fase, transferir traços entre essas encarnações seria arriscado.",
+      "sources": []
+    },
+    {
+      "apiId": "69",
+      "name": "Batman (Terry McGinnis)",
+      "result": "no_change",
+      "reason": "As sinopses oficiais de Batman Beyond confirmam Terry como o Batman do futuro e sua atuação em defesa de Neo-Gotham, mas isso descreve função e premissa, não decisões psicológicas suficientes para pontuar uma dimensão.",
+      "sources": [
+        "https://www.dc.com/comics/batman-beyond-2010/batman-beyond-1",
+        "https://www.dcuniverseinfinite.com/comics/series/-/136b0b6a-0857-40c4-a8df-6518cd1a4c74/details"
+      ]
+    },
+    {
+      "apiId": "75",
+      "name": "Beast",
+      "result": "no_change",
+      "reason": "O material oficial Marvel consultado resume a história de Hank McCoy nos X-Men e sua atuação como cientista; a função na equipe e o conhecimento científico não são proxies de empatia, estratégia ou lealdade.",
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf",
+        "https://www.youtube.com/watch?v=LLUYSjzjQYg"
+      ]
+    },
+    {
+      "apiId": "87",
+      "name": "Bionic Woman",
+      "result": "continuity_hold",
+      "reason": "Jamie Sommers existe em diferentes versões televisivas e cronologias. Não foi fixada a adaptação/continuidade do registro, nem localizada evidência oficial narrativa específica para atribuir uma dimensão.",
+      "sources": []
+    },
+    {
+      "apiId": "88",
+      "name": "Bird-Brain",
+      "result": "source_gap",
+      "reason": "Bird-Brain é personagem de arco específico dos New Mutants; não foi localizada fonte oficial acessível com decisões ou motivações individualizadas nesta rodada.",
+      "sources": []
+    },
+    {
+      "apiId": "93",
+      "name": "Bizarro",
+      "result": "continuity_hold",
+      "reason": "A DC descreve várias versões de Bizarro, algumas equivocadas, outras malignas e outras heroicas. A página também menciona falta de autocontrole, mas não é seguro pontuar sem fixar a versão/continuidade do registro.",
+      "sources": [
+        "https://www.dc.com/characters/bizarro"
+      ]
+    },
+    {
+      "apiId": "96",
+      "name": "Black Bolt",
+      "result": "source_gap",
+      "reason": "Não foi localizada nesta rodada fonte editorial específica sobre decisões de Black Bolt. Poderes ligados à voz e posição régia não são evidência psicológica.",
+      "sources": []
+    },
+    {
+      "apiId": "97",
+      "name": "Black Canary (Laurel Lance)",
+      "result": "continuity_hold",
+      "reason": "A fonte da DC encontrada descreve Laurel Lance na série Arrow e sua motivação por justiça. É evidência específica da adaptação televisiva, não deve ser transferida automaticamente para a versão de quadrinhos indicada pela entrada.",
+      "sources": [
+        "https://www.dc.com/blog/2014/11/12/first-look-arrows-new-black-canary"
+      ]
+    },
+    {
+      "apiId": "100",
+      "name": "Black Flash",
+      "result": "not_comparable",
+      "reason": "Black Flash é apresentado em diferentes histórias como manifestação/entidade associada à morte ou à Força de Aceleração; os aliases do catálogo incluem outras identidades. Não há indivíduo estável para um perfil único.",
+      "sources": []
+    },
+    {
+      "apiId": "102",
+      "name": "Black Knight III",
+      "result": "no_change",
+      "reason": "A sinopse oficial Marvel de Curse of the Ebony Blade relata que a maldição ameaça dominar Dane e que ele ganha senso renovado de propósito. Isso demonstra conflito, mas não descreve suficientemente como ele regula impulsos para pontuar controle.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/1432/black-knight"
+      ]
+    },
+    {
+      "apiId": "104",
+      "name": "Black Mamba",
+      "result": "source_gap",
+      "reason": "Tanya Sealy/Black Mamba não teve fonte narrativa oficial acessível localizada nesta rodada. Não usar perfil moral do catálogo como substituto.",
+      "sources": []
+    },
+    {
+      "apiId": "109",
+      "name": "Blackout",
+      "result": "identity_hold",
+      "reason": "A entrada Blackout não informa identidade civil e pode confluir personagens homônimos do universo Marvel. Sem delimitação de encarnação, não pontuar.",
+      "sources": []
+    },
+    {
+      "apiId": "110",
+      "name": "Blackwing",
+      "result": "source_gap",
+      "reason": "Joseph Manfredi/Blackwing não teve fonte editorial acessível com ações psicológicas individuais. A associação com crime ou profissão não serve de proxy.",
+      "sources": []
+    },
+    {
+      "apiId": "111",
+      "name": "Blackwulf",
+      "result": "source_gap",
+      "reason": "Lucian/Blackwulf tem material narrativo escasso e não foi encontrada sinopse oficial específica que sustente uma dimensão nesta revisão.",
+      "sources": []
+    },
+    {
+      "apiId": "112",
+      "name": "Blade",
+      "result": "no_change",
+      "reason": "O material promocional oficial consultado para Blade descreve origem e função de caçador de vampiros, mas não traz decisão narrativa concreta suficiente para adicionar uma nota sem confundir habilidades, missão e personalidade.",
+      "sources": [
+        "https://www.youtube.com/watch?v=SJwI30KsqK8"
+      ]
+    },
+    {
+      "apiId": "114",
+      "name": "Bling!",
+      "result": "source_gap",
+      "reason": "Roxanne Washington/Bling! não teve fonte oficial com decisões, vínculos ou motivações verificáveis localizada nesta rodada.",
+      "sources": []
+    },
+    {
+      "apiId": "118",
+      "name": "Blizzard II",
+      "result": "source_gap",
+      "reason": "Donald Gill/Blizzard II não teve nesta rodada fonte editorial oficial suficiente para distinguir suas motivações pessoais de sua função como antagonista.",
+      "sources": []
+    },
+    {
+      "apiId": "119",
+      "name": "Blob",
+      "result": "source_gap",
+      "reason": "Frederick Dukes/Blob tem várias fases e mudanças de alinhamento; não foi localizada fonte oficial específica suficiente para selecionar uma fase e pontuar dimensões.",
+      "sources": []
+    },
+    {
+      "apiId": "120",
+      "name": "Bloodaxe",
+      "result": "continuity_hold",
+      "reason": "Jackie Lukus/Bloodaxe está ligado à arma/maldição Bloodaxe e a mudanças de hospedeiro. A agência da personagem e a influência da arma precisam ser separadas antes de qualquer pontuação.",
+      "sources": []
+    },
+    {
+      "apiId": "121",
+      "name": "Bloodhawk",
+      "result": "continuity_hold",
+      "reason": "Lemuel Krug/Bloodhawk pertence ao contexto futurista de X-Men 2099. Não foi encontrada fonte oficial acessível suficiente para avaliar seus motivos e vínculos sem ampliar indevidamente a continuidade.",
+      "sources": []
+    },
+    {
+      "apiId": "127",
+      "name": "Boba Fett",
+      "result": "no_change",
+      "reason": "O Databank de StarWars.com resume a trajetória de Boba Fett, os contratos com o Império e o submundo e sua retomada da armadura e do trono de Jabba. A sinopse não demonstra, por si só, traços dimensionais estáveis para pontuar.",
+      "sources": [
+        "https://www.starwars.com/databank/boba-fett"
+      ]
+    },
+    {
+      "apiId": "130",
+      "name": "Boom-Boom",
+      "result": "source_gap",
+      "reason": "Tabitha Smith/Boom-Boom tem múltiplas fases e nomes; a fonte secundária encontrada contém dados biográficos, não decisões narrativas verificáveis. Não atribuir impulsividade ou coragem a partir do codinome/poder.",
+      "sources": []
+    },
+    {
+      "apiId": "135",
+      "name": "Box IV",
+      "result": "source_gap",
+      "reason": "Madison Jeffries/Box IV: a referência secundária encontrada enfatiza poderes, formação e funções mecânicas/militares, que não podem servir como proxies de estratégia, controle ou independência.",
+      "sources": []
+    },
+    {
+      "apiId": "137",
+      "name": "Brainiac 5",
+      "result": "continuity_hold",
+      "reason": "Brainiac 5/Querl Dox não deve herdar a caracterização de Brainiac (Vril Dox). A página oficial consultada é de Brainiac, personagem distinto; sem fonte própria de Brainiac 5, nenhuma dimensão foi adicionada.",
+      "sources": []
+    }
+  ],
+  "totals": {
+    "reviewedInThisBatch": 50,
+    "newDimensions": 3,
+    "profilesWithNewScores": 3,
+    "noNewScores": 47,
+    "placeholderQueueUnreviewedAfterBatch": 99
+  },
+  "methodNote": "Only source-backed, dimension-specific narrative signals were allowed. No inference from powerstats, alignment, occupation, powers, name, reputation, or group role. New scores are low-confidence L2 editorial interpretations and remain research-only. All 47 no-score outcomes preserve the prior placeholder values in base files; no continuous batch JSON was rewritten in this review docket."
+}
