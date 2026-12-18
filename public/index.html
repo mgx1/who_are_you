@@ -204,7 +204,13 @@ async function enrichResultFromApi(characterName, apiId){
 }
 
 function escapeHtml(value){
- return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[ch]));
+ return String(value??"").replace(/[&<>"']/g,ch=>{
+  if(ch==="&")return "&amp;";
+  if(ch==="<")return "&lt;";
+  if(ch===">")return "&gt;";
+  if(ch.charCodeAt(0)===34)return "&quot;";
+  return "&#39;";
+ });
 }
 function showResult(){
  let r;
