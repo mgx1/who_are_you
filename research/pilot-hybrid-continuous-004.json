@@ -60,6 +60,21 @@
         "narrativeEvidence": "Marvel's official list frames Hela as ruler of Hel/Niffleheim and includes stories in which her control of Hel is challenged or her actions threaten Asgard. This establishes conflicts around sovereignty, death, and power, but the summaries alone do not demonstrate her internal motivations or emotional regulation.",
         "openQuestions": "Need issue-level narrative evidence for decisions, loyalty, empathy, and self-control. Do not convert villain label or rulership into ambition/justice scores.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "Marvel's official Hela reading list describes her as ruler of Hel and Niffleheim and identifies stories in which her control is contested, including New Mutants (2009) #29 and Thor (2007) #611.",
+            "level": "L2",
+            "dimensions": [
+              "ambicao",
+              "controle"
+            ],
+            "caution": "Role and territorial control are not themselves proof of psychological ambition or emotional control."
+          }
+        ],
+        "decision": "No score. Need issue-level examination of Hela's decisions, especially her response to losing control of Hel and her bargains with Thor/Loki."
       }
     },
     {
@@ -113,6 +128,39 @@
         "narrativeEvidence": "Dark Horse's chronology records Hellboy rescuing Alice Monaghan, intervening to stop the B.P.R.D. from testing on Abe Sapien, confronting his foretold apocalyptic role, and ultimately choosing to fight Nimue. The publisher's synopsis of Hellboy in Hell highlights a consequential choice about his origins and role. These are concrete leads for compassion, independent judgment, and resistance to imposed destiny, but individual issues must be examined before scoring.",
         "openQuestions": "Distinguish one-off rescue actions from stable traits; investigate his refusal/acceptance of destiny and relationships across the comic chronology.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "Dark Horse's official timeline records Hellboy rescuing Alice Monaghan from fairies in 1959.",
+            "level": "L1",
+            "dimensions": [
+              "coragem",
+              "empatia"
+            ],
+            "caution": "A single rescue is evidence of an action, not yet a stable high score."
+          },
+          {
+            "claim": "Dark Horse's official timeline says Hellboy persuaded the B.P.R.D. to stop testing on the recently discovered Abe Sapien, leading to Abe joining the Bureau.",
+            "level": "L1",
+            "dimensions": [
+              "empatia",
+              "justica",
+              "independencia"
+            ],
+            "caution": "The choice appears to defend Abe from instrumental treatment; the full scene is needed to separate empathy from opposition to unethical procedure."
+          },
+          {
+            "claim": "Dark Horse's timeline records Hellboy defeating Nimue in The Storm and the Fury, dying in the battle and descending to Hell.",
+            "level": "L1",
+            "dimensions": [
+              "coragem"
+            ],
+            "caution": "The synopsis establishes the outcome but not all motives or alternatives considered."
+          }
+        ],
+        "decision": "Evidence is now strong enough to justify deeper issue-level reading, but no numeric score until the cited scenes and surrounding context are reviewed."
       }
     },
     {
@@ -153,6 +201,21 @@
         "narrativeEvidence": "Marvel's official feature describes Patsy moving from a star-struck teenager who dreams of becoming a superhero to a hero in her own right, and says she demonstrates her mettle on the teams she joins. This supports a developmental arc and commitment to a chosen identity, but is too broad to score courage, loyalty, or independence without specific story actions.",
         "openQuestions": "Read Patsy Walker, A.K.A. Hellcat! (2015) and her Avengers/Defenders appearances for specific decisions, relationships, and coping with trauma.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "Marvel's official Marvel 101 feature says Patsy moved from dreaming of becoming a superhero to becoming a hero in her own right and demonstrated her mettle on teams she joined.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "lealdade"
+            ],
+            "caution": "Broad editorial characterization; no specific decision or cost is supplied."
+          }
+        ],
+        "decision": "No score. Need specific Patsy Walker, A.K.A. Hellcat! and Avengers/Defenders issues showing choices and consequences."
       }
     },
     {
@@ -193,6 +256,29 @@
         "narrativeEvidence": "Marvel's catalogue confirms multiple dedicated Hercules series, while its Amadeus Cho reading list describes Hercules leading heroes against the Chaos King and records a long-running partnership with Cho. These are useful story leads but not enough, from the available synopsis alone, to infer stable psychological dimensions.",
         "openQuestions": "Review Incredible Hercules (2008–2010), Hercules: Prince of Power and Chaos War directly; avoid treating mythic reputation, strength, or heroic label as evidence.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "Marvel's official reading list identifies Hercules and Amadeus Cho as long-term partners who have faced multiple threats together, and notes that Hercules leads heroes against the Chaos King in Chaos War (2010) #1.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "coragem"
+            ],
+            "caution": "The synopsis confirms partnership and leadership in a crisis, but not Hercules' own decisions or internal motives."
+          },
+          {
+            "claim": "Incredible Hercules (2008) #116 synopsis records Hercules rejecting the mistaken claim that he is the Eternal Gilgamesh, then joining a discussion about the coming Skrull war.",
+            "level": "L1",
+            "dimensions": [
+              "independencia"
+            ],
+            "caution": "Rejecting an incorrect identity is not automatically a strong independence trait; context and motive need the full issue."
+          }
+        ],
+        "decision": "No score. Review the full issues, particularly the Hercules/Cho relationship and decisions during Chaos War."
       }
     },
     {
@@ -229,6 +315,22 @@
         "narrativeEvidence": "Image's official series page describes Mindy travelling internationally, responding to a mother's request for vengeance, and having a larger plan for confronting a feared criminal. This provides a concrete investigative lead for independent goal-setting and justice conceptions, but the synopsis is insufficient to determine whether her motives are consistently altruistic or revenge-driven.",
         "openQuestions": "Examine the original Kick-Ass and Hit-Girl series and distinguish revenge, duty, and empathy toward victims; do not infer courage from combat skill.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "Image Comics' official Hit-Girl series synopsis says a mother asks Mindy to avenge her murdered child, but Mindy has a larger plan for Colombia's feared hitman.",
+            "level": "L2",
+            "dimensions": [
+              "estrategia",
+              "justica",
+              "ambicao"
+            ],
+            "caution": "The publisher summary withholds the plan's content and cannot establish whether it is strategic, altruistic, or revenge-driven."
+          }
+        ],
+        "decision": "No score. Need the full story arc to inspect Mindy's plan and her treatment of victims and allies."
       }
     },
     {
@@ -273,6 +375,21 @@
         "narrativeEvidence": "Marvel's official summaries establish Hope as a child pursued from birth and the centre of a conflict in which factions disagree over whether she represents salvation or catastrophe. Second Coming describes Cable returning with Hope while she is targeted by an eradication initiative. These sources establish sustained external pressure and contested expectations, but do not establish her own personality without examining her choices in those stories.",
         "openQuestions": "Prioritize Hope's decisions and agency in Messiah Complex, Second Coming, Avengers vs. X-Men, and later Krakoa-era stories; do not equate her role as 'mutant messiah' with ambition or justice.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "Marvel's official X-Men: Second Coming summary says Cable returns with Hope and she becomes the target of a mutant-eradication initiative; the story asks whether she will be savior or destroyer.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "independencia"
+            ],
+            "caution": "This describes pressure placed on Hope, not her response. Do not infer traits from the 'mutant messiah' label."
+          }
+        ],
+        "decision": "No score. Need Hope's own choices in Second Coming and Avengers vs. X-Men."
       }
     },
     {
@@ -317,6 +434,29 @@
         "narrativeEvidence": "Marvel's Fantastic Four reading list records Johnny repeatedly participating in team crises, including rescue situations and conflicts involving hostages. A publisher synopsis for Human Torch: Burn explicitly characterizes him as impulsive, restless, and thrill-seeking, and describes a story in which he must help solve a mystery affecting firefighters. This is explicit characterization, but a stable score requires examples showing how he responds to consequences and other people.",
         "openQuestions": "Compare impulsive decisions with later responsibility and team loyalty; do not infer control from mastery of fire or courage from risk-taking alone.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [
+          {
+            "claim": "A publisher synopsis for Human Torch: Burn describes Johnny Storm as impulsive, restless, and thrill-seeking, and says he must help investigate a mystery affecting firefighters.",
+            "level": "L2",
+            "dimensions": [
+              "controle"
+            ],
+            "caution": "Explicit characterization, but a single promotional blurb does not establish a numerical score or stable behavior across decades."
+          },
+          {
+            "claim": "Marvel's Fantastic Four reading list records Johnny participating in rescue situations and conflicts involving hostages, including Fantastic Four (1961) #141.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "lealdade"
+            ],
+            "caution": "The summary focuses on the team; it does not isolate Johnny's choices."
+          }
+        ],
+        "decision": "No score. Need Johnny-specific decisions in solo stories and team crises; distinguish recklessness from courage."
       }
     },
     {
@@ -362,6 +502,31 @@
         "narrativeEvidence": "DC's profile says Helena's family was murdered when she was young, that she initially adopted a revenge code, and that after seeing Batman she sought to fight Gotham's corruption even when that meant crossing lines he would not. DC's editorial history describes a later evolution away from her violent past toward a role as a hero and teammate. This offers direct evidence of evolving motives and conflict between revenge and justice.",
         "openQuestions": "Do not flatten early and later characterization into one static value; inspect the chosen continuity period and distinguish vengeance from justice and teamwork from generalized loyalty.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "DC's official profile says Helena Bertinelli initially adopts a revenge code after her family is murdered, then vows to fight Gotham's corruption after witnessing Batman, even if she must cross lines he will not.",
+            "level": "L1",
+            "dimensions": [
+              "independencia",
+              "justica",
+              "controle"
+            ],
+            "caution": "The evidence shows competing motives and a willingness to depart from Batman's limits; it should not be treated as an unambiguously just or controlled choice."
+          },
+          {
+            "claim": "DC's editorial history describes Helena's later development away from her violent past toward becoming a hero and teammate, including her leadership at Spyral.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "independencia"
+            ],
+            "caution": "Editorial summary spans multiple phases; specify the continuity period before any score."
+          }
+        ],
+        "decision": "No score yet. This is one of the strongest candidates for full detailed analysis, but the revenge-to-justice evolution and continuity shifts must be separated."
       }
     },
     {
@@ -402,6 +567,11 @@
         "narrativeEvidence": "The official-source search did not surface a sufficiently detailed Marvel biography or story synopsis for Paige. Secondary references identify her as Sam Guthrie's younger sister and trace her path from the family farm into mutant teams, but these are leads rather than adequate evidence for psychological scores.",
         "openQuestions": "Retrieve primary issues from Generation X, X-Corps, and later X-Men appearances; keep all eight scores null until specific choices and actions are sourced.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [],
+        "decision": "No score. No primary narrative evidence was retrieved. Review Generation X, X-Corps, and later Earth-616 appearances."
       }
     },
     {
@@ -442,6 +612,11 @@
         "narrativeEvidence": "Available material identifies Scott Washington as a former prison guard and security guard who became associated with the Guardsmen and later Hybrid, but the surfaced summaries are secondary and provide little primary narrative detail. The origin alone does not support any trait score.",
         "openQuestions": "Need primary New Warriors and Venom: Along Came a Spider issues to examine his relationship to Vance Astrovik, his choices as a guard, and the consequences of the symbiotes' influence. Keep all dimensions null.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-started-insufficient",
+        "items": [],
+        "decision": "No score. No primary narrative evidence was retrieved for Scott Washington as Hybrid. Verify New Warriors and Venom: Along Came a Spider issues before proceeding."
       }
     },
     {
@@ -2014,5 +2189,6 @@
       }
     }
   ],
-  "mediumPassStatus": "50 of 50 received an initial medium-pass source review; some profiles remain evidence-limited or continuity-pending"
+  "mediumPassStatus": "50 of 50 received an initial medium-pass source review; some profiles remain evidence-limited or continuity-pending",
+  "detailedPassStatus": "first 10 examined; 2 have substantial primary/editorial evidence leads, 8 remain insufficient or require issue-level review; no numeric scores assigned"
 }
