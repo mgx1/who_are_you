@@ -197,7 +197,7 @@ const scenarios = [
   ["personality-coherent", 20261220]
 ];
 console.log("Simulação offline de robustez do WHO ARE YOU? — 75 perfis da seleção principal disponíveis / 30 perguntas.");
-console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 102).toLocaleString("pt-BR")}`);
+console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 75).toLocaleString("pt-BR")}`);
 console.log("Cenários: escolha uniforme; tendências humanas moderadas; respostas coerentes com arquétipos de personalidade.");
 for (const [mode, seed] of scenarios) {
   const result = runScenario(mode, seed);
@@ -208,7 +208,7 @@ for (const [mode, seed] of scenarios) {
   console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/75`);
   console.log(`Menor frequência observada no top 10: ${result.minimumTopTenRate.toFixed(2)}%`);
   console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/75`);
-  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(102,4,6)*100).toFixed(3)}%`);
+  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(75,4,6,4)*100).toFixed(3)}%`);
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
   for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
