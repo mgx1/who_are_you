@@ -99,13 +99,8 @@ function focusedTraits(selected, questionsForProfile, stats) {
     const subset = questionsForProfile.filter(question => question.focus === dimension);
     if (!subset.length) continue;
     const raw = subset.reduce((sum, question) => sum + Number(question.a[selected.get(question)][1][dimension] || 0), 0);
-    const mean = subset.reduce((sum, question) => sum + stats[dimension].mean / Math.max(1, questionsForProfile.length), 0);
-    const variance = subset.reduce((sum, question) => {
-      const values = question.a.map(answer => Number(answer[1][dimension] || 0));
-      const m = average(values);
-      return sum + average(values.map(value => (value - m) ** 2));
-    }, 0);
-    const z = (raw - mean) / (Math.sqrt(variance) || 1);
+    const focusedStats = questionStats(subset, dimension);
+    const z = (raw - focusedStats.mean) / focusedStats.sd;
     result[dimension] = Math.round(100 / (1 + Math.exp(-z)));
   }
   return result;
@@ -150,7 +145,7 @@ function runScenario(mode, scenarioSeed) {
     mode,
     sorted,
     targetSummary,
-    topThreeShare: [...topThree.values()].reduce((sum, count) => sum + count, 0) / (RUNS * 3) * 100,
+    topThreeShare: sorted.slice(0, 3).reduce((sum, [, count]) => sum + count, 0) / RUNS * 100,
     coverageWins
   };
 }
