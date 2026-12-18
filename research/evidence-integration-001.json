@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0",
+  "researchBatch": "integrate-evidence-patches-001",
+  "baseBranch": "research/hybrid-profile-continuous-013",
+  "sourceDossiers": [
+    "research/evidence-expansion-007.json",
+    "research/evidence-expansion-008.json"
+  ],
+  "targetFile": "research/pilot-hybrid-continuous-010.json",
+  "applied": [
+    {
+      "apiId": "8",
+      "name": "Adam Strange",
+      "trait": "coragem",
+      "score": 78,
+      "source": "https://www.dc.com/graphic-novels/strange-adventures"
+    },
+    {
+      "apiId": "28",
+      "name": "Animal Man",
+      "trait": "empatia",
+      "score": 78,
+      "source": "https://www.dc.com/graphic-novels/animal-man-by-grant-morrison-book-one"
+    },
+    {
+      "apiId": "145",
+      "name": "Cable",
+      "trait": "coragem",
+      "score": 86,
+      "source": "https://cdn.marvel.com/u/prod/marvel/i/pdf/FRPGDMARRPG2024001_fullbook_LR.pdf#page=6"
+    },
+    {
+      "apiId": "150",
+      "name": "Captain Atom",
+      "trait": "coragem",
+      "score": 78,
+      "source": "https://www.dc.com/comics/captain-atom-2011/captain-atom-0"
+    }
+  ],
+  "deferred": [
+    {
+      "apiId": "71",
+      "name": "Batman II (Dick Grayson)",
+      "trait": "independencia",
+      "score": 82,
+      "reason": "Não aplicado: o registro do perfil ainda está marcado como identidade/continuidade a confirmar e a evidência pertence ao arco Robin → Nightwing. Transferir automaticamente esse traço ao período Batman II violaria a regra de não misturar fases/continuidades."
+    }
+  ],
+  "totals": {
+    "candidatePatches": 5,
+    "integrated": 4,
+    "deferred": 1,
+    "placeholdersRetainedForIntegratedProfiles": 28
+  },
+  "methodNote": "Only one dimension per profile was patched. The other seven dimensions remain explicit placeholders. Batman II/Dick Grayson was deferred because the source concerns Robin-to-Nightwing identity formation while the target profile continuity is unresolved and labeled Nightwing; identity/continuity needs review."
+}
