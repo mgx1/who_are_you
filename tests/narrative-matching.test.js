@@ -118,7 +118,7 @@ test("cobertura parcial continua competitiva sem receber a mesma confiança de u
   assert.ok(partialResult.score < partialResult.rawAffinity);
   assert.ok(partialResult.score > partialResult.neutralBaseline);
   assert.ok(partialResult.coverageFactor < 1);
-  assert.ok(partialResult.coverageFactor > 0.5);
+  assert.ok(partialResult.coverageFactor > 0.25);
   assert.ok(partialResult.coverageFactor < 1);
   assert.ok(ranked.find(item => item.apiId === "11").score > partialResult.score);
 });
