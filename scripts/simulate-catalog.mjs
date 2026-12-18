@@ -104,8 +104,11 @@ function runScenario(mode, scenarioSeed) {
   const random = seededRandom(scenarioSeed);
   const wins = new Map();
   const targetWins = new Map();
+  const targetTopThree = new Map();
   const coverageWins = new Map();
   const topThree = new Map();
+  const coverageTopThree = new Map();
+  const traitSamples = Object.fromEntries(targetIds.map(id => [id, { generic: [], targeted: [] }]));
   for (let run = 0; run < RUNS; run++) {
     const latent = createLatent(mode, run, random);
     const temperature = mode === "personality-coherent" ? 0.42 : 1.05;
@@ -115,10 +118,18 @@ function runScenario(mode, scenarioSeed) {
     ]));
     const traits = getTraits(selected, originalQuestions, originalStats);
     const partialTraits = focusedTraits(selected, ordinaryStarred);
-    const partialUserTraitsByProfile = Object.fromEntries(targetIds.map(id => {
-      const targeted = focusedTraits(selected, targetedQuestionsById[id]);
-      return [String(id), { ...partialTraits, ...targeted }];
-    }));
+    const targetedById = Object.fromEntries(targetIds.map(id => [id, focusedTraits(selected, targetedQuestionsById[id])]));
+    const partialUserTraitsByProfile = Object.fromEntries(targetIds.map(id => [
+      String(id), { ...partialTraits, ...targetedById[id] }
+    ]));
+    for (const id of targetIds) {
+      const profile = characters.find(item => item.apiId === String(id));
+      const dimension = Object.keys(profile?.dimensions || {})[0];
+      if (dimension && Number.isFinite(targetedById[id][dimension])) {
+        traitSamples[id].generic.push(traits[dimension]);
+        traitSamples[id].targeted.push(targetedById[id][dimension]);
+      }
+    }
     const ranking = rankNarrativeProfiles(traits, characters, {
       partialUserTraits: partialTraits,
       partialUserTraitsByProfile
@@ -127,7 +138,11 @@ function runScenario(mode, scenarioSeed) {
     const winner = ranking[0];
     wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
     coverageWins.set(winner.coverage, (coverageWins.get(winner.coverage) || 0) + 1);
-    for (const item of ranking.slice(0, 3)) topThree.set(item.name, (topThree.get(item.name) || 0) + 1);
+    for (const item of ranking.slice(0, 3)) {
+      topThree.set(item.name, (topThree.get(item.name) || 0) + 1);
+      coverageTopThree.set(item.coverage, (coverageTopThree.get(item.coverage) || 0) + 1);
+      if (targetIds.includes(String(item.apiId))) targetTopThree.set(item.name, (targetTopThree.get(item.name) || 0) + 1);
+    }
     if (targetIds.includes(String(winner.apiId))) targetWins.set(winner.name, (targetWins.get(winner.name) || 0) + 1);
   }
   const sorted = characters
@@ -151,8 +166,8 @@ function runScenario(mode, scenarioSeed) {
     return [profile?.name || id, targetWins.get(profile?.name) || 0];
   });
   return {
-    mode, sorted, sortedTopThree, zeroWinProfiles, targetSummary,
-    topThreeConcentration, coverageWins, coverageBuckets
+    mode, sorted, sortedTopThree, zeroWinProfiles, targetSummary, targetTopThree, traitSamples,
+    topThreeConcentration, coverageWins, coverageTopThree, coverageBuckets
   };
 }
 
@@ -174,8 +189,19 @@ for (const [mode, seed] of scenarios) {
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
   for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
-  console.log("Quatro perfis com perguntas direcionadas:");
-  for (const [name, count] of result.targetSummary) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% de vitórias`);
+  console.log("Quatro perfis com perguntas direcionadas (vitórias / presença no top 3):");
+  for (const [name, count] of result.targetSummary) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% / ${((result.targetTopThree.get(name) || 0) / RUNS * 100).toFixed(2)}%`);
+  console.log("Cobertura das vagas de top 3:");
+  for (const [coverage, count] of [...result.coverageTopThree.entries()].sort((a, b) => a[0] - b[0])) console.log(`  ${coverage}/8 dimensões: ${(count / (RUNS * 3) * 100).toFixed(2)}%`);
+  if (mode === "human-trend") {
+    console.log("Dispersão dos traços genéricos vs. direcionados (média / desvio-padrão):");
+    for (const [id, sample] of Object.entries(result.traitSamples)) {
+      const profile = characters.find(item => item.apiId === id);
+      const stats = values => ({ mean: average(values), sd: Math.sqrt(average(values.map(value => (value - average(values)) ** 2))) });
+      const generic = stats(sample.generic), targeted = stats(sample.targeted);
+      console.log(`  ${profile?.name || id}: genérico ${generic.mean.toFixed(1)} / ${generic.sd.toFixed(1)}; direcionado ${targeted.mean.toFixed(1)} / ${targeted.sd.toFixed(1)}`);
+    }
+  }
   console.log("Top 10 vencedores:");
   for (const [name, count] of result.sorted.slice(0, 10)) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% (${count} vitórias)`);
   console.log("Perfis sem vitória (primeiros 40): " + (result.zeroWinProfiles.slice(0, 40).join("; ") || "nenhum"));
