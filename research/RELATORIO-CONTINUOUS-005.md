@@ -27,9 +27,18 @@ O objetivo desta rodada é terminar com um perfil utilizável para cada um dos 5
 
 Vinte personagens já receberam revisão inicial de fontes: Kingpin, Klaw, Kraven, Krypto, Kyle Rayner, Kylo Ren, Lady Deathstrike, Leader, Leech, Legion, Leonardo, Light Lass, Lightning Lad, Lightning Lord, Living Tribunal, Lobo, Lizard, Luke Cage, Man-Bat, Mephisto e Mera. A qualidade varia entre fontes oficiais/editoriais e referências especializadas; limitações e continuidades estão anotadas. Outros dez personagens também foram pesquisados nesta atualização: Mach-IV, Machine Man, Magog, Man-Thing, Man-Wolf, Marvel Girl (Rachel Summers), Matt Parkman, Maxima, Medusa e Meltdown. Fontes e ressalvas foram registradas no JSON. Mais nove personagens foram revisados nesta atualização: Match, Maverick, Maya Herrera, Metallo, Metron, Micah Sanders, Michelangelo, Micro Lad e Mimic. Foram anotadas as limitações de versões, idade e agência; fontes secundárias foram marcadas como tais. A pesquisa média também cobriu os casos finais: Kool-Aid Man, Kraven II, Living Brain, Loki, Longshot, Luna, Magus, Man of Miracles, Mandarin e Mantis. Kool-Aid Man e Man of Miracles foram marcados como possíveis não comparáveis ao instrumento atual; Living Brain e Luna têm questões de agência/idade; Loki exige delimitação de fase. Fontes e limitações estão no JSON. A revisão de fontes da passagem média está completa para os 50. Nenhum score foi fechado nesta etapa.
 
-## Passagem detalhada
+## Passagem detalhada — primeira cobertura completa
 
-Ainda não iniciada. A etapa final deverá tentar atribuir os oito valores provisórios a todos os 50, com confiança e justificativa por dimensão. Casos em que o instrumento não se aplica de forma válida deverão ser explicitamente marcados para decisão editorial, não mascarados como perfis confiáveis.
+- 50/50 personagens receberam valores numéricos provisórios nas oito dimensões.
+- Cobertura: 400/400 campos numéricos preenchidos; nenhum campo ficou null.
+- Cada dimensão contém confiança e justificativa próprias. A maioria dos valores é de baixa confiança e permanece sujeita à validação de histórias/episódios primários.
+- Kool-Aid Man, Living Brain, Living Tribunal e Man of Miracles receberam valores neutros de placeholder com status explícito de não comparáveis/baixa agência. Esses 32 campos não devem ser interpretados como avaliações psicológicas reais.
+- Outros casos com ressalvas de continuidade, idade ou agência incluem Legion, Kylo Ren, Luna, Match, Lizard, Man-Bat, Man-Thing, Man-Wolf e Michelangelo.
+- Nenhum valor foi integrado à produção. A cobertura completa atende à necessidade de não deixar o quiz com personagens sem dados, mas a qualidade ainda precisa ser validada antes de publicar.
+
+## Regra de leitura dos valores
+
+Os valores de 0 a 100 são estimativas provisórias de pesquisa. Confiança baixa significa que o valor serve para preencher e testar o fluxo do quiz, não que haja evidência forte de personalidade. Os placeholders neutros devem ser tratados como pendência editorial específica, não como neutralidade factual.
 
 ## Produção
 
