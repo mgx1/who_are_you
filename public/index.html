@@ -35,7 +35,7 @@ h1 span{color:var(--red);text-shadow:4px 4px 0 var(--yellow)}
 .qnum{font:800 13px 'Barlow Condensed';letter-spacing:2px;color:var(--red)}.qnum.starred{color:#a66b00;text-shadow:0 1px 0 #ffe14a}
 h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .answers{display:grid;grid-template-columns:1fr 1fr;gap:13px}
-.answer{min-height:100px;text-align:left;padding:16px;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 #d8d0c3;color:var(--ink);cursor:pointer;font:700 15px/1.45 Inter;transition:.12s;position:relative}
+.answer{height:112px;min-height:112px;max-height:112px;min-width:0;overflow:hidden;text-align:left;padding:16px 38px 16px 16px;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 #d8d0c3;color:var(--ink);cursor:pointer;font:700 15px/1.4 Inter;transition:background .12s,border-color .12s,box-shadow .12s;position:relative;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4}
 .answer:before{content:attr(data-letter);position:absolute;right:10px;top:7px;font:26px Bangers;color:#d2c9b9}
 .answer:hover{background:#fff0a6;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .answer.selected{background:var(--yellow);border-color:var(--red);box-shadow:4px 4px 0 var(--red)}
@@ -60,7 +60,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
 .secondary{background:var(--yellow);color:var(--ink)}
 .footer{text-align:center;color:#8e879e;font-size:11px;margin-top:30px;line-height:1.6}
-@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{min-height:76px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
+@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{height:88px;min-height:88px;max-height:88px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
 </style>
 </head>
 <body>
@@ -83,7 +83,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
         <div class="qnum" id="qnum">DOSSIÊ 01</div>
         <h2 id="prompt"></h2>
         <div class="answers" id="answers"></div>
-        <div class="controls"><button class="textbtn" id="back">← Voltar</button><span class="note" id="hint">Escolha a alternativa que mais combina com você.</span><button class="btn" id="next" disabled>PRÓXIMA →</button></div>
+        <div class="controls"><button class="textbtn" id="back">← Voltar</button><span class="note" id="hint">Selecione uma alternativa para avançar automaticamente.</span><button class="btn hidden" id="next" disabled>PRÓXIMA →</button></div>
       </div>
     </section>
 
@@ -156,7 +156,7 @@ function renderQuestion(){
  $("qnum").textContent=q.star?"★ PERGUNTA ESPECIAL":"DOSSIÊ";$("qnum").classList.toggle("starred",Boolean(q.star));$("prompt").textContent=q.q;
  $("progress").style.width=`${current/questions.length*100}%`;
  $("answers").innerHTML="";
- q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{answers[current]=i;renderQuestion();};$("answers").appendChild(b);});
+ q.a.forEach((a,i)=>{const b=document.createElement("button");b.className="answer"+(answers[current]===i?" selected":"");b.dataset.letter=String.fromCharCode(65+i);b.textContent=a[0];b.onclick=()=>{if(answers[current]!==null)return;answers[current]=i;renderQuestion();const answeredAt=current;window.setTimeout(()=>{if(current!==answeredAt)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();},140);};$("answers").appendChild(b);});
  $("back").style.visibility=current===0?"hidden":"visible";
  $("next").disabled=answers[current]===null;$("next").textContent=current===questions.length-1?"REVELAR RESULTADO →":"PRÓXIMA →";
  $("progress").style.width=`${(current+(answers[current]!==null?1:0))/questions.length*100}%`;
@@ -286,7 +286,7 @@ function showResult(){
  $("progress").style.width="100%";show("result");
 }
 $("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert("Não foi possível carregar o catálogo completo de personagens. Verifique a conexão e tente novamente.");return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
-$("next").onclick=()=>{if(answers[current]===null)return;if(current<questions.length-1){current++;renderQuestion();}else showResult();};
+$("next").onclick=()=>{};
 $("back").onclick=()=>{if(current>0){current--;renderQuestion();}};
 $("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
 $("share").onclick=async()=>{const text=`Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}% de afinidade estimada; ${lastResult.top.coverage}/8 dimensões comparadas) — ${lastResult.top.universe}. Minhas maiores afinidades: ${lastResult.userTraits.slice(0,3).map(t=>t.label).join(", ")}. Qual personagem combina com você?`;try{if(navigator.share)await navigator.share({title:"WHO ARE YOU?",text});else{await navigator.clipboard.writeText(text);$("share").textContent="COPIADO!";}}catch(e){}};
