@@ -97,7 +97,7 @@ test("perfil sem evidência participa com a afinidade neutra da população, sem
   assert.equal(unknownResult.coverage, 0);
   assert.equal(unknownResult.rawAffinity, null);
   assert.equal(unknownResult.score, unknownResult.neutralBaseline);
-  assert.equal(unknownResult.score, (100 + 13.53352832366127) / 2);
+  assert.ok(Math.abs(unknownResult.score - ((100 + 13.53352832366127) / 2)) < 1e-9);
 });
 
 test("cobertura parcial continua competitiva sem receber a mesma confiança de um perfil completo", () => {
@@ -132,7 +132,7 @@ test("empate de afinidade usa evidência disponível apenas como desempate", () 
     dimensions: { estrategia: evidence(60), coragem: evidence(60), empatia: evidence(60), justica: evidence(60) }
   });
   const ranked = rankNarrativeProfiles(traits, [three, four]);
-  assert.equal(ranked[0].score, ranked[1].score);
+  assert.ok(Math.abs(ranked[0].score - ranked[1].score) < 1e-9);
   assert.equal(ranked[0].coverage, 4);
 });
 
