@@ -361,6 +361,16 @@
         "reviewed": true,
         "decision": "retained-with-better-grounding",
         "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      },
+      "researchPass8": {
+        "reviewed": true,
+        "decision": "existing-independence-suggestion-reinforced",
+        "sources": [
+          "https://www.dc.com/characters/nightwing",
+          "https://www.dc.com/blog/2020/03/19/boy-wonderful-twelve-moments-that-defined-dick-grayson",
+          "https://www.dc.com/blog/2024/05/29/for-nightwing-to-soar-dick-grayson-needs-to-fall"
+        ],
+        "note": "A DC character profile descreve Dick rompendo com a posição subordinada de Robin para construir identidade própria, preservando o que aprendeu sem reproduzir o lado controlador e solitário de Bruce. A retrospectiva editorial registra a decisão de deixar o manto de Robin, assumir Nightwing, resgatar os Titãs e construir uma vida em Blüdhaven; também registra que liderou os Titãs e investiu em soluções para a cidade. Isso reforça a sugestão já existente de independência, mas não justifica acrescentar estratégia, empatia ou justiça sem examinar as cenas em detalhe. Continuidade: Dick Grayson principal dos quadrinhos DC; não misturar com versões televisivas."
       }
     },
     {
@@ -384,6 +394,17 @@
         "reviewed": true,
         "decision": "revised",
         "note": "Independência removida por contaminação de adaptação televisiva; justiça mantida."
+      },
+      "researchPass8": {
+        "reviewed": true,
+        "decision": "existing-justice-suggestion-retained-no-new-score",
+        "sources": [
+          "https://www.dc.com/characters/batwoman",
+          "https://www.dc.com/blog/2026-03-12/becoming-batwoman-five-defining-kate-kane-moments",
+          "https://www.dc.com/blog/2022/06/22/the-pride-of-batwoman",
+          "https://www.dc.com/blog/2011/06/27/dc-comics-the-new-52-batwoman"
+        ],
+        "note": "Fontes editoriais da DC descrevem Kate como combatente contra a injustiça e detalham sua recusa em negar a própria identidade para preservar a carreira militar, além de escolhas em que enfrenta o pai e Batman. O artigo de 2026 ressalta que costuma preferir atuar sozinha e construir o próprio caminho; isso é evidência contextual de autonomia, mas não deve ser convertido automaticamente em uma nova nota sem âncoras comportamentais comparáveis. A sugestão existente de justiça permanece; nenhuma dimensão nova foi adicionada. Continuidade: Kate Kane dos quadrinhos, sem importar elementos exclusivos da série de TV."
       }
     },
     {
@@ -403,6 +424,16 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass8": {
+        "reviewed": true,
+        "decision": "no-score-continuity-specific-evidence-only",
+        "sources": [
+          "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf#page=1",
+          "https://share.marvel.com/comics/discover/1188/start-here-x-men",
+          "https://share.marvel.com/comics/discover/514/mister-sinister"
+        ],
+        "note": "O perfil oficial de RPG de X-Men '97 descreve Hank McCoy como gentil, preferindo soluções não violentas, defensor dos direitos mutantes e querido pelos colegas; porém, esse documento pertence à continuidade da animação e não deve ser transferido automaticamente ao Beast principal dos quadrinhos. As sinopses editoriais dos quadrinhos localizadas nesta busca não fornecem cenas individuais suficientes para mapear dimensões estáveis. Não atribuir nota com base em inteligência científica, papel de médico ou reputação. Manter null."
       }
     },
     {
