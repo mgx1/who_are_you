@@ -290,7 +290,7 @@ async function showResult(){
  $("apiProfile").classList.add("hidden");
  enrichResultFromApi(c.name,c.apiId);
  $("stats").innerHTML=r.userTraits.map(t=>`<div class="stat"><div class="stat-head"><span>${escapeHtml(t.label)}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
- $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${item.coverage===0?"não estimável":Math.round(item.score)+"%"}</span></div>`).join("");
+ $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${Math.round(item.score)+"%"}</span></div>`).join("");
  $("progress").style.width="100%";show("result");
 }
 $("start").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");loadCharacterCatalog();};
