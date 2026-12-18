@@ -156,3 +156,19 @@ test("os 400 perfis permanecem no ranking e os sem evidência não recebem traç
   assert.ok(unknown.every(item => Object.keys(item.dimensions).length === 0));
   assert.ok(unknown.every(item => item.score === item.neutralBaseline));
 });
+
+test("perfis incompletos usam traços das perguntas especiais e perfis completos usam o perfil original", () => {
+  const partial = buildNarrativeProfile({
+    apiId: "21", name: "Parcial", sources: ["https://example.com/source"],
+    dimensions: { coragem: evidence(80) }
+  });
+  const complete = buildNarrativeProfile({
+    apiId: "22", name: "Completo", sources: ["https://example.com/source"],
+    dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(80)]))
+  });
+  const partialTraits = { ...traits, coragem: 80 };
+  const ranked = rankNarrativeProfiles(traits, [partial, complete], { partialUserTraits: partialTraits });
+  assert.equal(ranked.find(item => item.apiId === "21").comparisonMode, "starred-questions");
+  assert.equal(ranked.find(item => item.apiId === "22").comparisonMode, "original-questions");
+  assert.equal(ranked.find(item => item.apiId === "21").shared[0].value, 80);
+});
