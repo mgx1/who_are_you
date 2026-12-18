@@ -206,6 +206,16 @@
         "reviewed": true,
         "decision": "revised",
         "note": "Justiça removida; independência e empatia mantidas."
+      },
+      "researchPass5": {
+        "reviewed": true,
+        "decision": "contextual-evidence-no-new-score",
+        "sources": [
+          "https://www.dc.com/blog/2018/05/29/relationship-roundup-stephanie-brown-and-cassandra-cain",
+          "https://www.dc.com/comics/batgirls-2021/batgirls-1",
+          "https://www.dc.com/blog/2023/04/06/seven-orphans-batman-has-adopted-legally-or-otherwise"
+        ],
+        "note": "A DC registra que Cassandra passou o manto de Batgirl a Stephanie para que outra heroína continuasse protegendo Gotham, e depois atuou com Steph numa parceria baseada em respeito mútuo. Isso oferece evidência de cooperação e vínculo específico; não prova lealdade generalizada nem uma nota numérica calibrada. Manter as sugestões existentes sem alteração e registrar a evidência como contextual."
       }
     },
     {
@@ -231,6 +241,16 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass5": {
+        "reviewed": true,
+        "decision": "contextual-evidence-no-new-score",
+        "sources": [
+          "https://www.dc.com/characters/stephanie-brown",
+          "https://www.dc.com/comics/batgirls-2021/batgirls-1",
+          "https://www.dc.com/comics/batgirls-2021/batgirls-2"
+        ],
+        "note": "A DC descreve Stephanie sabotando os planos criminosos do pai, compartilhando informações com Batman, Robin e a polícia; em Batgirls #2, ela investiga por iniciativa própria possíveis assassinatos apesar da instrução para ficar discreta. São ações específicas que corroboram iniciativa/independência e preocupação com vítimas. A sugestão de independência já existente permanece provisória; não criar novas notas sem escala ancorada."
       }
     },
     {
@@ -284,6 +304,14 @@
         "reviewed": true,
         "decision": "retained-with-better-grounding",
         "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      },
+      "researchPass5": {
+        "reviewed": true,
+        "decision": "existing-suggestions-retained-no-new-score",
+        "sources": [
+          "https://www.dc.com/characters/batman"
+        ],
+        "note": "Esta passagem não adiciona evidência nova para Bruce Wayne. As sugestões já registradas de justiça e estratégia permanecem provisórias e precisam de âncoras de escala; não ampliar o perfil por reputação ou por ser estrategista famoso."
       }
     },
     {
@@ -757,6 +785,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass5": {
+        "reviewed": true,
+        "decision": "no-score-contextual-action",
+        "sources": [
+          "https://www.dc.com/comics/captain-atom-2011/captain-atom-0",
+          "https://www.dc.com/comics/justice-league-the-atom-project-2025/justice-league-the-atom-project-2"
+        ],
+        "note": "A DC descreve Nathaniel Adam voluntariando-se para um experimento perigoso e, em 2025, tentando escapar da volta de seus poderes atômicos. O voluntariado é uma ação isolada que pode ser investigada como coragem, mas sem contexto suficiente sobre alternativas, motivação e custo não atribuir nota. Manter null."
       }
     },
     {
