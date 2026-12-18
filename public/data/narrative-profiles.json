@@ -8,7 +8,9 @@
     "research/pilot-hybrid-continuous-008.json",
     "research/pilot-hybrid-continuous-009.json",
     "research/pilot-hybrid-continuous-010.json",
-    "research/pilot-hybrid-continuous-011.json"
+    "research/pilot-hybrid-continuous-011.json",
+    "research/hero-dossiers-001.json",
+    "research/ESCALA-PONTUACAO-PSICOLOGICA-001.md"
   ],
   "dimensionKeys": [
     "estrategia",
@@ -3429,13 +3431,16 @@
       "identity": "Terry McGinnis",
       "publisher": "DC Comics",
       "firstAppearance": "Batman Beyond #1",
-      "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
-      "continuityStatus": "identity-or-continuity-needs-review",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Terry McGinnis); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
-      "sources": [],
-      "dimensions": {}
+      "sources": [
+        "https://www.dc.com/characters/earth-12"
+      ],
+      "dimensions": {},
+      "researchNote": "Terry McGinnis deve ser tratado na continuidade Batman Beyond/Earth-12. A fonte encontrada identifica o sucessor, mas ainda não sustenta nota psicológica."
     },
     {
       "apiId": "75",
@@ -3443,13 +3448,16 @@
       "identity": "Henry Philip McCoy",
       "publisher": "Marvel Comics",
       "firstAppearance": "X-MEN Vol. 1 #1, (in furry ape form) AMAZING ADVENTURES #11, (in current feline form) NEW X-MEN Vol. 1 #114",
-      "continuity": "Marvel Comics; continuidade-base Earth-616 apenas como hipótese inicial; separar variantes e fases.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Henry Philip McCoy); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
-      "sources": [],
-      "dimensions": {}
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
+      ],
+      "dimensions": {},
+      "researchNote": "O material localizado é perfil de X-Men '97/RPG e não pode ser transferido para a continuidade principal dos quadrinhos. Manter separado até decidir a versão."
     },
     {
       "apiId": "97",
@@ -3457,13 +3465,16 @@
       "identity": "Laurel Lance",
       "publisher": "DC Comics",
       "firstAppearance": "Justice League of America (Volume 1) #75",
-      "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
-      "continuityStatus": "identity-or-continuity-needs-review",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Laurel Lance); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
-      "sources": [],
-      "dimensions": {}
+      "sources": [
+        "https://www.dc.com/characters/black-canary"
+      ],
+      "dimensions": {},
+      "researchNote": "A fonte oficial recuperada para Black Canary identifica Dinah Lance, não confirma de forma suficiente a identidade Laurel Lance do registro 97. Não reutilizar até resolver a divergência."
     },
     {
       "apiId": "106",
@@ -3471,13 +3482,14 @@
       "identity": "T'Challa",
       "publisher": "Marvel Comics",
       "firstAppearance": "Fantastic Four Vol. 1 #52 (1966)",
-      "continuity": "Marvel Comics; continuidade-base Earth-616 apenas como hipótese inicial; separar variantes e fases.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (T'Challa); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "107",
@@ -3485,13 +3497,14 @@
       "identity": "Natasha Romanoff",
       "publisher": "Marvel Comics",
       "firstAppearance": "Tales of Suspense #52",
-      "continuity": "Marvel Comics; continuidade-base Earth-616 apenas como hipótese inicial; separar variantes e fases.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Natasha Romanoff); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "112",
@@ -3527,13 +3540,14 @@
       "identity": "Buffy Anne Summers",
       "publisher": "Dark Horse Comics",
       "firstAppearance": "Dark Horse Presents 1998 Annual",
-      "continuity": "Dark Horse Comics; identidade/continuidade a confirmar antes de comparação.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Buffy Anne Summers); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "142",
@@ -3541,13 +3555,16 @@
       "identity": "Karen Beecher",
       "publisher": "DC Comics",
       "firstAppearance": "Teen Titans #45",
-      "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Karen Beecher); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
-      "sources": [],
-      "dimensions": {}
+      "sources": [
+        "https://www.dc.com/characters/bumblebee"
+      ],
+      "dimensions": {},
+      "researchNote": "A DC caracteriza Karen Beecher explicitamente como inabalavelmente leal e capaz de se adaptar ao que a missão exige. A dimensão tem suporte editorial, mas o valor numérico ainda é provisório."
     },
     {
       "apiId": "156",
@@ -3555,13 +3572,16 @@
       "identity": "Billy Batson",
       "publisher": "DC Comics",
       "firstAppearance": "Whiz Comics no. 2 (1940)",
-      "continuity": "DC Comics; continuidade principal apenas como hipótese inicial; separar versões e encarnações.",
-      "continuityStatus": "identity-or-continuity-needs-review",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Billy Batson); confirmar a encarnação e a continuidade nas fontes narrativas antes de validar.",
-      "dossier": "010",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
-      "sources": [],
-      "dimensions": {}
+      "sources": [
+        "https://www.dc.com/characters/shazam"
+      ],
+      "dimensions": {},
+      "researchNote": "A página oficial descreve Billy como campeão chamado a impedir o mal. Empatia foi retirada: a referência genérica a pessoas necessitadas não demonstra por si só padrão empático. Buscar decisões concretas para validar justiça."
     },
     {
       "apiId": "162",
@@ -3681,13 +3701,14 @@
       "identity": "Piotr Nikolaievitch Rasputin",
       "publisher": "Marvel Comics",
       "firstAppearance": "Giant-Size X-Men #1 (May, 1975)",
-      "continuity": "Marvel Comics; Earth-616 como referência inicial quando aplicável; separar variantes, hospedeiros e fases.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Piotr Nikolaievitch Rasputin); validar encarnação e continuidade antes de comparação.",
-      "dossier": "011",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "201",
@@ -3695,13 +3716,16 @@
       "identity": "Matt Murdock",
       "publisher": "Marvel Comics",
       "firstAppearance": "Daredevil #1 (April, 1964)",
-      "continuity": "Marvel Comics; Earth-616 como referência inicial quando aplicável; separar variantes, hospedeiros e fases.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Matt Murdock); validar encarnação e continuidade antes de comparação.",
-      "dossier": "011",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
-      "sources": [],
-      "dimensions": {}
+      "sources": [
+        "https://latency.marvel.com/comics/discover/877/daredevil-legacy"
+      ],
+      "dimensions": {},
+      "researchNote": "A Marvel caracteriza Matt como advogado e vigilante com paixão por justiça e defensor de Hell's Kitchen. A nota de lealdade foi retirada por ser inferência a partir de defesa comunitária. O valor 94 é provisório e exige calibração contra a escala do quiz."
     },
     {
       "apiId": "204",
@@ -3976,13 +4000,14 @@
       "identity": "Dashiell Robert Parr",
       "publisher": "Dark Horse Comics",
       "firstAppearance": "The Incredibles (Movies, 2004)",
-      "continuity": "Dark Horse Comics; continuidade e versão devem ser fixadas antes de comparação.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Dashiell Robert Parr); validar encarnação e continuidade antes de comparação.",
-      "dossier": "011",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "210",
@@ -4043,16 +4068,17 @@
     {
       "apiId": "228",
       "name": "Donatello",
-      "identity": "Donatello",
+      "identity": null,
       "publisher": "IDW Publishing",
       "firstAppearance": "Teenage Mutant Ninja Turtles #1",
-      "continuity": "IDW Publishing; continuidade e versão devem ser fixadas antes de comparação.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Donatello); validar encarnação e continuidade antes de comparação.",
-      "dossier": "011",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "230",
@@ -4090,13 +4116,14 @@
       "identity": "Arthur Sampson Douglas",
       "publisher": "Marvel Comics",
       "firstAppearance": "Iron Man #55 (February, 1973)",
-      "continuity": "Marvel Comics; Earth-616 como referência inicial quando aplicável; separar variantes, hospedeiros e fases.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Arthur Sampson Douglas); validar encarnação e continuidade antes de comparação.",
-      "dossier": "011",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "236",
@@ -4104,13 +4131,14 @@
       "identity": "Helen Parr",
       "publisher": "Dark Horse Comics",
       "firstAppearance": "The Incredibles (Movies, 2004)",
-      "continuity": "Dark Horse Comics; continuidade e versão devem ser fixadas antes de comparação.",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
       "continuityStatus": "source-review-pending",
-      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Helen Parr); validar encarnação e continuidade antes de comparação.",
-      "dossier": "011",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
-      "dimensions": {}
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     },
     {
       "apiId": "237",
@@ -4139,11 +4167,551 @@
       "status": "provisional-placeholder-not-comparable",
       "sources": [],
       "dimensions": {}
+    },
+    {
+      "apiId": "14",
+      "name": "Alan Scott",
+      "identity": "Alan Ladd Wellington Scott",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/alan-scott",
+        "https://www.dc.com/graphic-novels/alan-scott-the-green-lantern-2023/alan-scott-the-green-lantern"
+      ],
+      "dimensions": {},
+      "researchNote": "As fontes oficiais descrevem serviço e papel de mentor, mas não oferecem amostra comportamental suficiente para notas."
+    },
+    {
+      "apiId": "30",
+      "name": "Ant-Man",
+      "identity": "Hank Pym",
+      "publisher": "Giant-Man",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "31",
+      "name": "Ant-Man II",
+      "identity": "Scott Lang",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "38",
+      "name": "Aquaman",
+      "identity": "Orin",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/aquaman"
+      ],
+      "dimensions": {},
+      "researchNote": "A página oficial descreve origem, exílio e reinado, mas não demonstra comportamentos específicos suficientes para lealdade ou independência. As duas notas anteriores foram retiradas por dependerem do papel de rei/ponte entre mundos."
+    },
+    {
+      "apiId": "40",
+      "name": "Archangel",
+      "identity": "Warren Kenneth Worthington III",
+      "publisher": "Angel",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "53",
+      "name": "Atom II",
+      "identity": "Ray Palmer",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/atom"
+      ],
+      "dimensions": {},
+      "researchNote": "A fonte distingue Ray Palmer de outros Atoms, mas não sustenta notas psicológicas. Não inferir estratégia de ciência ou inteligência."
+    },
+    {
+      "apiId": "63",
+      "name": "Batgirl",
+      "identity": "Barbara Gordon",
+      "publisher": "Oracle",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/batgirl"
+      ],
+      "dimensions": {},
+      "researchNote": "A página oficial identifica Barbara como heroína autodidata e sobrevivente, mas a evidência consultada não sustenta ainda pontuação por dimensão."
+    },
+    {
+      "apiId": "66",
+      "name": "Batgirl IV",
+      "identity": "Cassandra Cain",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/cassandra-cain",
+        "https://www.dc.com/blog/2025/01/21/the-birds-of-prey-go-all-in-on-compassion"
+      ],
+      "dimensions": {},
+      "researchNote": "A ruptura com o controle abusivo do pai sustenta independência. A decisão de libertar uma criatura controlada sustenta empatia em uma situação específica. A nota de justiça foi retirada: reconhecer o bem e o mal não basta para pontuar justiça."
+    },
+    {
+      "apiId": "68",
+      "name": "Batgirl VI",
+      "identity": "Stephanie Brown",
+      "publisher": "Spoiler",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/stephanie-brown"
+      ],
+      "dimensions": {},
+      "researchNote": "A personagem age por conta própria para frustrar os crimes do pai e envia informações às autoridades para responsabilizá-lo. Evidência específica, não generalizável a todas as relações familiares."
+    },
+    {
+      "apiId": "70",
+      "name": "Batman",
+      "identity": "Bruce Wayne",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/batman"
+      ],
+      "dimensions": {},
+      "researchNote": "A DC relaciona a missão de Bruce à prevenção de tragédias semelhantes à de seus pais e descreve planos de contingência para cenários extremos. Estratégia tem apoio explícito; justiça continua sendo uma leitura de sua motivação protetiva. Valores ainda precisam de calibração na escala."
+    },
+    {
+      "apiId": "71",
+      "name": "Batman II",
+      "identity": "Dick Grayson",
+      "publisher": "Nightwing",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/nightwing"
+      ],
+      "dimensions": {},
+      "researchNote": "A DC descreve Dick deixando de ser coadjuvante de Batman, seguindo caminho próprio e evitando reproduzir o estilo controlador e solitário de Bruce. Evidência consistente para independência."
+    },
+    {
+      "apiId": "73",
+      "name": "Batwoman V",
+      "identity": "Katherine Rebecca Kane",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/batwoman"
+      ],
+      "dimensions": {},
+      "researchNote": "A página oficial descreve Kate Kane como alguém que combate a injustiça. A nota de independência foi retirada porque a justificativa anterior dependia de material de adaptação televisiva, não da continuidade dos quadrinhos usada no perfil."
+    },
+    {
+      "apiId": "76",
+      "name": "Beast Boy",
+      "identity": "Garfield Mark Logan",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/beast-boy"
+      ],
+      "dimensions": {},
+      "researchNote": "A DC descreve otimismo, sociabilidade e humor; esses traços não correspondem automaticamente às oito dimensões do quiz. Não pontuar sem comportamento decisório específico."
+    },
+    {
+      "apiId": "78",
+      "name": "Ben 10",
+      "identity": "Benjamin Kirby Tennyson",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "79",
+      "name": "Beta Ray Bill",
+      "identity": "Beta Ray Bill (translation of his Korbinite name)",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "92",
+      "name": "Bishop",
+      "identity": "Lucas Bishop",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "96",
+      "name": "Black Bolt",
+      "identity": "Blackagar Boltagon",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "98",
+      "name": "Black Canary",
+      "identity": "Dinah Drake Lance",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/black-canary"
+      ],
+      "dimensions": {},
+      "researchNote": "A fonte oficial recuperada descreve Dinah Lance, mas não resolve claramente a versão Dinah Drake Lance do registro 98. Fixar continuidade e identidade antes de pontuar."
+    },
+    {
+      "apiId": "102",
+      "name": "Black Knight III",
+      "identity": "Dane Whitman",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "103",
+      "name": "Black Lightning",
+      "identity": "Jefferson Pierce",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/black-lightning"
+      ],
+      "dimensions": {},
+      "researchNote": "A DC descreve Jefferson combatendo crime e corrupção e buscando fortalecer a comunidade, não apenas punir criminosos. Boa sustentação para justiça; não inferir empatia ou estratégia automaticamente."
+    },
+    {
+      "apiId": "115",
+      "name": "Blink",
+      "identity": "Clarice Ferguson",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "126",
+      "name": "Blue Beetle III",
+      "identity": "Jaime Reyes",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/blue-beetle"
+      ],
+      "dimensions": {},
+      "researchNote": "A página oficial identifica Jaime Reyes como defensor da cidade natal; buscar decisões concretas antes de pontuar."
+    },
+    {
+      "apiId": "137",
+      "name": "Brainiac 5",
+      "identity": "Querl Dox",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "148",
+      "name": "Cannonball",
+      "identity": "Samuel Zachery Guthrie",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "149",
+      "name": "Captain America",
+      "identity": "Steve Rogers",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "150",
+      "name": "Captain Atom",
+      "identity": "Nathaniel Adam",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "151",
+      "name": "Captain Britain",
+      "identity": "Brian Braddock",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "157",
+      "name": "Captain Marvel",
+      "identity": "Carol Danvers",
+      "publisher": "Binary",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "160",
+      "name": "Captain Planet",
+      "identity": null,
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "180",
+      "name": "Cloak",
+      "identity": "Tyrone Johnson",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "194",
+      "name": "Cyborg",
+      "identity": "Victor Stone",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [
+        "https://www.dc.com/characters/cyborg"
+      ],
+      "dimensions": {},
+      "researchNote": "A DC descreve Victor colocando conflitos internos de lado para salvar vidas inocentes e proteger a Terra. Isso sustenta justiça/proteção; empatia foi retirada porque o texto não demonstra diretamente a experiência ou consideração dos sentimentos alheios."
+    },
+    {
+      "apiId": "196",
+      "name": "Cyclops",
+      "identity": "Scott Summers",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "224",
+      "name": "Doctor Fate",
+      "identity": "Kent Nelson",
+      "publisher": "DC Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "226",
+      "name": "Doctor Strange",
+      "identity": "Stephen Strange",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "251",
+      "name": "Falcon",
+      "identity": "Sam Wilson",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
+    },
+    {
+      "apiId": "259",
+      "name": "Firestar",
+      "identity": "Angelica Jones",
+      "publisher": "Marvel Comics",
+      "continuity": "Continuidade e recorte narrativo ainda precisam de validação específica antes de receber qualquer pontuação.",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 e seleção editorial do lote 001. Confirmar continuidade e encarnação em fontes narrativas antes de pontuar.",
+      "dossier": "001",
+      "status": "provisional-placeholder-not-comparable",
+      "sources": [],
+      "dimensions": {},
+      "researchNote": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada."
     }
   ],
   "catalogPolicy": {
     "selection": "Famous, widely recognizable characters across comics, anime, films, television and games; obscure and minor characters excluded.",
     "curatedAt": "2026-12-18",
     "selectionNote": "Fame shortlist informed by public recognition/popularity research; inclusion in the quiz still requires good/neutral catalog alignment and usable narrative evidence."
+  },
+  "integration": {
+    "batch": "hero-dossiers-001",
+    "status": "integrated-unscored-pending-evidence-validation",
+    "scoringRubric": "research/ESCALA-PONTUACAO-PSICOLOGICA-001.md",
+    "note": "All 50 selected hero identities are represented. Provisional suggested numbers were intentionally not imported; all records from this batch remain non-comparable until evidence and continuity meet the rubric."
   }
 }
