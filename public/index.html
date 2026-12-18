@@ -141,11 +141,13 @@ async function loadCharacterCatalog(){
     const alignment=String(catalogById.get(String(profile.apiId))?.biography?.alignment||"").trim().toLowerCase();
     return alignment==="good"||alignment==="neutral";
    });
-   narrativeProfileCount=eligibleProfiles.length;
-   characters=eligibleProfiles.map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))));
-   if(characters.length<3)throw new Error("Não há personagens suficientes com alinhamento bom ou neutro e dossiê narrativo.");
+   characters=eligibleProfiles
+    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))))
+    .filter(profile=>profile.validDimensionCount>0);
+   narrativeProfileCount=characters.length;
+   if(characters.length<3)throw new Error("Não há personagens suficientes com alinhamento bom ou neutro e evidências narrativas utilizáveis.");
    catalogLoaded=true;
-   status.textContent=`${characters.length} personagens elegíveis · alinhamento bom ou neutro · evidências ausentes tratadas como desconhecidas`;
+   status.textContent=`${characters.length} personagens comparáveis · alinhamento bom ou neutro · somente dimensões com evidência válida`;
    return true;
   }catch(error){
    characters=[];
