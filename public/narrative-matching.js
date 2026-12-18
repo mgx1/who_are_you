@@ -1,4 +1,5 @@
-export const MIN_COMMON_DIMENSIONS = 3;
+export const MIN_COMMON_DIMENSIONS = 0;
+export const PROFILE_DIMENSION_COUNT = 8;
 
 const CONFIDENCE_WEIGHTS = { high: 1, medium: 0.75, low: 0.5, "very-low": 0.25 };
 const EVIDENCE_WEIGHTS = { L1: 1, L2: 0.8, L3: 0.55, "L2/L3": 0.65 };
@@ -55,10 +56,17 @@ export function buildNarrativeProfile(profile, catalogCharacter = null) {
   };
 }
 
+/**
+ * Ranks every supplied profile. Missing dimensions are unknown, never mismatches.
+ * Raw affinity is calculated only from evidenced dimensions. To avoid sparse profiles
+ * receiving extreme scores from one lucky match, their raw affinity is shrunk toward
+ * the per-answer mean of profiles with at least three comparable dimensions.
+ * Coverage is a reliability indicator, not a bonus or penalty: it controls only how
+ * far a partial observation may move away from the neutral cohort baseline.
+ */
 export function rankNarrativeProfiles(userTraits, profiles, minimum = MIN_COMMON_DIMENSIONS) {
-  const ranked = [];
-  for (const profile of profiles) {
-    if (profile.continuityEligible === false) continue;
+  const dimensionCount = Math.max(1, Object.keys(userTraits || {}).length || PROFILE_DIMENSION_COUNT);
+  const scored = profiles.map(profile => {
     const shared = Object.entries(profile.dimensions || {})
       .filter(([key, dimension]) => Number.isFinite(userTraits[key]) && isUsableDimension(dimension, profile.sources || []))
       .map(([key, dimension]) => ({
@@ -72,21 +80,50 @@ export function rankNarrativeProfiles(userTraits, profiles, minimum = MIN_COMMON
         rationale: dimension.rationale,
         sources: dimension.sources || profile.sources || []
       }));
-    if (shared.length < minimum) continue;
     const totalWeight = shared.reduce((sum, item) => sum + item.weight, 0);
-    if (!totalWeight) continue;
-    const weightedMeanAbsoluteGap = shared.reduce((sum, item) => sum + item.weight * item.gap, 0) / totalWeight;
-    const affinity = 100 * Math.exp(-0.5 * (weightedMeanAbsoluteGap / 25) ** 2);
-    const evidenceConfidence = totalWeight / shared.length;
-    ranked.push({
+    const weightedMeanAbsoluteGap = totalWeight
+      ? shared.reduce((sum, item) => sum + item.weight * item.gap, 0) / totalWeight
+      : null;
+    const rawAffinity = weightedMeanAbsoluteGap === null
+      ? null
+      : 100 * Math.exp(-0.5 * (weightedMeanAbsoluteGap / 25) ** 2);
+    return {
       ...profile,
-      score: affinity,
-      meanAbsoluteGap: weightedMeanAbsoluteGap,
       coverage: shared.length,
-      coverageLabel: `${shared.length}/8 dimensões`,
-      evidenceConfidence,
+      coverageLabel: `${shared.length}/${dimensionCount} dimensões`,
+      evidenceConfidence: shared.length ? totalWeight / shared.length : 0,
+      meanAbsoluteGap: weightedMeanAbsoluteGap,
+      rawAffinity,
       shared: shared.sort((a, b) => a.gap - b.gap)
-    });
-  }
-  return ranked.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name) || a.apiId.localeCompare(b.apiId));
+    };
+  });
+
+  // Use adequately observed profiles to estimate what "unknown" should score
+  // for this particular answer vector. This avoids assigning missing data a fake 50
+  // on any personality dimension and avoids rewarding or punishing absent fields.
+  const priorPool = scored.filter(item => item.coverage >= Math.min(3, dimensionCount) && Number.isFinite(item.rawAffinity));
+  const priorScore = priorPool.length
+    ? priorPool.reduce((sum, item) => sum + item.rawAffinity, 0) / priorPool.length
+    : 50;
+
+  const ranked = scored.map(item => {
+    const coverageFactor = Math.min(1, item.coverage / dimensionCount);
+    const score = item.rawAffinity === null
+      ? priorScore
+      : priorScore + (item.rawAffinity - priorScore) * coverageFactor;
+    return {
+      ...item,
+      score: Math.max(0, Math.min(100, score)),
+      neutralBaseline: priorScore,
+      coverageFactor
+    };
+  });
+
+  return ranked.sort((a, b) =>
+    b.score - a.score ||
+    b.evidenceConfidence - a.evidenceConfidence ||
+    b.coverage - a.coverage ||
+    a.name.localeCompare(b.name) ||
+    a.apiId.localeCompare(b.apiId)
+  );
 }
