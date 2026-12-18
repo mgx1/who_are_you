@@ -102,7 +102,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 </div>
 <script type="module">
 import { dimensions, questions } from "/quiz-data.js";
-import { buildNarrativeProfile, rankNarrativeProfiles } from "/narrative-matching.js";
+import { MIN_COMMON_DIMENSIONS, buildNarrativeProfile, rankNarrativeProfiles } from "/narrative-matching.js";
 
 let characters=[];
 let narrativeProfileCount=0;
@@ -138,7 +138,7 @@ async function loadCharacterCatalog(){
   narrativeProfileCount=narrativeData.profiles.length;
   characters=narrativeData.profiles
    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))||null))
-   .filter(profile=>profile.continuityEligible&&profile.validDimensionCount>=3);
+   .filter(profile=>profile.continuityEligible&&profile.validDimensionCount>=MIN_COMMON_DIMENSIONS);
   if(characters.length<3)throw new Error("Ainda não há perfis com pelo menos três dimensões narrativas válidas.");
   catalogLoaded=true;
   status.textContent=`${characters.length} personagens elegíveis · ${narrativeProfileCount} dossiês revisados · somente evidências narrativas`;
@@ -169,7 +169,7 @@ function calculate(){
  const stats=Object.fromEntries(dimensions.map(d=>{let mean=0,variance=0;questions.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});return [d,{mean,sd:Math.sqrt(variance)||1}];}));
  const zScores=Object.fromEntries(dimensions.map(d=>[d,(raw[d]-stats[d].mean)/(stats[d].sd||1)]));
  const traits=Object.fromEntries(dimensions.map(d=>[d,Math.round(100/(1+Math.exp(-zScores[d])))]));
- const ranked=rankNarrativeProfiles(traits,characters,3);
+ const ranked=rankNarrativeProfiles(traits,characters,MIN_COMMON_DIMENSIONS);
  if(!ranked.length)throw new Error("Nenhum personagem tem três dimensões narrativas válidas em comum com suas respostas. A base precisa de mais evidências.");
  const top=ranked[0],pct=Math.round(top.score);
  const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:traits[d],meaning:traitMeaning[d][traits[d]>=60?"high":"low"],evidence:evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
