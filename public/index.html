@@ -138,12 +138,12 @@ async function loadCharacterCatalog(){
    if(!narrativeResponse.ok||!Array.isArray(narrativeData.profiles))throw new Error("Os perfis narrativos não foram carregados.");
    const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
    characters=narrativeData.profiles
+    .filter(profile=>catalogById.get(String(profile.apiId))?.biography?.alignment==="good")
     .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))));
    narrativeProfileCount=characters.length;
-   if(characters.length!==narrativeData.profiles.length)throw new Error("Nem todos os perfis cadastrados foram carregados.");
-   if(characters.length<3)throw new Error("Não há personagens suficientes no cadastro.");
+   if(characters.length<3)throw new Error("Não há heróis suficientes no cadastro.");
    catalogLoaded=true;
-   status.textContent=`${characters.length} personagens cadastrados · todos participam do ranking · perfis incompletos recebem referência neutra sem inventar dimensões`;
+   status.textContent=`${characters.length} heróis cadastrados · somente personagens com alinhamento heroico participam do ranking · perfis incompletos recebem referência neutra sem inventar dimensões`;
    return true;
   }catch(error){
    characters=[];
