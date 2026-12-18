@@ -95,6 +95,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <section class="insight"><h3>O PERFIL DO PERSONAGEM</h3><div id="characterReading"></div></section>
       <div class="stats" id="stats"></div>
       <div class="alt-results"><h3>OUTRAS VERSÕES DO SEU DESTINO</h3><div id="alternatives"></div></div>
+      <div class="alt-results"><details id="fullCatalog"><summary style="cursor:pointer;font-weight:800">VER OS 400 PERSONAGENS DO CATÁLOGO</summary><p id="catalogExplanation" style="font-size:13px;line-height:1.6;color:#393346">Todos os personagens permanecem no catálogo. Perfis sem evidência aparecem identificados como não estimáveis, sem receber notas inventadas.</p><div id="allCharacters" style="max-height:520px;overflow:auto"></div></details></div>
       <div class="result-actions"><button class="btn" id="restart">REFAZER TESTE ↻</button><button class="btn secondary" id="share">COMPARTILHAR RESULTADO</button></div>
     </section>
   </main>
@@ -232,6 +233,9 @@ function showResult(){
  const chosen=r.userTraits.slice(0,4);
  $("stats").innerHTML=chosen.map(t=>`<div class="stat"><div class="stat-head"><span>${escapeHtml(t.label)}</span><span>${t.value}%</span></div><div class="bar"><i style="width:${t.value}%"></i></div></div>`).join("");
  $("alternatives").innerHTML=r.ranked.slice(1,4).map(item=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões</small></span><span>${Math.round(item.score)}%</span></div>`).join("");
+ const noEvidence=r.ranked.filter(item=>item.coverage===0).length;
+ $("catalogExplanation").textContent=`Todos os ${r.ranked.length} personagens continuam disponíveis. ${noEvidence} ainda não têm evidência narrativa suficiente para estimar uma afinidade individual; eles não foram excluídos nem receberam características inventadas.`;
+ $("allCharacters").innerHTML=r.ranked.map((item,index)=>`<div class="alt"><span>${index+1}. ${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.coverage===0?"sem evidência — não estimável":item.coverage<8?"evidência parcial":"evidência completa"}</small></span><span>${item.coverage===0?"—":Math.round(item.score)+"%"}</span></div>`).join("");
  $("progress").style.width="100%";show("result");
 }
 $("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert("Não foi possível carregar o catálogo completo de personagens. Verifique a conexão e tente novamente.");return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
