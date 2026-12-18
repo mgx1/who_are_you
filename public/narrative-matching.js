@@ -111,10 +111,11 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
   const ranked = scored.map(item => {
     // Earlier calibration shrank a one-dimension profile to ~35% of its observed
     // affinity difference. That made partial dossiers almost unable to win.
-    // Keep a 75% floor while retaining a small reliability distinction by coverage.
+    // Raise the one-dimension floor from ~35% to ~68%: a meaningful boost,
+    // while still shrinking sparse evidence more than a complete dossier.
     const coverageFactor = item.coverage === 0
       ? 0
-      : 0.75 + 0.25 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
+      : 0.5 + 0.5 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
     const score = item.rawAffinity === null
       ? priorScore
       : priorScore + (item.rawAffinity - priorScore) * coverageFactor;
