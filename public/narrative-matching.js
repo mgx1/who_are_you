@@ -111,16 +111,16 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
     : 50;
 
   const ranked = scored.map(item => {
-    // Ordinary one-dimension dossiers retain ~51.5% of their observed affinity
-    // difference. A profile with questions written specifically for it receives
-    // a 75% minimum, calibrated in a 50,000-response simulation.
+    // Ordinary partial dossiers retain the standard coverage factor. Questions
+    // written specifically for a profile may raise that factor to a 50% floor,
+    // but never reduce the normal reliability adjustment.
     const standardCoverageFactor = item.coverage === 0
       ? 0
       : 0.25 + 0.75 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
     // Character-targeted questions are intentionally more influential for the
     // exact profile they were written for. Simulation calibrated this at 0.75.
     const coverageFactor = item.comparisonMode === "character-targeted-questions"
-      ? Math.max(standardCoverageFactor, 0.75)
+      ? Math.max(standardCoverageFactor, 0.5)
       : standardCoverageFactor;
     const score = item.rawAffinity === null
       ? priorScore

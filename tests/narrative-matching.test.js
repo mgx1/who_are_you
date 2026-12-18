@@ -200,6 +200,51 @@ test("perfis-alvo usam traços derivados das perguntas específicas sem afetar o
   assert.equal(ranked.find(item => item.apiId === "999").comparisonMode, "starred-questions");
   assert.equal(ranked.find(item => item.apiId === "8").shared[0].value, 90);
   assert.equal(ranked.find(item => item.apiId === "28").shared[0].value, 90);
-  assert.equal(ranked.find(item => item.apiId === "8").coverageFactor, 0.75);
-  assert.equal(ranked.find(item => item.apiId === "28").coverageFactor, 0.75);
+  assert.ok(Math.abs(ranked.find(item => item.apiId === "8").coverageFactor - (0.25 + 0.75 * Math.sqrt(1 / 8))) < 1e-9);
+  assert.ok(Math.abs(ranked.find(item => item.apiId === "28").coverageFactor - (0.25 + 0.75 * Math.sqrt(2 / 8))) < 1e-9);
+});
+
+
+test("perguntas direcionadas nunca recebem influência inferior ao piso de 50%", () => {
+  const wideTraits = { ...traits, ...Object.fromEntries(Array.from({ length: 24 }, (_, i) => [`extra_${i}`, 50])) };
+  const profile = buildNarrativeProfile({
+    apiId: "wide-target", name: "Alvo", sources: ["https://example.com/source"],
+    dimensions: { coragem: evidence(80) }
+  });
+  const ranked = rankNarrativeProfiles(wideTraits, [profile], {
+    partialUserTraitsByProfile: { "wide-target": { ...wideTraits, coragem: 80 } }
+  });
+  assert.equal(ranked[0].comparisonMode, "character-targeted-questions");
+  assert.equal(ranked[0].coverageFactor, 0.5);
+});
+
+test("aproximar uma dimensão do perfil não reduz sua afinidade bruta", () => {
+  const profile = buildNarrativeProfile({
+    apiId: "mono", name: "Monotônico", sources: ["https://example.com/source"],
+    dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(80)]))
+  });
+  const farther = rankNarrativeProfiles({ ...traits, coragem: 10 }, [profile])[0];
+  const closer = rankNarrativeProfiles({ ...traits, coragem: 70 }, [profile])[0];
+  assert.ok(closer.rawAffinity > farther.rawAffinity);
+  assert.ok(closer.score > farther.score);
+});
+
+test("ordem de entrada dos perfis não altera ranking sem empates", () => {
+  const profiles = [
+    buildNarrativeProfile({ apiId: "a", name: "A", sources: ["https://example.com/source"], dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(90)])) }),
+    buildNarrativeProfile({ apiId: "b", name: "B", sources: ["https://example.com/source"], dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(50)])) }),
+    buildNarrativeProfile({ apiId: "c", name: "C", sources: ["https://example.com/source"], dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(10)])) })
+  ];
+  const first = rankNarrativeProfiles(traits, profiles).map(item => item.apiId);
+  const reversed = rankNarrativeProfiles(traits, [...profiles].reverse()).map(item => item.apiId);
+  assert.deepEqual(first, reversed);
+});
+
+test("empates exatos são resolvidos deterministicamente pelo nome e ID", () => {
+  const profiles = ["Zeta", "Alpha"].map(name => buildNarrativeProfile({
+    apiId: name, name, sources: ["https://example.com/source"],
+    dimensions: Object.fromEntries(Object.keys(traits).map(key => [key, evidence(50)]))
+  }));
+  assert.equal(rankNarrativeProfiles(traits, profiles)[0].name, "Alpha");
+  assert.equal(rankNarrativeProfiles(traits, [...profiles].reverse())[0].name, "Alpha");
 });
