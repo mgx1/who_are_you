@@ -431,6 +431,14 @@
           "https://www.dc.com/graphic-novels/teen-titans-beast-boy"
         ],
         "note": "A DC descreve Garfield como otimista, sociável e capaz de manter o moral do grupo; a graphic novel explora pertencimento e amizade. Esses traços e temas não demonstram por si só padrão decisório em nenhuma dimensão do quiz. Manter null."
+      },
+      "researchPass7": {
+        "reviewed": true,
+        "decision": "no-score-temperament-not-behavior",
+        "sources": [
+          "https://www.dc.com/characters/beast-boy"
+        ],
+        "note": "A descrição oficial de Garfield destaca otimismo, humor e sociabilidade. Esses elementos descrevem temperamento, mas não demonstram como ele decide diante de dilemas de lealdade, justiça ou empatia. Manter null."
       }
     },
     {
@@ -650,6 +658,16 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass7": {
+        "reviewed": true,
+        "decision": "no-score-narrative-context-only",
+        "sources": [
+          "https://www.marvel.com/watch/digital-series/character-profile/black-widow",
+          "https://www.marvel.com/comics/discover/702/declan-shalveys-top-picks",
+          "https://prhcomics.com/wp-content/uploads/2021/10/2021-11_November_PREVIEWS2021002_FINAL.pdf"
+        ],
+        "note": "As fontes editoriais descrevem Natasha como espiã de longa trajetória, com segredos que a colocam em conflito com antigos aliados da S.H.I.E.L.D.; em Black Widow (2021) #14 ela luta para proteger pessoas em San Francisco. O material indica conflito entre autonomia, passado e proteção de terceiros, mas sinopses promocionais não permitem uma pontuação estável de independência, lealdade ou empatia. Manter null."
       }
     },
     {
@@ -720,6 +738,16 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass7": {
+        "reviewed": true,
+        "decision": "no-score-specific-plot-context",
+        "sources": [
+          "https://www.dc.com/comics/legion-of-super-heroes-in-the-31st-century-2007/legion-of-super-heroes-in-the-31st-century-9",
+          "https://www.dc.com/comics/legion-of-super-heroes-in-the-31st-century-2007/legion-of-super-heroes-in-the-31st-century-18",
+          "https://www.dc.com/comics/adventure-comics-2009/adventure-comics-9"
+        ],
+        "note": "As sinopses oficiais mostram Brainiac 5 investigando um segredo familiar ligado ao antepassado Brainiac, tentando reparar o dano e enfrentando um cenário em que pode ter de abrir mão de seu lugar na Legião para provar sua tese científica. Há decisões com custo e conflito entre pertencimento e convicção, mas os resumos não bastam para inferir uma nota estável de estratégia, lealdade ou independência. Manter null."
       }
     },
     {
@@ -1131,6 +1159,15 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass7": {
+        "reviewed": true,
+        "decision": "no-score-motivation-not-trait",
+        "sources": [
+          "https://acecomics.co.uk/illuminationsfiles/illuminations-2015-09.pdf",
+          "https://www.marvel.com/comics/series/19560/drax_2015_-_2016"
+        ],
+        "note": "A sinopse editorial de Drax (2015) descreve uma busca de vingança contra Thanos que domina sua missão pessoal, ao mesmo tempo em que mostra que força e desejo de vingança não bastam para conduzir a missão. Isso é motivação localizada, não evidência de justiça ou coragem como traços estáveis. Manter null."
       }
     },
     {
@@ -1191,6 +1228,14 @@
         "reviewed": true,
         "decision": "no-new-score",
         "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      },
+      "researchPass7": {
+        "reviewed": true,
+        "decision": "continuity-evidence-needs-verification",
+        "sources": [
+          "https://www.marvel.com/comics/discover/2434/the-krakoan-era-finale"
+        ],
+        "note": "O material oficial sobre o fim da Era Krakoana situa Firestar entre os X-Men durante o conflito contra Orchis, mas a sinopse coletiva não descreve suficientemente suas escolhas individuais. Não inferir lealdade, coragem ou justiça apenas por sua presença na equipe ou por seu papel em uma missão secreta. Manter null até localizar cenas específicas de Angelica Jones."
       }
     }
   ],
