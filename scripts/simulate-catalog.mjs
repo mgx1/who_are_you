@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { dimensions, questions } from "../public/quiz-data.js";
-import { MIN_COMMON_DIMENSIONS, buildNarrativeProfile, rankNarrativeProfiles } from "../public/narrative-matching.js";
+import { buildNarrativeProfile, rankNarrativeProfiles } from "../public/narrative-matching.js";
 
 const RUNS = Math.max(1000, Math.min(250000, Number(process.env.SIM_RUNS || 50000)));
 const average = values => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0;
@@ -30,7 +30,7 @@ function getTraits(random, stats) {
   }));
 }
 
-function seededRandom(seed = 20261217) {
+function seededRandom(seed = 20261218) {
   let state = seed >>> 0;
   return () => {
     state = (1664525 * state + 1013904223) >>> 0;
@@ -39,23 +39,25 @@ function seededRandom(seed = 20261217) {
 }
 
 const profileData = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
-if (!Array.isArray(profileData.profiles)) throw new Error("Dataset de perfis narrativos inválido.");
-const characters = profileData.profiles
-  .map(profile => buildNarrativeProfile(profile))
-  .filter(profile => profile.continuityEligible && profile.validDimensionCount >= MIN_COMMON_DIMENSIONS);
-if (!characters.length) throw new Error("Nenhum perfil tem pelo menos três dimensões narrativas válidas e continuidade delimitada.");
+if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 400) {
+  throw new Error("O dataset precisa conter exatamente os 400 dossiês esperados.");
+}
+const characters = profileData.profiles.map(profile => buildNarrativeProfile(profile));
+if (characters.length !== 400) throw new Error("O ranking deve receber todos os 400 personagens.");
 
 const stats = questionStats();
 const random = seededRandom();
 const wins = new Map();
 const coverageCounts = new Map();
 const topScores = [];
+let rankedCount = 0;
 
 for (let run = 0; run < RUNS; run++) {
   const traits = getTraits(random, stats);
-  const ranking = rankNarrativeProfiles(traits, characters, MIN_COMMON_DIMENSIONS);
+  const ranking = rankNarrativeProfiles(traits, characters);
+  if (ranking.length !== 400) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/400`);
+  rankedCount += ranking.length;
   const winner = ranking[0];
-  if (!winner) continue;
   wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
   coverageCounts.set(winner.coverage, (coverageCounts.get(winner.coverage) || 0) + 1);
   topScores.push(winner.score);
@@ -67,11 +69,12 @@ topScores.sort((a, b) => a - b);
 const percentile = p => topScores[Math.floor((topScores.length - 1) * p)];
 console.log("Simulação offline: sem depender da API de catálogo ou de imagens.");
 console.log(`Dossiês narrativos: ${profileData.profiles.length}`);
-console.log(`Perfis elegíveis (mínimo 3 dimensões): ${characters.length}`);
+console.log(`Personagens considerados por resposta: 400/400`);
 console.log(`Simulações: ${RUNS.toLocaleString("pt-BR")}`);
+console.log(`Total de avaliações de perfil: ${rankedCount.toLocaleString("pt-BR")}`);
 console.log(`Personagens diferentes que venceram ao menos uma vez: ${ranking.length}`);
 console.log(`Concentração dos 3 resultados mais frequentes: ${top3Share.toFixed(2)}%`);
-console.log(`Afinidade estimada: P10 ${percentile(.10).toFixed(1)} | mediana ${percentile(.50).toFixed(1)} | P90 ${percentile(.90).toFixed(1)}`);
+console.log(`Afinidade estimada ajustada por cobertura: P10 ${percentile(.10).toFixed(1)} | mediana ${percentile(.50).toFixed(1)} | P90 ${percentile(.90).toFixed(1)}`);
 console.log("Cobertura dos resultados vencedores:");
 for (const [coverage, count] of [...coverageCounts.entries()].sort((a, b) => a[0] - b[0])) {
   console.log(`${coverage}/8 dimensões: ${(count / RUNS * 100).toFixed(2)}%`);
