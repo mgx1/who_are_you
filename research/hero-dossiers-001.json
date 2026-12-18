@@ -34,7 +34,12 @@
         "https://www.dc.com/graphic-novels/alan-scott-the-green-lantern-2023/alan-scott-the-green-lantern"
       ],
       "caveat": "As fontes oficiais descrevem serviço e papel de mentor, mas não oferecem amostra comportamental suficiente para notas.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 30,
@@ -46,7 +51,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 31,
@@ -58,7 +68,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 38,
@@ -66,19 +81,18 @@
       "identity": "Orin",
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
-      "suggested": {
-        "lealdade": 82,
-        "independencia": 78
-      },
-      "levels": {
-        "lealdade": "L2",
-        "independencia": "L3"
-      },
+      "suggested": {},
+      "levels": {},
       "sources": [
         "https://www.dc.com/characters/aquaman"
       ],
-      "caveat": "Lealdade ao povo é inferida da trajetória; independência é inferência editorial. Rever ambas antes de integrar.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A página oficial descreve origem, exílio e reinado, mas não demonstra comportamentos específicos suficientes para lealdade ou independência. As duas notas anteriores foram retiradas por dependerem do papel de rei/ponte entre mundos.",
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "revised",
+        "note": "Duas sugestões retiradas por inferência baseada no papel de rei e ponte entre reinos."
+      }
     },
     {
       "apiId": 40,
@@ -90,7 +104,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 53,
@@ -104,7 +123,12 @@
         "https://www.dc.com/characters/atom"
       ],
       "caveat": "A fonte distingue Ray Palmer de outros Atoms, mas não sustenta notas psicológicas. Não inferir estratégia de ciência ou inteligência.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 63,
@@ -118,7 +142,12 @@
         "https://www.dc.com/characters/batgirl"
       ],
       "caveat": "A página oficial identifica Barbara como heroína autodidata e sobrevivente, mas a evidência consultada não sustenta ainda pontuação por dimensão.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 66,
@@ -128,20 +157,23 @@
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
       "suggested": {
         "independencia": 88,
-        "justica": 82,
         "empatia": 84
       },
       "levels": {
         "independencia": "L1",
-        "justica": "L2",
         "empatia": "L1"
       },
       "sources": [
         "https://www.dc.com/characters/cassandra-cain",
         "https://www.dc.com/blog/2025/01/21/the-birds-of-prey-go-all-in-on-compassion"
       ],
-      "caveat": "Independência: rompeu com o controle abusivo do pai. Empatia: decisão específica de libertar uma criatura controlada. Não generalizar sem outras histórias.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A ruptura com o controle abusivo do pai sustenta independência. A decisão de libertar uma criatura controlada sustenta empatia em uma situação específica. A nota de justiça foi retirada: reconhecer o bem e o mal não basta para pontuar justiça.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "revised",
+        "note": "Justiça removida; independência e empatia mantidas."
+      }
     },
     {
       "apiId": 68,
@@ -160,8 +192,13 @@
       "sources": [
         "https://www.dc.com/characters/stephanie-brown"
       ],
-      "caveat": "Decisão de sabotar os crimes do pai e procurar responsabilização. Não generalizar para todas as relações familiares.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A personagem age por conta própria para frustrar os crimes do pai e envia informações às autoridades para responsabilizá-lo. Evidência específica, não generalizável a todas as relações familiares.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 69,
@@ -175,7 +212,12 @@
         "https://www.dc.com/characters/earth-12"
       ],
       "caveat": "Terry McGinnis deve ser tratado na continuidade Batman Beyond/Earth-12. A fonte encontrada identifica o sucessor, mas ainda não sustenta nota psicológica.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 70,
@@ -194,8 +236,13 @@
       "sources": [
         "https://www.dc.com/characters/batman"
       ],
-      "caveat": "A DC descreve a decisão de impedir que outros sofram a mesma tragédia e planos de contingência. Confirmar com histórias; não confundir preparação com controle emocional.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A DC relaciona a missão de Bruce à prevenção de tragédias semelhantes à de seus pais e descreve planos de contingência para cenários extremos. Estratégia tem apoio explícito; justiça continua sendo uma leitura de sua motivação protetiva. Valores ainda precisam de calibração na escala.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "retained-with-better-grounding",
+        "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      }
     },
     {
       "apiId": 71,
@@ -212,8 +259,13 @@
       "sources": [
         "https://www.dc.com/characters/nightwing"
       ],
-      "caveat": "Dick decide seguir seu próprio caminho e evitar reproduzir o isolamento e controle de Bruce. A nota representa independência, não rebeldia geral.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A DC descreve Dick deixando de ser coadjuvante de Batman, seguindo caminho próprio e evitando reproduzir o estilo controlador e solitário de Bruce. Evidência consistente para independência.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "retained-with-better-grounding",
+        "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      }
     },
     {
       "apiId": 73,
@@ -222,18 +274,21 @@
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
       "suggested": {
-        "independencia": 86,
         "justica": 84
       },
       "levels": {
-        "independencia": "L1",
         "justica": "L2"
       },
       "sources": [
         "https://www.dc.com/characters/batwoman"
       ],
-      "caveat": "Independência baseada na decisão de deixar West Point sem ocultar sua identidade; justiça baseada na caracterização editorial. Validar continuidade.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A página oficial descreve Kate Kane como alguém que combate a injustiça. A nota de independência foi retirada porque a justificativa anterior dependia de material de adaptação televisiva, não da continuidade dos quadrinhos usada no perfil.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "revised",
+        "note": "Independência removida por contaminação de adaptação televisiva; justiça mantida."
+      }
     },
     {
       "apiId": 75,
@@ -247,7 +302,12 @@
         "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
       ],
       "caveat": "O material localizado é perfil de X-Men '97/RPG e não pode ser transferido para a continuidade principal dos quadrinhos. Manter separado até decidir a versão.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 76,
@@ -261,7 +321,12 @@
         "https://www.dc.com/characters/beast-boy"
       ],
       "caveat": "A DC descreve otimismo, sociabilidade e humor; esses traços não correspondem automaticamente às oito dimensões do quiz. Não pontuar sem comportamento decisório específico.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 78,
@@ -273,7 +338,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 79,
@@ -285,7 +355,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 92,
@@ -297,7 +372,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 96,
@@ -309,7 +389,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 97,
@@ -323,7 +408,12 @@
         "https://www.dc.com/characters/black-canary"
       ],
       "caveat": "A fonte oficial recuperada para Black Canary identifica Dinah Lance, não confirma de forma suficiente a identidade Laurel Lance do registro 97. Não reutilizar até resolver a divergência.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 98,
@@ -337,7 +427,12 @@
         "https://www.dc.com/characters/black-canary"
       ],
       "caveat": "A fonte oficial recuperada descreve Dinah Lance, mas não resolve claramente a versão Dinah Drake Lance do registro 98. Fixar continuidade e identidade antes de pontuar.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 102,
@@ -349,7 +444,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 103,
@@ -366,8 +466,13 @@
       "sources": [
         "https://www.dc.com/characters/black-lightning"
       ],
-      "caveat": "A fonte descreve atuação contra crime e corrupção e fortalecimento comunitário. Não inferir empatia universal nem estratégia a partir de sua profissão.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A DC descreve Jefferson combatendo crime e corrupção e buscando fortalecer a comunidade, não apenas punir criminosos. Boa sustentação para justiça; não inferir empatia ou estratégia automaticamente.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "retained-with-better-grounding",
+        "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      }
     },
     {
       "apiId": 106,
@@ -379,7 +484,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 107,
@@ -391,7 +501,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 115,
@@ -403,7 +518,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 126,
@@ -417,7 +537,12 @@
         "https://www.dc.com/characters/blue-beetle"
       ],
       "caveat": "A página oficial identifica Jaime Reyes como defensor da cidade natal; buscar decisões concretas antes de pontuar.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 137,
@@ -429,7 +554,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 140,
@@ -441,7 +571,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 142,
@@ -458,8 +593,13 @@
       "sources": [
         "https://www.dc.com/characters/bumblebee"
       ],
-      "caveat": "A DC caracteriza Karen Beecher como leal de forma explícita. Uma única caracterização editorial pede validação com histórias.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A DC caracteriza Karen Beecher explicitamente como inabalavelmente leal e capaz de se adaptar ao que a missão exige. A dimensão tem suporte editorial, mas o valor numérico ainda é provisório.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "retained-with-better-grounding",
+        "note": "A dimensão permanece com justificativa editorial mais específica. Pontuação numérica ainda provisória."
+      }
     },
     {
       "apiId": 148,
@@ -471,7 +611,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 149,
@@ -483,7 +628,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 150,
@@ -495,7 +645,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 151,
@@ -507,7 +662,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 156,
@@ -516,18 +676,21 @@
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
       "suggested": {
-        "empatia": 82,
         "justica": 86
       },
       "levels": {
-        "empatia": "L2",
         "justica": "L2"
       },
       "sources": [
         "https://www.dc.com/characters/shazam"
       ],
-      "caveat": "Fonte descreve o compromisso de ajudar pessoas necessitadas e impedir o mal, mas de forma genérica. Notas provisórias; procurar decisões concretas.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A página oficial descreve Billy como campeão chamado a impedir o mal. Empatia foi retirada: a referência genérica a pessoas necessitadas não demonstra por si só padrão empático. Buscar decisões concretas para validar justiça.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "revised",
+        "note": "Empatia removida por falta de comportamento específico; justiça mantida."
+      }
     },
     {
       "apiId": 157,
@@ -539,7 +702,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 160,
@@ -551,7 +719,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 180,
@@ -563,7 +736,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 185,
@@ -575,7 +753,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 194,
@@ -584,18 +767,21 @@
       "publisher": "DC Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
       "suggested": {
-        "empatia": 82,
         "justica": 84
       },
       "levels": {
-        "empatia": "L2",
         "justica": "L2"
       },
       "sources": [
         "https://www.dc.com/characters/cyborg"
       ],
-      "caveat": "A DC descreve Victor deixando conflitos internos de lado para salvar inocentes e proteger a Terra. Coragem não deve ser inferida de capacidades físicas.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A DC descreve Victor colocando conflitos internos de lado para salvar vidas inocentes e proteger a Terra. Isso sustenta justiça/proteção; empatia foi retirada porque o texto não demonstra diretamente a experiência ou consideração dos sentimentos alheios.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "revised",
+        "note": "Empatia removida; ação de salvar inocentes sustenta apenas justiça/proteção."
+      }
     },
     {
       "apiId": 196,
@@ -607,7 +793,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 201,
@@ -616,18 +807,21 @@
       "publisher": "Marvel Comics",
       "continuity": "A fixar antes de pontuar quando houver versões/adaptações",
       "suggested": {
-        "justica": 94,
-        "lealdade": 76
+        "justica": 94
       },
       "levels": {
-        "justica": "L2",
-        "lealdade": "L3"
+        "justica": "L2"
       },
       "sources": [
         "https://latency.marvel.com/comics/discover/877/daredevil-legacy"
       ],
-      "caveat": "Justiça baseada em caracterização editorial; lealdade é inferência mais fraca da defesa comunitária. Não pontuar coragem pelo codinome.",
-      "status": "provisional-suggestions-review-required"
+      "caveat": "A Marvel caracteriza Matt como advogado e vigilante com paixão por justiça e defensor de Hell's Kitchen. A nota de lealdade foi retirada por ser inferência a partir de defesa comunitária. O valor 94 é provisório e exige calibração contra a escala do quiz.",
+      "status": "provisional-suggestions-review-required",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "revised",
+        "note": "Lealdade removida por inferência comunitária; justiça mantida."
+      }
     },
     {
       "apiId": 209,
@@ -639,7 +833,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 224,
@@ -651,7 +850,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 226,
@@ -663,7 +867,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 228,
@@ -675,7 +884,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 234,
@@ -687,7 +901,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 236,
@@ -699,7 +918,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 251,
@@ -711,7 +935,12 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     },
     {
       "apiId": 259,
@@ -723,7 +952,19 @@
       "levels": {},
       "sources": [],
       "caveat": "Sem evidência narrativa específica suficiente nesta primeira passagem. Manter todas as dimensões como null; próxima pesquisa deve buscar decisões, relações e conflitos em continuidade delimitada.",
-      "status": "research-incomplete-no-score"
+      "status": "research-incomplete-no-score",
+      "reviewPass2": {
+        "reviewed": true,
+        "decision": "no-new-score",
+        "note": "A segunda passagem não localizou evidência narrativa suficientemente específica e compatível com a continuidade selecionada para acrescentar uma dimensão. Manter null."
+      }
     }
-  ]
+  ],
+  "reviewPass2": {
+    "date": "2026-12-18",
+    "reviewedProfiles": 50,
+    "profilesWithSuggestions": 10,
+    "dimensionSuggestions": 13,
+    "policy": "Retirar dimensões cuja justificativa dependa apenas de função, rótulo heroico, posição social, adaptação não correspondente ou inferência genérica. Nenhuma nota integrada."
+  }
 }
