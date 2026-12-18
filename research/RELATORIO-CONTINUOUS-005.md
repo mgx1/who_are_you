@@ -25,7 +25,7 @@ O objetivo desta rodada é terminar com um perfil utilizável para cada um dos 5
 
 ## Passagem média — início
 
-Seis personagens já receberam uma revisão inicial com fontes oficiais/editoriais: Klaw, Krypto, Kyle Rayner, Kylo Ren, Legion e Lobo. As fontes e ressalvas estão registradas no JSON. Os outros 44 seguem na fila de pesquisa; nenhum score foi fechado nesta etapa.
+Onze personagens já receberam uma revisão inicial com fontes oficiais/editoriais: Kingpin, Klaw, Krypto, Kyle Rayner, Kylo Ren, Legion, Lobo, Luke Cage, Man-Bat, Mephisto e Mera. As fontes e ressalvas estão registradas no JSON. Os outros 39 seguem na fila de pesquisa; nenhum score foi fechado nesta etapa.
 
 ## Passagem detalhada
 
