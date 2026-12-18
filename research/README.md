@@ -78,3 +78,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 
 - [Escala de Pontuação Psicológica — 001](./ESCALA-PONTUACAO-PSICOLOGICA-001.md): critérios de evidência e âncoras das oito dimensões.
 - [Integração do Lote de Heróis 001](./INTEGRACAO-HERO-BATCH-001.md): 50 identidades integradas sem importar pontuações provisórias.
+
+- [Relatório de Dossiês de Heróis — Passagem 009](./RELATORIO-HERO-DOSSIERS-009.md): revisão de Ben 10, as duas Canários Negros, Jefferson Pierce e Buffy; sem novas pontuações, com alertas de identidade e continuidade.
