@@ -65,3 +65,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Relatório de Dossiês de Heróis — Passagem 003](./RELATORIO-HERO-DOSSIERS-003.md): nova pesquisa documental de 11 perfis do lote 001; nenhuma pontuação nova foi atribuída.
 
 - [Relatório de Dossiês de Heróis — Passagem 004](./RELATORIO-HERO-DOSSIERS-004.md): revisão documental de oito perfis do lote 001, com correção explícita da contagem de perfis sem nota.
+
+- [Relatório de Dossiês de Heróis — Passagem 005](./RELATORIO-HERO-DOSSIERS-005.md): revisão documental de quatro perfis, com evidências contextuais e sem novas pontuações.
