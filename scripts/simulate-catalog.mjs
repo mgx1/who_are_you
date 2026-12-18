@@ -73,23 +73,15 @@ function createLatent(mode, run, random) {
 }
 
 const profileData = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
-const eligibility = JSON.parse(await readFile(new URL("../research/hero-eligibility-snapshot-001.json", import.meta.url), "utf8"));
-const selectedIds = new Set(eligibility.selectedHeroIds.map(String));
-if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 138) {
-  throw new Error("O catálogo narrativo precisa conter exatamente os 138 perfis atuais.");
-}
-if (eligibility.catalogProfileCount !== profileData.profiles.length || eligibility.selectedHeroCount !== selectedIds.size) {
-  throw new Error("O snapshot de elegibilidade não corresponde ao catálogo.");
-}
-if (originalQuestions.length !== 22 || starredQuestions.length !== 8 || questions.length !== 30) {
-  throw new Error("O quiz precisa conter exatamente 22 perguntas originais + 8 especiais = 30.");
-}
-const characters = profileData.profiles
-  .filter(profile => selectedIds.has(String(profile.apiId)))
-  .map(profile => buildNarrativeProfile(profile));
-if (characters.length !== eligibility.availableHeroCount || characters.length !== 75) {
-  throw new Error(`O ranking de auditoria deve receber os 75 perfis disponíveis da seleção principal, não ${characters.length}.`);
-}
+const selection = JSON.parse(await readFile(new URL("../public/data/hero-profile-ids.json", import.meta.url), "utf8"));
+const selectedIds = selection.selectedHeroIds.map(String);
+const selectedSet = new Set(selectedIds);
+if (!Array.isArray(profileData.profiles) || profileData.profiles.length !== 141) throw new Error("O catálogo narrativo precisa conter exatamente os 141 heróis selecionados.");
+if (selectedIds.length !== 141 || selectedSet.size !== 141 || profileData.profiles.some(p => !selectedSet.has(String(p.apiId))) || selectedIds.some(id => !profileData.profiles.some(p => String(p.apiId) === id))) throw new Error("O catálogo precisa corresponder exatamente à seleção editorial de 141 IDs.");
+if (originalQuestions.length !== 22 || starredQuestions.length !== 8 || questions.length !== 30) throw new Error("O quiz precisa conter exatamente 22 perguntas originais + 8 especiais = 30.");
+const profilesById = new Map(profileData.profiles.map(p => [String(p.apiId), p]));
+const characters = selectedIds.map(id => buildNarrativeProfile(profilesById.get(id)));
+if (characters.length !== 141) throw new Error(`O ranking precisa receber os 141 heróis selecionados, não ${characters.length}.`);
 if (characters.some(profile => profile.validDimensionCount !== 8)) {
   throw new Error("Todos os heróis elegíveis precisam ter as oito dimensões utilizáveis.");
 }
