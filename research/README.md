@@ -43,6 +43,7 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 
 ## Dossiês narrativos dos heróis selecionados
 - [Lote 001 — 50 identidades: relatório](./RELATORIO-HERO-DOSSIERS-001.md) · [dados JSON](./hero-dossiers-001.json)
+- [Lote 001 — passagem 002: revisão e correção das evidências](./RELATORIO-HERO-DOSSIERS-002.md)
 
 ## Integração de evidências
 - [Integração 001 — quatro dimensões aplicadas e uma adiada](./evidence-integration-001.json) · [relatório](./evidence-integration-001.md)
