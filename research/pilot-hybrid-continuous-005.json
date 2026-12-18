@@ -45,7 +45,9 @@
       "firstAppearance": "Amazing Spider-Man #50 (July, 1967)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://share.marvel.com/comics/discover/2496/superhuman-laws-of-the-marvel-universe"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -61,11 +63,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/2496/superhuman-laws-of-the-marvel-universe",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official synopsis for Devil's Reign describes Fisk's move from crime lord to mayor and his deliberate use of political power and a recruited army against superheroes. This supports strategic planning and control as candidates, but not a stable score across his life.",
+        "openQuestions": "Review Daredevil: Born Again, Devil's Reign, and family-centered stories; distinguish calculated planning from ambition and fear/control.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -889,7 +896,10 @@
       "firstAppearance": "Hero for Hire #1 (1972)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://share.marvel.com/comics/discover/433/luke-cage",
+        "https://share.marvel.com/comics/discover/1120/anthony-del-cols-must-reads"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -905,11 +915,20 @@
       },
       "continuity": "Power Man",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/433/luke-cage",
+            "description": "Official publisher/editorial source"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/1120/anthony-del-cols-must-reads",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official Luke Cage reading list frames him as a defender of New York and presents stories about accountability for past mistakes, protecting loved ones, and deciding where to stand during conflict. These provide concrete leads for justice, loyalty, and responsibility.",
+        "openQuestions": "Review Hero for Hire #1, Avengers: Luke Cage #1, and New Avengers #22; avoid inferring traits from prison history or powers.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1141,7 +1160,9 @@
       "firstAppearance": "Detective Comics #400 (June, 1970)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/comics/man-bat-2021/man-bat-1"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1157,11 +1178,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/comics/man-bat-2021/man-bat-1",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "DC's Man-Bat #1 synopsis describes Kirk Langstrom struggling for years with his monstrous alter ego and serum, reaching a crisis in which he threatens Gotham. This is useful context for control and agency, but the synopsis alone does not establish what choices remain his own.",
+        "openQuestions": "Review Man-Bat (2021) and Detective Comics stories; distinguish Kirk's decisions from serum-driven transformation and impaired agency.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1609,7 +1635,10 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://share.marvel.com/comics/discover/2110/mephisto",
+        "https://share.marvel.com/comics/discover/2503/mephistos-most-impactful-deals"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1625,11 +1654,20 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/2110/mephisto",
+            "description": "Official publisher/editorial source"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/2503/mephistos-most-impactful-deals",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel describes Mephisto as a tempter who bargains with living people and uses contracts to claim souls; its reading list highlights deals involving Johnny Blaze and Doctor Doom's mother. These are direct narrative leads for strategic manipulation and ambition, but the dimension mapping must be validated in the stories.",
+        "openQuestions": "Review the actual bargains and their terms; do not automatically infer low empathy/justice from the villain label.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1645,7 +1683,10 @@
       "firstAppearance": "Aquaman #11 (October, 1963)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/characters/mera",
+        "https://www.dc.com/blog/2011/06/27/dc-comics-the-new-52-aquaman"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -1661,11 +1702,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/mera",
+            "description": "Official publisher/editorial source"
+          },
+          {
+            "url": "https://www.dc.com/blog/2011/06/27/dc-comics-the-new-52-aquaman",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "DC says Mera defends both land and sea, works toward peace between Atlanteans and surface humans, and has operated as a trusted protector alongside Aquaman. The New 52 synopsis also identifies her as an assassin with a complicated past, suggesting version-specific moral tension.",
+        "openQuestions": "Separate mainline Mera from the New 52 assassin framing and verify her choices in Aquaman stories before assigning stable scores.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1890,5 +1940,5 @@
       }
     }
   ],
-  "mediumPassStatus": "6 of 50 have initial official-source reviews recorded; remaining 44 are queued for source research. All 50 have identity/continuity triage."
+  "mediumPassStatus": "11 of 50 have initial official-source reviews recorded; remaining 39 are queued for source research. All 50 have identity/continuity triage."
 }
