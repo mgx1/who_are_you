@@ -191,7 +191,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
       <div id="revealTag" class="reveal-tag">SUA IDENTIDADE NO MULTIVERSO FOI ENCONTRADA</div>
     </div>
   </section>
-  <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A afinidade compara suas respostas com dimensões de personalidade sustentadas por evidências narrativas disponíveis. Não representa probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
+  <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A afinidade compara suas respostas com perfis narrativos e estimativas interpretativas de personagens. As estimativas têm peso reduzido e não representam evidência validada nem probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
 </div>
 <script type="module">
 import { dimensions, questions, originalQuestions, starredQuestions } from "/quiz-v2.js";
@@ -236,7 +236,7 @@ async function loadCharacterCatalog(){
    narrativeProfileCount=characters.length;
    if(characters.length<3)throw new Error("Não há heróis suficientes no cadastro.");
    catalogLoaded=true;
-   status.textContent=`${characters.length} heróis cadastrados · somente personagens com alinhamento heroico participam do ranking · perfis incompletos recebem referência neutra sem inventar dimensões`;
+   status.textContent=`${characters.length} heróis cadastrados · somente personagens com alinhamento heroico participam do ranking · perfis estimados entram com peso reduzido e são identificados como estimativas`;
    return true;
   }catch(error){
    characters=[];
