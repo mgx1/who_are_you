@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { dimensions, questions } from "../public/quiz-data.js";
-import { buildNarrativeProfile, rankNarrativeProfiles } from "../public/narrative-matching.js";
+import { MIN_COMMON_DIMENSIONS, buildNarrativeProfile, rankNarrativeProfiles } from "../public/narrative-matching.js";
 
 const API_URL = process.env.CATALOG_URL || "https://who-are-you.<sua-conta>.workers.dev/api/characters/catalog";
 const RUNS = Math.max(1000, Math.min(250000, Number(process.env.SIM_RUNS || 50000)));
@@ -51,7 +51,7 @@ if (!Array.isArray(profileData.profiles)) throw new Error("Dataset de perfis nar
 const catalogById = new Map(payload.characters.map(character => [String(character.id), character]));
 const characters = profileData.profiles
   .map(profile => buildNarrativeProfile(profile, catalogById.get(String(profile.apiId)) || null))
-  .filter(profile => profile.continuityEligible && profile.validDimensionCount >= 3);
+  .filter(profile => profile.continuityEligible && profile.validDimensionCount >= MIN_COMMON_DIMENSIONS);
 if (!characters.length) throw new Error("Nenhum perfil tem pelo menos três dimensões narrativas válidas.");
 
 const stats = questionStats();
@@ -62,7 +62,7 @@ const topScores = [];
 
 for (let run = 0; run < RUNS; run++) {
   const traits = getTraits(random, stats);
-  const ranking = rankNarrativeProfiles(traits, characters, 3);
+  const ranking = rankNarrativeProfiles(traits, characters, MIN_COMMON_DIMENSIONS);
   const winner = ranking[0];
   if (!winner) continue;
   wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
