@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { buildNarrativeProfile } from "../public/narrative-matching.js";
 
 const dataset = JSON.parse(await readFile(new URL("../public/data/narrative-profiles.json", import.meta.url), "utf8"));
 
@@ -11,8 +12,8 @@ test("dataset contém os oito lotes e IDs sem duplicação", () => {
 });
 
 test("somente perfis com pelo menos três dimensões sustentadas são elegíveis", () => {
-  const eligible = dataset.profiles.filter(profile => Object.keys(profile.dimensions).length >= 3);
-  assert.equal(eligible.length, 84);
+  const eligible = dataset.profiles.map(profile => buildNarrativeProfile(profile)).filter(profile => profile.continuityEligible && profile.validDimensionCount >= 3);
+  assert.equal(eligible.length, 75);
   for (const profile of eligible) {
     assert.ok(Object.keys(profile.dimensions).length >= 3);
     for (const dimension of Object.values(profile.dimensions)) {
