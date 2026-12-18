@@ -1,0 +1,921 @@
+{
+  "schemaVersion": "1.0",
+  "pilot": "narrative-profile-hybrid-continuous-003",
+  "status": "research-only-suggestions-not-integrated",
+  "method": "hybrid-dossier-per-character",
+  "batchSize": 50,
+  "catalog": {
+    "source": "akabab/superhero-api@0.3.0/api/all.json",
+    "records": 563,
+    "uniqueIds": 563,
+    "maxId": 731,
+    "includesMaxId": true
+  },
+  "evidenceLevels": {
+    "L1": "Ação ou decisão específica narrada.",
+    "L2": "Caracterização editorial explícita com identidade/continuidade identificada.",
+    "L3": "Inferência editorial controlada; não usada como atalho para preencher lacunas."
+  },
+  "nullPolicy": "Sem evidência suficiente = null; não usar powerstats, alinhamento, ocupação, poderes, nome, reputação ou afiliação como proxies psicológicos.",
+  "deduplication": {
+    "checkedAgainst": [
+      "research/pilot-hybrid-001.json",
+      "research/pilot-hybrid-002.json",
+      "research/pilot-hybrid-continuous-001.json",
+      "research/pilot-hybrid-continuous-002.json",
+      "56 perfis com notas narrativas já registradas"
+    ],
+    "note": "Foram excluídos os 80 perfis dos quatro lotes híbridos e os 56 perfis que já tinham notas no levantamento anterior. A duplicidade de identidade Angel/Archangel foi registrada; não há pontuação duplicada."
+  },
+  "profiles": [
+    {
+      "apiId": "1",
+      "name": "A-Bomb (Richard Milhouse Jones)",
+      "continuity": "Marvel Comics; Rick Jones/A-Bomb, pós-World War Hulk.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A ficha de identificação confirma Rick Jones e a identidade A-Bomb, mas não fornece exemplos comportamentais suficientes para uma dimensão estável."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/1.json"
+      ],
+      "caveat": "Não inferir coragem, lealdade ou empatia de relações com outros heróis."
+    },
+    {
+      "apiId": "4",
+      "name": "Abomination (Emil Blonsky)",
+      "continuity": "Marvel Comics; Emil Blonsky, Earth-616; separar da adaptação MCU.",
+      "category": "adaptation_mismatch",
+      "signals": [
+        "A fonte oficial recuperada trata da série She-Hulk do MCU, não oferece evidência comportamental para a versão de quadrinhos."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.marvel.com/tv-shows/she-hulk-attorney-at-law/1"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/4.json"
+      ],
+      "caveat": "Manter null até localizar evidência de quadrinhos Earth-616. Não usar alinhamento ou rótulo de vilão."
+    },
+    {
+      "apiId": "5",
+      "name": "Abraxas",
+      "continuity": "Marvel Comics; entidade cósmica ligada à mitologia de Eternity.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "As fontes localizadas descrevem uma entidade cósmica ligada à destruição multiversal, mas não oferecem comportamento psicológico comparável às dimensões humanas do quiz."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.comics.org/character/48258/",
+        "https://www.marveldirectory.com/individuals/a/abraxas.htm"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/5.json"
+      ],
+      "caveat": "Não converter escala cósmica, destruição ou poder em ambição, coragem ou justiça."
+    },
+    {
+      "apiId": "6",
+      "name": "Absorbing Man (Carl Creel)",
+      "continuity": "Marvel Comics; Carl 'Crusher' Creel, Earth-616.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A sinopse oficial recuperada menciona um conflito com Black Bolt, mas não demonstra padrão psicológico estável."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/1444/self-contained-stories"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/6.json"
+      ],
+      "caveat": "Não usar profissão, passado criminal, força ou durabilidade como proxies."
+    },
+    {
+      "apiId": "7",
+      "name": "Adam Monroe",
+      "continuity": "Heroes; série televisiva, identidade também associada a Takezo Kensei.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A fonte recuperada confirma o personagem e sua continuidade televisiva, mas não descreve decisões e relações suficientes para pontuação."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.youtube.com/watch?v=Ru0DDfyzvdY"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/7.json"
+      ],
+      "caveat": "Sem pontuar por longevidade, ocupações históricas ou poderes."
+    },
+    {
+      "apiId": "10",
+      "name": "Agent Bob",
+      "continuity": "Marvel Comics; personagem coadjuvante associado a Deadpool.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "As fontes disponíveis fornecem identificação e afiliações, mas não material narrativo suficiente para observar padrões estáveis nas oito dimensões."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/10.json"
+      ],
+      "caveat": "Não converter aliases, ocupações ou função cômica em personalidade."
+    },
+    {
+      "apiId": "11",
+      "name": "Agent Zero (Christoph Nord)",
+      "continuity": "Marvel Comics; Christoph Nord, também conhecido como Maverick.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A referência especializada confirma identidade e histórico de agente, mas não oferece evidência narrativa primária suficiente para quantificar traços."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://uncannyxmen.net/node/34865"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/11.json"
+      ],
+      "caveat": "Espionagem, treinamento e atuação militar não equivalem a estratégia psicológica, controle ou coragem."
+    },
+    {
+      "apiId": "12",
+      "name": "Air-Walker (Gabriel Lan)",
+      "continuity": "Marvel Comics; Gabriel Lan, antigo integrante da Tropa Nova e Arauto de Galactus.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "A ficha identifica Gabriel Lan e seu papel de Arauto, mas não foi localizada narrativa suficiente para avaliar personalidade nas dimensões humanas do quiz."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/12.json"
+      ],
+      "caveat": "Não derivar ambição, lealdade ou justiça de sua função, poderes ou alinhamento."
+    },
+    {
+      "apiId": "13",
+      "name": "Ajax (Francis)",
+      "continuity": "Marvel Comics; Francis, associado a Deadpool e Weapon X.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade foi identificada, mas a pesquisa não reuniu material narrativo oficial suficiente sobre decisões, valores e relações."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/13.json"
+      ],
+      "caveat": "Não usar treinamento, papel de antagonista ou nome como evidência psicológica."
+    },
+    {
+      "apiId": "14",
+      "name": "Alan Scott",
+      "continuity": "DC Comics; Alan Ladd Wellington Scott, Earth-2.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A DC o descreve como membro fundador da Justice Society e mentor de novas gerações; a sinopse de sua graphic novel enfatiza serviço abnegado, mas não fornece amostra comportamental suficiente para uma nota."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/alan-scott",
+        "https://www.dc.com/graphic-novels/alan-scott-the-green-lantern-2023/alan-scott-the-green-lantern"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/14.json"
+      ],
+      "caveat": "Não pontuar justiça, lealdade ou coragem apenas pelo papel de Green Lantern/JSA ou pela descrição genérica de serviço. Manter Earth-2 separado."
+    },
+    {
+      "apiId": "15",
+      "name": "Alex Mercer",
+      "continuity": "Prototype; videogame de 2009, Alexander J. Mercer.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "O trailer oficial o apresenta como protagonista sem memória que investiga a origem de seus poderes e sua ligação com uma conspiração. A sinopse não demonstra padrões comportamentais estáveis."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.youtube.com/watch?v=Nc3XptLacMM",
+        "https://store.steampowered.com/app/10150/Prototype"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/15.json"
+      ],
+      "caveat": "Não inferir ambição, justiça ou controle de violência, poderes ou da premissa de vingança."
+    },
+    {
+      "apiId": "18",
+      "name": "Alien (Xenomorph XX121)",
+      "continuity": "Franquia Alien; criatura Xenomorph XX121.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "A entrada representa uma espécie/organismo de horror biológico, sem base para medir valores humanos nas oito dimensões."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/18.json"
+      ],
+      "caveat": "O instrumento atual não foi concebido para comportamento instintivo de criaturas não antropomórficas."
+    },
+    {
+      "apiId": "20",
+      "name": "Amazo",
+      "continuity": "DC Comics; androide criado por Professor Ivo, com versões distintas em quadrinhos e animações.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "A identidade geral está estabelecida, mas as versões apresentam motivações e graus de autonomia diferentes; não foi delimitada uma encarnação para avaliação."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/20.json"
+      ],
+      "caveat": "Não inferir personalidade de programação, poderes copiados ou função de androide."
+    },
+    {
+      "apiId": "23",
+      "name": "Angel (Liam / Angelus)",
+      "continuity": "Buffyverse; Liam/Angelus, Dark Horse e série televisiva.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "A API identifica Liam e os aliases Angelus/Twilight, mas não foi recuperada fonte oficial que delimite com precisão a versão narrativa deste registro."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/23.json"
+      ],
+      "caveat": "Não confundir com Angel/Warren Worthington da Marvel. Não pontuar por rótulo de vampiro ou antagonista."
+    },
+    {
+      "apiId": "24",
+      "name": "Angel (Warren Worthington III)",
+      "continuity": "Marvel Comics; Warren Kenneth Worthington III; inclui fases Angel e Archangel.",
+      "category": "identity_shared_alias",
+      "signals": [
+        "A API registra Angel como alias de Warren e também lista Archangel como alter ego; sua trajetória tem fases distintas, incluindo transformação ligada a Apocalypse."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/24.json"
+      ],
+      "caveat": "O mesmo personagem aparece também como Archangel (ID 40). Não atribuir notas separadas; a avaliação integrada fica pendente de delimitação de fase."
+    },
+    {
+      "apiId": "25",
+      "name": "Angel Dust (Christina)",
+      "continuity": "Marvel Comics; Christina, sem transferir automaticamente elementos de adaptações.",
+      "category": "adaptation_mismatch",
+      "signals": [
+        "A pesquisa não recuperou caracterização oficial narrativa clara o bastante para separar com segurança a versão dos quadrinhos das adaptações."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/25.json"
+      ],
+      "caveat": "Sem pontuar até confirmar uma continuidade com material narrativo suficiente."
+    },
+    {
+      "apiId": "26",
+      "name": "Angel Salvadore (Angel Salvadore Bohusk)",
+      "continuity": "Marvel Comics; Angel Salvadore/Tempest.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade está identificada, mas não foi localizada fonte editorial primária detalhada sobre decisões, valores e relações."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/26.json"
+      ],
+      "caveat": "Não usar poderes ou afiliações mutantes como proxies psicológicos."
+    },
+    {
+      "apiId": "29",
+      "name": "Annihilus",
+      "continuity": "Marvel Comics; governante da Zona Negativa, personagem cósmico.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "As fontes recuperadas descrevem uma ameaça cósmica, sem evidência narrativa oficial suficiente de padrões comparáveis às dimensões humanas."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/29.json"
+      ],
+      "caveat": "Não inferir ambição, controle ou justiça a partir de dominação, função antagonista ou alinhamento."
+    },
+    {
+      "apiId": "30",
+      "name": "Ant-Man (Hank Pym)",
+      "continuity": "Marvel Comics; Dr. Henry 'Hank' Pym, separado de Scott Lang.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A lista oficial da Marvel cita Avengers #161, em que Hank age de forma errática e Wasp demonstra preocupação. É um indício localizado, não base suficiente para quantificar autocontrole geral."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/188/ultron-the-living-automaton"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/30.json"
+      ],
+      "caveat": "Não pontuar controle com base em um episódio isolado nem confundir inteligência, ciência ou criação de Ultron com estratégia psicológica."
+    },
+    {
+      "apiId": "31",
+      "name": "Ant-Man II (Scott Lang)",
+      "continuity": "Marvel Comics; Scott Lang, separado de Hank Pym.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A Marvel apresenta Scott e Cassie como dupla de pai e filha; a fonte sustenta a relação familiar, mas não descreve decisão específica suficiente para uma nota de lealdade generalizável."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/2359/scott-and-cassie-lang"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/31.json"
+      ],
+      "caveat": "A relação com Cassie é específica; não transformar automaticamente o papel de pai em empatia ou lealdade universal."
+    },
+    {
+      "apiId": "32",
+      "name": "Anti-Monitor",
+      "continuity": "DC Comics; entidade cósmica de Crisis on Infinite Earths, com reinterpretações.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "A referência de identificação aponta para entidade de escala multiversal, mas não foi reunido material narrativo que permita aplicar com segurança o instrumento psicológico atual."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/32.json"
+      ],
+      "caveat": "Escala cósmica, destruição e poder não são traços de personalidade."
+    },
+    {
+      "apiId": "34",
+      "name": "Anti-Venom (Eddie Brock)",
+      "continuity": "Marvel Comics; Eddie Brock em uma fase/identidade simbiótica específica.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "A API associa Anti-Venom a Eddie Brock, mas a identidade depende de uma fase editorial e de mudanças posteriores no legado simbiótico."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/34.json"
+      ],
+      "caveat": "Não transferir automaticamente traços de Venom, Eddie Brock ou portadores posteriores para a fase Anti-Venom."
+    },
+    {
+      "apiId": "35",
+      "name": "Apocalypse (En Sabah Nur)",
+      "continuity": "Marvel Comics; En Sabah Nur, sem misturar futuros alternativos ou adaptações.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A pesquisa encontrou descrições de ideologia em fontes secundárias e adaptações, mas não fonte oficial primária de quadrinhos suficientemente delimitada para pontuação."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/35.json"
+      ],
+      "caveat": "Não converter ideologia, poderes ou rótulo de vilão automaticamente em ambição, coragem ou justiça."
+    },
+    {
+      "apiId": "36",
+      "name": "Aquababy (Arthur Curry Jr.)",
+      "continuity": "DC Comics; Arthur Curry Jr., filho de Aquaman e Mera.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "A presença narrativa é curta e marcada por eventos trágicos; não há corpus suficiente de escolhas próprias para avaliar as oito dimensões."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/36.json"
+      ],
+      "caveat": "Não aplicar escala quantitativa de personalidade a personagem infantil com amostra narrativa insuficiente."
+    },
+    {
+      "apiId": "37",
+      "name": "Aqualad (Garth)",
+      "continuity": "DC Comics; Garth, primeiro personagem a usar o codinome Aqualad; não confundir com Jackson Hyde/Kaldur'ahm.",
+      "category": "suggestion",
+      "signals": [
+        "A DC descreve Garth como alguém que saiu da sombra de Aquaman para se tornar seu próprio herói.",
+        "A DC o caracteriza como campeão da justiça e registra que ajudou a formar os Teen Titans."
+      ],
+      "suggested": {
+        "independencia": 82,
+        "justica": 84
+      },
+      "levels": {
+        "independencia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/blog/2019/06/14/breaking-news-aqualad-swims-up-to-dc-universes-titans"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/37.json"
+      ],
+      "caveat": "O registro é Garth, não Jackson Hyde. Independência está ligada à passagem de parceiro para herói próprio; justiça é caracterização editorial explícita, não inferida dos poderes."
+    },
+    {
+      "apiId": "39",
+      "name": "Arachne (Julia Carpenter)",
+      "continuity": "Marvel Comics; Julia Carpenter, também Spider-Woman e Madame Web em fases diferentes.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade está associada a mais de um codinome e fases editoriais. As fontes recuperadas não sustentam nota comportamental específica sem misturar fases."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/39.json"
+      ],
+      "caveat": "Não inferir independência ou coragem da troca de identidade e de poderes."
+    },
+    {
+      "apiId": "41",
+      "name": "Arclight (Philippa Sontag)",
+      "continuity": "Marvel Comics; Philippa Sontag, ligada aos Marauders em fases editoriais.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A referência especializada identifica a personagem e algumas afiliações, mas não oferece evidência narrativa primária suficiente para codificar decisões, valores e relações."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.marveldirectory.com/profile.php?slug=arclight-616"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/41.json"
+      ],
+      "caveat": "Não usar carreira, poderes ou alinhamento como substitutos de dimensões psicológicas."
+    },
+    {
+      "apiId": "42",
+      "name": "Ardina",
+      "continuity": "Marvel Comics; personagem cósmica associada à mitologia dos arautos de Galactus.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "A ficha tem poucos dados e não foi localizado material narrativo suficiente sobre decisões, motivações e relações."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/42.json"
+      ],
+      "caveat": "Não derivar personalidade de origem ou poderes cósmicos."
+    },
+    {
+      "apiId": "43",
+      "name": "Ares (Marvel)",
+      "continuity": "Marvel Comics; Ares, distinto do Ares da DC.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "Fontes anteriores sobre Ares da DC não correspondem ao registro Marvel. Não foi localizada nesta rodada fonte editorial Marvel suficiente."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/43.json"
+      ],
+      "caveat": "Não transferir caracterização do Ares da DC para a versão Marvel."
+    },
+    {
+      "apiId": "44",
+      "name": "Ariel",
+      "continuity": "Marvel Comics; identidade civil e grupo de origem não confirmados em fonte primária.",
+      "category": "identity_ambiguity",
+      "signals": [
+        "O nome é compartilhado e a ficha não esclarece suficientemente a identidade narrativa. Nenhuma fonte primária adequada foi recuperada."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/44.json"
+      ],
+      "caveat": "Sem pontuação até confirmar o indivíduo e a continuidade."
+    },
+    {
+      "apiId": "45",
+      "name": "Armor (Hisako Ichiki)",
+      "continuity": "Marvel Comics; Hisako Ichiki, jovem mutante associada aos X-Men.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade é clara, mas não foi localizada fonte oficial primária suficientemente detalhada sobre decisões e relações para atribuir dimensão específica."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/45.json"
+      ],
+      "caveat": "Não inferir coragem, controle ou lealdade de poder, traje ou participação em equipe."
+    },
+    {
+      "apiId": "48",
+      "name": "Atlas (Erik Josten)",
+      "continuity": "Marvel Comics; Erik Josten, também conhecido por outros codinomes, inclusive Goliath.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade está vinculada a múltiplos codinomes e afiliações, mas não foi reunida fonte narrativa oficial suficiente para quantificar traços estáveis."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/48.json"
+      ],
+      "caveat": "Não usar alinhamento, afiliações ou histórico de combate como proxy de ambição, justiça ou lealdade."
+    },
+    {
+      "apiId": "49",
+      "name": "Atlas (DC)",
+      "continuity": "DC Comics; entrada distinta do Atlas Marvel, identidade civil não confirmada de forma segura.",
+      "category": "identity_ambiguity",
+      "signals": [
+        "A entrada é identificada como personagem DC, mas o nome é compartilhado e a fonte não confirma com segurança uma identidade civil e continuidade."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/49.json"
+      ],
+      "caveat": "Manter separado do Atlas/Erik Josten da Marvel. Sem pontuação até resolver identidade."
+    },
+    {
+      "apiId": "52",
+      "name": "Atom Girl (Salu Digby)",
+      "continuity": "DC Comics; Salu Digby, integrante da Legion of Super-Heroes.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade foi localizada, mas não foi recuperada fonte editorial oficial com comportamento narrativo suficiente para avaliar dimensões psicológicas."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/52.json"
+      ],
+      "caveat": "Não converter habilidade de encolhimento, afiliação ou função no grupo em traços."
+    },
+    {
+      "apiId": "53",
+      "name": "Atom II (Ray Palmer)",
+      "continuity": "DC Comics; Ray Palmer, uma das pessoas que usaram o manto Atom.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A DC explica que várias pessoas assumiram o nome Atom, incluindo Ray Palmer, Al Pratt e Ryan Choi. O perfil oficial identifica o legado e tecnologia, mas não dá base narrativa suficiente para notas de personalidade."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/atom"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/53.json"
+      ],
+      "caveat": "Não inferir estratégia ou inteligência psicológica a partir de ciência, genialidade ou equipamento. Manter Ray Palmer separado de outros Atoms."
+    },
+    {
+      "apiId": "56",
+      "name": "Aurora (Jeanne-Marie Beaubier)",
+      "continuity": "Marvel Comics; Jeanne-Marie Beaubier, integrante de Alpha Flight, com fases distintas.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "A identidade da API foi confirmada, mas não foi encontrada fonte narrativa oficial suficientemente delimitada para codificar traços sem reduzir a personagem a um aspecto isolado de sua história."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/56.json"
+      ],
+      "caveat": "Não inferir traços psicológicos de condições clínicas, poderes ou variações de continuidade."
+    },
+    {
+      "apiId": "57",
+      "name": "Azazel",
+      "continuity": "Marvel Comics; mutante associado à linhagem de Noturno; separar quadrinhos de adaptações.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "A identidade editorial e os aliases variam entre materiais e adaptações. Não foi localizada fonte primária suficientemente detalhada para pontuar dimensões."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/57.json"
+      ],
+      "caveat": "Não transferir caracterização de filmes para os quadrinhos."
+    },
+    {
+      "apiId": "58",
+      "name": "Azrael (Michael Washington Lane)",
+      "continuity": "DC Comics; Michael Lane, versão do manto Azrael; não confundir com Jean-Paul Valley.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A DC descreve Lane em busca de redenção e apresenta dilemas em que a ordem a que serve pode exigir atos contrários à consciência.",
+        "As sinopses oficiais destacam conflitos entre fé, moralidade e responsabilidade, mas não resolvem padrão estável em dimensão única."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/comics/azrael-2009/azrael-1",
+        "https://www.dc.com/comics/azrael-2009/azrael-3",
+        "https://www.dc.com/comics/azrael-deaths-dark-knight-2009/azrael-deaths-dark-knight-3"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/58.json"
+      ],
+      "caveat": "Não pontuar justiça só por usar o título 'Angel of Justice'; as próprias histórias problematizam essa relação. Distinguir Michael Lane de Jean-Paul Valley."
+    },
+    {
+      "apiId": "61",
+      "name": "Banshee (Sean Cassidy)",
+      "continuity": "Marvel Comics; Sean Cassidy, X-Men; separar quadrinhos de adaptações.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "Referência secundária identifica família, filha e passado como agente, mas não foi recuperada fonte editorial primária suficiente para sustentar notas psicológicas."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://marveldirectory.com/profile.php?slug=sean-cassidy-616"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/61.json"
+      ],
+      "caveat": "Não inferir lealdade de parentesco nem estratégia de atuação anterior como agente. A fonte consultada é secundária."
+    },
+    {
+      "apiId": "62",
+      "name": "Bantam (Roberto Velasquez)",
+      "continuity": "Marvel Comics; personagem de aparições limitadas.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "As fontes disponíveis fornecem principalmente identificação e aparições pontuais, sem corpus suficiente para observar padrões estáveis de motivação, decisão ou relação."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/62.json"
+      ],
+      "caveat": "Manter desconhecido em todas as dimensões até localizar narrativa primária suficiente."
+    },
+    {
+      "apiId": "66",
+      "name": "Batgirl IV (Cassandra Cain)",
+      "continuity": "DC Comics; Cassandra Cain, quarta pessoa a usar o manto Batgirl.",
+      "category": "suggestion",
+      "signals": [
+        "A DC relata que Cassandra escapou do pai, David Cain, após reconhecer o que ele havia feito com ela e construiu uma nova vida como heroína.",
+        "Em história recente, Cass tem oportunidade de destruir uma criatura que a caça, mas escolhe remover seu colar de controle; a criatura se torna sua amiga."
+      ],
+      "suggested": {
+        "independencia": 88,
+        "justica": 82,
+        "empatia": 84
+      },
+      "levels": {
+        "independencia": "L1",
+        "justica": "L2",
+        "empatia": "L1"
+      },
+      "sources": [
+        "https://www.dc.com/characters/cassandra-cain",
+        "https://www.dc.com/blog/2025/01/21/the-birds-of-prey-go-all-in-on-compassion"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/66.json"
+      ],
+      "caveat": "Independência vem da ruptura com controle abusivo; empatia está ligada à decisão específica de libertar a criatura. Não inferir coragem de habilidade marcial."
+    },
+    {
+      "apiId": "68",
+      "name": "Batgirl VI (Stephanie Brown)",
+      "continuity": "DC Comics; Stephanie Brown, também Spoiler e Robin em outras fases.",
+      "category": "suggestion",
+      "signals": [
+        "Stephanie decide agir por conta própria para sabotar os planos criminosos do pai e envia informações a Batman, Robin e à polícia para que ele seja preso.",
+        "A DC a descreve como determinada e disposta a não aceitar um 'não' como resposta."
+      ],
+      "suggested": {
+        "independencia": 86,
+        "justica": 82
+      },
+      "levels": {
+        "independencia": "L1",
+        "justica": "L1"
+      },
+      "sources": [
+        "https://www.dc.com/characters/stephanie-brown",
+        "https://www.dc.com/blog/2023/04/06/seven-orphans-batman-has-adopted-legally-or-otherwise"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/68.json"
+      ],
+      "caveat": "A evidência se liga à decisão de se opor ao crime do pai e procurar responsabilização; não generalizar para todas as relações familiares."
+    },
+    {
+      "apiId": "72",
+      "name": "Battlestar (Lemar Hoskins)",
+      "continuity": "Marvel Comics; Lemar Hoskins, ligado ao legado do Capitão América e dos Buckies.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade e o contexto de legado foram conferidos, mas não foi recuperada fonte narrativa oficial com decisões e relações suficientes para atribuir traços."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/72.json"
+      ],
+      "caveat": "Não converter serviço militar, equipamento ou papel de equipe em coragem, lealdade ou estratégia."
+    },
+    {
+      "apiId": "73",
+      "name": "Batwoman V (Kate Kane)",
+      "continuity": "DC Comics; Kate Kane, não Ryan Wilder da série de TV.",
+      "category": "suggestion",
+      "signals": [
+        "Kate deixa West Point em vez de mentir sobre seu relacionamento e sua identidade.",
+        "A DC a descreve como alguém que luta sua própria batalha contra a injustiça."
+      ],
+      "suggested": {
+        "independencia": 86,
+        "justica": 84
+      },
+      "levels": {
+        "independencia": "L1",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/batwoman",
+        "https://www.dc.com/blog/2018/08/07/breaking-news-ruby-rose-suits-up-as-batwoman"
+      ],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/73.json"
+      ],
+      "caveat": "Independência se apoia numa decisão específica em West Point; justiça vem da caracterização oficial. Não usar treinamento ou combate como proxy."
+    },
+    {
+      "apiId": "78",
+      "name": "Ben 10 (Benjamin Tennyson)",
+      "continuity": "Ben 10; franquia animada com várias séries e versões cronológicas.",
+      "category": "continuity_ambiguity",
+      "signals": [
+        "A pesquisa não delimitou série/temporada específica nem encontrou fonte oficial narrativa que permita codificar traços sem misturar versões."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/78.json"
+      ],
+      "caveat": "Não atribuir coragem, ambição ou justiça por poderes do Omnitrix ou por ser protagonista. Fixar continuidade e reunir decisões concretas antes de pontuar."
+    },
+    {
+      "apiId": "79",
+      "name": "Beta Ray Bill",
+      "continuity": "Marvel Comics; Beta Ray Bill, guerreiro korbinita e portador de Stormbreaker.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identidade da entrada está clara, mas não foi localizada fonte oficial narrativa suficiente para mapear escolhas e relações às dimensões do teste."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/79.json"
+      ],
+      "caveat": "Não inferir justiça, coragem ou lealdade apenas pelo papel de protetor de seu povo ou por capacidades."
+    },
+    {
+      "apiId": "80",
+      "name": "Beyonder",
+      "continuity": "Marvel Comics; entidade cósmica com diferentes interpretações e retcons.",
+      "category": "not_comparable_to_current_instrument",
+      "signals": [
+        "A entidade possui escalas de poder e motivações diferentes conforme a versão; não foi possível fixar continuidade comparável ao instrumento humano."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/80.json"
+      ],
+      "caveat": "Não aplicar a escala atual a entidades abstratas sem regra própria para agentes cósmicos."
+    },
+    {
+      "apiId": "82",
+      "name": "Big Daddy (Damon Macready)",
+      "continuity": "Kick-Ass; Damon Macready, personagem de quadrinhos e adaptações.",
+      "category": "adaptation_mismatch",
+      "signals": [
+        "A pesquisa não reuniu fonte editorial primária suficiente para separar com segurança a caracterização das HQs e das adaptações cinematográficas."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/82.json"
+      ],
+      "caveat": "Não transferir comportamentos do filme para os quadrinhos nem inferir lealdade apenas da relação com Mindy."
+    },
+    {
+      "apiId": "83",
+      "name": "Big Man (Frederick Foswell)",
+      "continuity": "Marvel Comics; Frederick Foswell, personagem com histórico de jornalista e criminoso.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A identificação é conhecida, mas a pesquisa não recuperou fonte oficial narrativa detalhada suficiente para avaliar padrões estáveis de decisão e valores."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/83.json"
+      ],
+      "caveat": "Não inferir estratégia de sua atividade como jornalista ou criminoso."
+    },
+    {
+      "apiId": "84",
+      "name": "Bill Harken",
+      "continuity": "Alphas; série de televisão da Syfy.",
+      "category": "insufficient_narrative_evidence",
+      "signals": [
+        "A API associa o personagem à série Alphas, mas não foi encontrada fonte primária oficial detalhada sobre decisões, relações e motivações."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "identitySources": [
+        "https://akabab.github.io/superhero-api/api/id/84.json"
+      ],
+      "caveat": "Sem pontuação por falta de evidência narrativa verificável."
+    }
+  ],
+  "findings": {
+    "profilesReviewed": 50,
+    "profilesWithSuggestions": 4,
+    "profilesWithoutNewSuggestions": 46,
+    "suggestedValues": 9,
+    "categories": {
+      "insufficient_narrative_evidence": 25,
+      "adaptation_mismatch": 3,
+      "not_comparable_to_current_instrument": 8,
+      "continuity_ambiguity": 7,
+      "identity_shared_alias": 1,
+      "suggestion": 4,
+      "identity_ambiguity": 2
+    },
+    "statusNote": "Sugestões continuam apenas em pesquisa; nenhuma foi integrada ao banco de produção, ranking, algoritmo ou Worker."
+  }
+}
