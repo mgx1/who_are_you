@@ -17,8 +17,8 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 ## Revisão híbrida contínua — lotes de 50
 - [Lote contínuo 003 — dados (50 dossiês)](./pilot-hybrid-continuous-003.json)
 - [Lote contínuo 003 — relatório](./RELATORIO-CONTINUOUS-003.md)
-- [Lote contínuo 004 — dados (50 personagens, passagem rápida)](./pilot-hybrid-continuous-004.json)
-- [Lote contínuo 004 — relatório da passagem rápida](./RELATORIO-CONTINUOUS-004.md)
+- [Lote contínuo 004 — dados (50 personagens, três passagens)](./pilot-hybrid-continuous-004.json)
+- [Lote contínuo 004 — relatório das três passagens](./RELATORIO-CONTINUOUS-004.md)
 
 ## Cobertura acumulada registrada
 - Catálogo: 563 registros.
@@ -27,6 +27,6 @@ Registro incremental de pesquisas e evidências narrativas para o catálogo de 5
 - Perfis pontuados abaixo do limiar: 39.
 - Sem perfil narrativo: 507.
 
-O lote 004 está em andamento: a passagem rápida de identidade foi registrada; as passagens média e detalhada ainda estão pendentes. Os registros não representam pontuações finais.
+O lote 004 concluiu as passagens rápida, média e detalhada para 50/50 personagens. A triagem registrou evidências candidatas, lacunas e pendências de continuidade; nenhuma pontuação numérica nova foi atribuída. Os registros não representam pontuações finais.
 
 O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
