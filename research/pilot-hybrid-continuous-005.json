@@ -22,7 +22,8 @@
       "Each dimension must carry its own confidence level and rationale; do not transfer confidence between dimensions.",
       "If evidence is genuinely absent, use 50 only as an explicitly marked neutral placeholder with very-low confidence, not as a factual trait assessment.",
       "Never use powerstats, alignment, occupation, powers, name, or reputation as personality evidence.",
-      "Flag continuity, agency, age, non-human cognition, and adaptation issues; a complete provisional record is not the same as a validated production profile."
+      "Flag continuity, agency, age, non-human cognition, and adaptation issues; a complete provisional record is not the same as a validated production profile.",
+      "Final batch completion requires all 8 dimensions to have numeric coverage values for all 50 characters; uncertain values must be explicitly marked provisional and low-confidence rather than silently omitted."
     ]
   },
   "dimensions": [
@@ -80,7 +81,9 @@
       "firstAppearance": "Fantastic Four #53 (August, 1966)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://share.marvel.com/comics/discover/896/klaw"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -96,11 +99,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/896/klaw",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official character close-up calls Klaw a scientist dangerously obsessed with harnessing sonic energy and links his origin to Fantastic Four #53. This gives a motive/obsession lead, but not enough to score all dimensions.",
+        "openQuestions": "Review Fantastic Four #53 and Black Panther stories; separate Ulysses Klaue's scientific motivations from the later sound-being identity.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -224,7 +232,10 @@
       "firstAppearance": "Adventure Comics #210 (March, 1955)",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Animal character; assess the eight dimensions only through deliberate narrative choices, not anthropomorphic assumptions.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/characters/krypto",
+        "https://www.dc.com/blog/2025/07/24/fast-and-furry-ous-seven-reasons-why-krypto-the-superdog"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -240,11 +251,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/krypto",
+            "description": "Official publisher/editorial source"
+          },
+          {
+            "url": "https://www.dc.com/blog/2025/07/24/fast-and-furry-ous-seven-reasons-why-krypto-the-superdog",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "DC describes Krypto as a loyal companion and defender who comes to the aid of those in need, while noting that he is not always disciplined. A 2025 editorial retrospective records his self-sacrifice to save Superman in Whatever Happened to the Man of Tomorrow? This is a non-human character; evaluate only intentional, narratively shown behavior.",
+        "openQuestions": "Decide whether the quiz's human-centered dimensions apply to an animal character; distinguish canine instinct/training from deliberate choice.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -260,7 +280,10 @@
       "firstAppearance": "Green Lantern Vol 3 #48",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/blog/2025/02/12/what-your-favorite-green-lantern-says-about-you",
+        "https://static.dc.com/2025-09/Timeline%20Part%20Three.pdf#page=5"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -276,11 +299,20 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/blog/2025/02/12/what-your-favorite-green-lantern-says-about-you",
+            "description": "Official publisher/editorial source"
+          },
+          {
+            "url": "https://static.dc.com/2025-09/Timeline%20Part%20Three.pdf#page=5",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "DC's editorial feature associates Kyle with creativity and imposter-syndrome themes; DC's timeline calls him an unlikely hero and records that he received one of the last rings and temporarily became Earth's sole Green Lantern. These are characterization leads, not enough for full trait scores.",
+        "openQuestions": "Review Green Lantern (1990) #48-50 and Kyle's later arcs; distinguish creativity from strategy and insecurity from low courage.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -296,7 +328,9 @@
       "firstAppearance": "Star Wars: Episode VII - The Force Awakens (2015)",
       "continuityStatus": "needs-delimitation",
       "identityNote": "Use Ben Solo/Kylo Ren sequel-trilogy canon as baseline; separate comics/Legends if needed.",
-      "sources": [],
+      "sources": [
+        "https://www.starwars.com/databank/Kylo-Ren"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -312,11 +346,16 @@
       },
       "continuity": "Star Wars; distinguish canon and Legends; sequel-film canon as preliminary for Kylo Ren.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://www.starwars.com/databank/Kylo-Ren",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "StarWars.com records Ben Solo's turn to the dark side, killing Han and Snoke, inability to fire on Leia, his struggle with Rey, return to Ben Solo, and self-sacrifice to save Rey. These specific choices support provisional analysis across ambition, control, loyalty, empathy, and courage, but the arc is conflicted and must be weighted by phase.",
+        "openQuestions": "Use sequel-film canon as baseline; map each decision to its film/phase and avoid treating the full arc as a single consistent personality.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -440,7 +479,9 @@
       "firstAppearance": "New Mutants #25 (March, 1985)",
       "continuityStatus": "needs-delimitation",
       "identityNote": "David Haller has multiple alters, identity states, and adaptation variants; do not merge without continuity and agency rules.",
-      "sources": [],
+      "sources": [
+        "https://share.marvel.com/comics/discover/561/legion"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -456,11 +497,16 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 unless alternate version is explicitly identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/561/legion",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official Legion reading list describes David Haller's multiple personalities, threats to control of his mind/body, and his decision to seek psychotherapy to resist a dangerous personality. This provides evidence of self-preservation and attempts at agency, but identity fragmentation complicates attribution.",
+        "openQuestions": "Separate David's deliberate decisions from actions by alters or external control; define continuity and agency before scoring.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -728,7 +774,9 @@
       "firstAppearance": "Omega Men # 3",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identity based on catalog metadata; narrative continuity and version still require confirmation.",
-      "sources": [],
+      "sources": [
+        "https://www.dc.com/characters/lobo"
+      ],
       "rapidPass": {
         "scores": {
           "estrategia": null,
@@ -744,11 +792,16 @@
       },
       "continuity": "DC Comics; main comics continuity unless otherwise identified.",
       "mediumPass": {
-        "status": "pending-source-review",
-        "sources": [],
-        "narrativeEvidence": "",
-        "openQuestions": "",
-        "scoring": "provisional-scores-to-be-completed-after-evidence-review"
+        "status": "initial-official-source-review",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/lobo",
+            "description": "Official publisher/editorial source"
+          }
+        ],
+        "narrativeEvidence": "DC's official profile says Lobo prioritizes himself and financial reward, plans to profit at others' expense, but keeps his word even when interpreting promises creatively. This is unusually explicit editorial characterization for ambition and loyalty/contract-keeping, though it is stylized and varies by era.",
+        "openQuestions": "Use the comics profile only as L2; check stories to distinguish self-interest from consistent motivation and promise-keeping from interpersonal loyalty.",
+        "scoring": "provisional-dimension-scores-to-be-assigned-after-comparing narrative examples"
       },
       "detailedPass": {
         "status": "pending-detailed-review",
@@ -1836,5 +1889,6 @@
         "decision": "No final assessment yet. The final pass must attempt all eight dimensions and provide a provisional numeric estimate with confidence and caveat; do not leave a character entirely unprofiled."
       }
     }
-  ]
+  ],
+  "mediumPassStatus": "6 of 50 have initial official-source reviews recorded; remaining 44 are queued for source research. All 50 have identity/continuity triage."
 }
