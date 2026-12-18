@@ -5,7 +5,7 @@
 - 50 personagens selecionados do catálogo, IDs acima de 320.
 - Seleção exclui os 130 dossiês já registrados nos cinco lotes híbridos anteriores.
 - O corte acima do ID 320 evita sobreposição com a auditoria global anterior, que já havia revisado os IDs 1–320 e identificado 56 perfis com pontuação narrativa.
-- Este arquivo registra somente a primeira passagem rápida: identificação, continuidade preliminar e fontes de referência. Não é uma rodada de pontuação concluída.
+- Este arquivo registra as três passagens do lote: rápida, média e detalhada. A pesquisa está concluída como triagem de evidências, mas não como pontuação final.
 
 ## Resultado da primeira passagem
 
@@ -32,9 +32,9 @@ As referências associadas no JSON servem para identificação, continuidade ou 
 
 ## Atualização da passagem média
 
-Os 50 personagens receberam uma primeira revisão de fontes e continuidade. O JSON separa evidência narrativa, lacunas e questões que exigem leitura de histórias específicas. Algumas entradas têm fontes oficiais com evidência editorial mais clara (por exemplo, Huntress, Jessica Cruz, Jar Jar Binks, Janeway, Katniss, Impulse, Jubilee e Kid Flash); outras continuam sem fonte primária suficiente. Nenhuma nota foi atribuída nesta passagem.
+Os 50 personagens receberam uma primeira revisão de fontes e continuidade. O JSON separa evidência narrativa, lacunas e questões que exigem leitura de histórias específicas. Algumas entradas têm fontes oficiais com evidência editorial mais clara; outras continuam sem fonte primária suficiente. Nenhuma nota foi atribuída nesta passagem.
 
-## Passagem detalhada — início
+## Passagem detalhada — personagens 1 a 10
 
 A análise detalhada começou pelos dez primeiros personagens. Foram registrados exemplos narrativos específicos para Hela, Hellboy, Hellcat, Hercules, Hit-Girl, Hope Summers, Human Torch, Huntress, Husk e Hybrid. Hellboy e Huntress já apresentam evidências mais concretas para aprofundamento; nos demais, as fontes encontradas ainda são resumos editoriais, evidência indireta ou insuficientes. Nenhuma pontuação numérica foi atribuída: os registros indicam dimensões candidatas, nível de evidência e o que falta validar.
 
@@ -48,11 +48,24 @@ Nenhuma nota foi atribuída. As fontes e ressalvas estão registradas individual
 
 A terceira dezena também foi examinada. Jar Jar Binks e Jessica Cruz têm evidências editoriais e ações específicas que justificam aprofundamento; James T. Kirk tem caracterização editorial explícita, mas ainda precisa de validação episódio a episódio. Isis permanece com alerta de agência/coerção; Jack-Jack é limitado pela idade e pelo material disponível. Jack of Hearts, James Bond, Jason Bourne, Jean-Luc Picard e Jennifer Kale seguem sem base narrativa suficiente para pontuação. Nenhuma nota numérica foi atribuída.
 
-## Próximas passagens
+## Passagem detalhada — personagens 31 a 40
 
-1. **Média:** reunir sinopses, arcos e decisões narrativas para cada personagem, mantendo a continuidade fixa.
-2. **Detalhada:** mapear evidências independentes às oito dimensões, atribuir L1/L2/L3 por dimensão e justificar cada nota; manter null quando insuficiente.
-3. Revisar contradições e casos de identidade múltipla antes de propor qualquer integração.
+A quarta dezena foi examinada. Justice/Vance Astrovik tem uma sequência biográfica útil para aprofundar responsabilidade, mudança e controle, mas a fonte secundária precisa ser conferida nos quadrinhos. Janeway, Katniss, Kick-Ass, Wallace West e Killer Croc têm enquadramentos editoriais ou sinopses que ajudam a localizar histórias, sem sustentar notas ainda. Jubilee está restrita à adaptação X-Men '97 até decisão de continuidade. Kang permanece como caso de variantes temporais para decisão metodológica. Jim e JJ Powell têm apenas sinopses gerais; John Wraith, Jolt e Juggernaut seguem sem evidência primária suficiente.
+
+## Passagem detalhada — personagens 41 a 50
+
+A última dezena foi examinada. Caitlin Snow/Killer Frost tem evidência editorial de resgate e tentativa de superar o legado do manto, sem mistura com Crystal Frost ou Louise Lincoln. Kevin 11 exige corrigir o publisher e fixar a versão de Ben 10. King Kong depende de escolha de filme/continuidade. Judge Dredd exige leitura de histórias que desafiem a própria instituição; Kilowog tem sobretudo caracterização de papel; King Shark requer distinguir instinto, coerção e decisão. Junkpile continua com identidade/motivações por verificar.
+
+## Resultado da passagem detalhada
+
+- 50/50 personagens examinados.
+- 0 pontuações numéricas atribuídas; todas as oito dimensões permanecem null quando não há evidência suficiente.
+- Evidências parciais e editoriais foram registradas com nível e ressalvas no JSON; não equivalem a notas.
+- Casos de continuidade, identidade, agência e versão foram mantidos explicitamente pendentes.
+
+## Próxima etapa editorial
+
+A triagem das três passagens está concluída. O passo seguinte não é atribuir notas em massa: é validar em histórias/episódios primários as evidências candidatas, resolver os casos de continuidade e então decidir conjuntamente quais dimensões podem receber pontuação. O lote continua isolado na branch de pesquisa; não há integração automática.
 
 ## Produção
 
