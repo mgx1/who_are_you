@@ -171,4 +171,5 @@ test("perfis incompletos usam traços das perguntas especiais e perfis completos
   assert.equal(ranked.find(item => item.apiId === "21").comparisonMode, "starred-questions");
   assert.equal(ranked.find(item => item.apiId === "22").comparisonMode, "original-questions");
   assert.equal(ranked.find(item => item.apiId === "21").shared[0].value, 80);
+  assert.equal(ranked.find(item => item.apiId === "21").shared[0].gap, 0);
 });
