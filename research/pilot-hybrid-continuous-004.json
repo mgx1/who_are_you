@@ -1247,6 +1247,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "ABC television series No Ordinary Family (2010–2011), Jim Powell; no comics continuity.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://abc.com/show/0c98e4f0-8df0-47e6-9ee4-57fd23615d72/about-the-show",
+            "description": "ABC official series synopsis"
+          },
+          {
+            "url": "https://d23.com/a-to-z/no-ordinary-family-television/",
+            "description": "Disney D23 series reference"
+          }
+        ],
+        "narrativeEvidence": "ABC's official synopsis establishes that Jim takes the family on a trip to strengthen family bonds, and that the resulting plane crash and new abilities affect family dynamics. This provides a starting point for examining family motivation, but it does not give enough detail about Jim's individual decisions after the accident.",
+        "openQuestions": "Review the series episodes, particularly Jim's work/family conflict and decisions as a newly powered parent. Avoid using his police-related job or super-strength as personality evidence.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1270,6 +1287,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "ABC television series No Ordinary Family (2010–2011), JJ Powell; same family continuity as Jim Powell.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://abc.com/show/0c98e4f0-8df0-47e6-9ee4-57fd23615d72/about-the-show",
+            "description": "ABC official series synopsis"
+          },
+          {
+            "url": "https://d23.com/a-to-z/no-ordinary-family-television/",
+            "description": "Disney D23 series reference"
+          }
+        ],
+        "narrativeEvidence": "The official series synopsis establishes JJ as one of the two teenage children in the Powell family and frames the family's new abilities as a test of whether they come closer together or further apart. The available official summaries do not describe JJ's choices in enough detail to support personality scores.",
+        "openQuestions": "Review episodes showing how JJ handles school, family expectations, secrecy, and his abilities. Keep all scores null until the actions themselves are sourced.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1293,6 +1327,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, John Wraith / Kestrel (John Carlisle), Earth-616 baseline; the catalog's aliases need cross-checking.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://x-men.fandom.com/wiki/John_Wraith",
+            "description": "Secondary X-Men character reference"
+          }
+        ],
+        "narrativeEvidence": "The search surfaced only a fan-maintained reference describing Wraith's participation in Team X and Weapon X. These affiliations are not evidence of loyalty, strategy, or control, and no primary narrative source was retrieved.",
+        "openQuestions": "Retrieve Wolverine vol. 2 #60 onward and Weapon X stories; examine his specific choices regarding teammates and the program. Keep all dimensions null.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1316,6 +1363,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Helen Takahama / Jolt, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "No sufficiently reliable official or detailed source for Helen Takahama was retrieved in this pass. Team affiliations alone cannot establish personality traits.",
+        "openQuestions": "Retrieve Thunderbolts (1997) and later Young Allies/Redeemers appearances; inspect her decisions, loyalties, and response to loss before scoring.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1339,6 +1394,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Jubilation Lee / Jubilee; the current evidence retrieved is specifically the official X-Men '97 adaptation, not automatically the full Earth-616 comics continuity.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf#page=6",
+            "description": "Marvel official X-Men '97 RPG character profile"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official X-Men '97 profile describes Jubilee as initially rebellious and immature, later maturing through her place in the X-Men, treating the team as the family she lacked, and protecting children during a cave-in. It also records her resisting exclusion from adult operations and preventing Apocalypse from using her as a host. These are concrete leads for loyalty, courage, and growth, but are limited to X-Men '97.",
+        "openQuestions": "Do not transfer this adaptation's characterization to Earth-616 without checking. Decide whether this entry should be comics Jubilee or X-Men '97 Jubilee; until then, no final score.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1367,6 +1435,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "2000 AD comic continuity, Judge Joseph Dredd; exclude film adaptations.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.2000ad.org/?choice=dredd&page=profiles&zone=thrill",
+            "description": "2000 AD character profile"
+          },
+          {
+            "url": "https://2000ad.com/wp-content/uploads/2019/11/40th_insert.pdf#page=2",
+            "description": "2000 AD official 40th anniversary primer"
+          }
+        ],
+        "narrativeEvidence": "2000 AD's profile frames Dredd as a lawman empowered to act as judge, jury, and executioner, with a preference for solitary patrols but occasional partnerships. The publisher's primer situates him in a dystopian police state and emphasizes the extreme powers of Judges. This is useful context but not enough to equate obedience to law with justice or cruelty with lack of empathy; specific stories are essential.",
+        "openQuestions": "Read America, The Apocalypse War, Letter from a Democrat, and key stories that challenge Dredd's view of the system. Do not treat his job or slogan as a trait score.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1390,6 +1475,14 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Cain Marko / Juggernaut, Earth-616 baseline; distinguish alternate-universe and film versions.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [],
+        "narrativeEvidence": "The official-source search did not surface a sufficiently detailed Marvel profile or story synopsis for Cain Marko in this pass. Origin labels, power descriptions, and reputation are insufficient for psychological scoring.",
+        "openQuestions": "Review X-Men stories, Uncanny X-Men, Juggernaut solo material, and the redemption/heroic periods; examine changes in his relationship with Charles Xavier and allies. Keep all scores null.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1413,6 +1506,19 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel 2099, Junkpile; likely X-Men 2099 continuity. The catalog entry needs identity confirmation against primary issues.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://www.figurerealm.com/characterprofile?action=view&id=121",
+            "description": "Secondary character reference"
+          }
+        ],
+        "narrativeEvidence": "A secondary profile identifies Junkpile as an X-Men 2099 character who turns against former teammates and helps arrange an assassination attempt against their leader. This is a useful lead for betrayal and conflict, but the source is not primary and does not establish the motivations or broader pattern.",
+        "openQuestions": "Verify the character in X-Men 2099 #1 and subsequent issues, including the exact issue of the betrayal and his motives. No scores until confirmed.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1436,6 +1542,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Vance Astrovik / Justice, Earth-616 baseline.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://newwarriors.com/team_roster/team_members_i-2/justice",
+            "description": "Secondary New Warriors history with detailed biographical events"
+          },
+          {
+            "url": "https://www.comics.org/character/4315/",
+            "description": "Grand Comics Database identity and publication chronology"
+          }
+        ],
+        "narrativeEvidence": "The available New Warriors history describes Vance's abusive childhood, his father's death after Vance retaliates with his powers, his imprisonment, release for good behavior, and later adoption of the Justice identity and leadership roles. This provides substantial leads for accountability, remorse, independence, and change, but the specific issues should be checked before scoring.",
+        "openQuestions": "Review New Warriors #s around the father’s death, trial/imprisonment, and later Justice leadership. Avoid reducing the character to a single violent event or the codename 'Justice'.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1459,6 +1582,23 @@
           "justica": null
         },
         "decision": "pending-medium-and-detailed-review"
+      },
+      "continuity": "Marvel Comics, Kang / Nathaniel Richards and temporal counterparts; continuity intentionally unresolved pending methodological decision.",
+      "mediumPass": {
+        "status": "initial-source-review",
+        "sources": [
+          {
+            "url": "https://share.marvel.com/comics/discover/2358/timeline-of-kang",
+            "description": "Marvel official timeline explicitly describing countless variations of Kang"
+          },
+          {
+            "url": "https://share.marvel.com/comics/discover/1989/kang-the-conqueror",
+            "description": "Marvel official reading list for Kang and time-divergent counterparts"
+          }
+        ],
+        "narrativeEvidence": "Marvel's official timeline explicitly notes countless Kang variations and traces identities including Rama-Tut, Kang, Scarlet Centurion, and the time-divergent duplicates central to Avengers stories. This confirms the continuity issue but does not support one unified personality profile across all variants.",
+        "openQuestions": "Keep this as a flagged methodological case. Do not consolidate Iron Lad, Immortus, Rama-Tut, Victor Timely, and other variants into one score without a jointly agreed rule.",
+        "scoring": "deferred-to-detailed-pass"
       }
     },
     {
@@ -1726,5 +1866,5 @@
       }
     }
   ],
-  "mediumPassStatus": "first 30 of 50 reviewed; remaining 20 pending"
+  "mediumPassStatus": "first 40 of 50 reviewed; remaining 10 pending"
 }
