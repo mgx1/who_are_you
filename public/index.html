@@ -184,10 +184,16 @@ function deriveFocusedTraits(){
  for(const dimension of dimensions){
   const set=starredQuestions.filter(q=>q.focus===dimension&&!q.targetProfiles);
   const raw=set.reduce((sum,q)=>{const idx=answers[questions.indexOf(q)];return sum+(idx===null||idx===undefined?0:Number(q.a[idx][1][dimension]||0));},0);
-  let mean=0,variance=0;
-  for(const q of set){const values=q.a.map(a=>Number(a[1][dimension]||0));const m=average(values);mean+=m;variance+=average(values.map(v=>(v-m)**2));}
-  const z=(raw-mean)/(Math.sqrt(variance)||1);
-  traits[dimension]=Math.round(100/(1+Math.exp(-z)));
+  if(set.length===1){
+   const values=set[0].a.map(a=>Number(a[1][dimension]||0));
+   const min=Math.min(...values),max=Math.max(...values);
+   traits[dimension]=max===min?50:Math.round((raw-min)/(max-min)*100);
+  }else{
+   let mean=0,variance=0;
+   for(const q of set){const values=q.a.map(a=>Number(a[1][dimension]||0));const m=average(values);mean+=m;variance+=average(values.map(v=>(v-m)**2));}
+   const z=(raw-mean)/(Math.sqrt(variance)||1);
+   traits[dimension]=Math.round(100/(1+Math.exp(-z)));
+  }
  }
  return traits;
 }

@@ -99,9 +99,15 @@ function focusedTraits(selected, questionsForProfile, stats) {
     const subset = questionsForProfile.filter(question => question.focus === dimension);
     if (!subset.length) continue;
     const raw = subset.reduce((sum, question) => sum + Number(question.a[selected.get(question)][1][dimension] || 0), 0);
-    const focusedStats = questionStats(subset, dimension);
-    const z = (raw - focusedStats.mean) / focusedStats.sd;
-    result[dimension] = Math.round(100 / (1 + Math.exp(-z)));
+    if (subset.length === 1) {
+      const values = subset[0].a.map(answer => Number(answer[1][dimension] || 0));
+      const min = Math.min(...values), max = Math.max(...values);
+      result[dimension] = max === min ? 50 : Math.round((raw - min) / (max - min) * 100);
+    } else {
+      const focusedStats = questionStats(subset, dimension);
+      const z = (raw - focusedStats.mean) / focusedStats.sd;
+      result[dimension] = Math.round(100 / (1 + Math.exp(-z)));
+    }
   }
   return result;
 }
