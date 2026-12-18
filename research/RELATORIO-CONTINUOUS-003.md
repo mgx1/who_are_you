@@ -2,10 +2,10 @@
 
 ## Resultado
 
-- 50 registros adicionais revisados.
-- 4 personagens receberam sugestões de dimensão.
+- 50 dossiês de segunda análise concluídos. Todos os 50 já constavam como revisados-sem-pontuação na auditoria global inicial; este lote aprofundou a busca narrativa e reavaliou esses casos.
+- 4 personagens receberam sugestões de dimensão após a segunda análise.
 - 9 valores são sugestões editoriais, ainda não integradas.
-- 46 perfis permaneceram sem nota nova por insuficiência de evidência, ambiguidade ou inadequação do instrumento.
+- 46 perfis permaneceram sem nota nova, mantendo a decisão anterior por insuficiência de evidência, ambiguidade ou inadequação do instrumento.
 
 ## Sugestões propostas
 
@@ -51,3 +51,7 @@ A versão akabab/superhero-api@0.3.0/api/all.json contém 563 registros únicos,
 ## Status de produção
 
 Pesquisa em branch separada. Não altera main, banco de produção, ranking, algoritmo ou Worker. Não há merge nem deploy.
+
+## Relação com a auditoria inicial
+
+Os 50 IDs deste lote foram encontrados no campo `reviewedButNotScored` do banco global anterior. Portanto, não representam 50 novos personagens fora da auditoria de 563: são 50 reavaliações mais profundas. Quatro casos passaram a ter sugestões editoriais após a localização de evidência narrativa adicional; os outros 46 permaneceram sem nota.
