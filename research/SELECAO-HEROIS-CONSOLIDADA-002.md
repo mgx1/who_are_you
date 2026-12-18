@@ -6,14 +6,15 @@ Status: shortlist editorial de pesquisa; não integrada ao quiz.
 
 ## Critério
 
-Manter personagens existentes no catálogo, com atuação heroica reconhecível. Alinhamento `good` da API não é prova de heroísmo nem evidência psicológica. Personagens de continuidade variável permanecem marcados para revisão. Anti-heróis e vilões não são incluídos apenas para aumentar o catálogo.
+Manter personagens existentes no catálogo que sejam heróis reconhecíveis em qualquer franquia: quadrinhos, anime/mangá, desenhos, cinema, televisão e jogos. O critério é ser um herói, não necessariamente um super-herói de quadrinhos. Alinhamento `good` da API não é prova de heroísmo nem evidência psicológica. Personagens de continuidade variável permanecem marcados para revisão. Anti-heróis e vilões não são incluídos apenas para aumentar o catálogo.
 
 ## Consolidação
 
 - Registros selecionados na primeira varredura: 163
 - Duplicações de identidade removidas: 3
-- Exclusões de escopo: 12
-- Shortlist consolidada: 148
+- Exclusões editoriais ainda mantidas: 10
+- Personagens reintegrados após ampliação do escopo: 2
+- Shortlist consolidada: 150
 
 ### Duplicações resolvidas
 
@@ -30,7 +31,7 @@ Os codinomes alternativos permanecem como contexto da mesma identidade, não com
 | ID | Personagem | Motivo |
 |---:|---|---|
 | 17 | Alfred Pennyworth | coadjuvante/aliado, fora do recorte de super-heróis |
-| 729 | Yoda | fora do recorte de super-heróis de quadrinhos |
+| 729 | Yoda | reintegrado: herói de Star Wars; o escopo agora aceita qualquer franquia |
 | 233 | Dr Manhattan | ambiguidade moral incompatível com seleção estrita |
 | 470 | Moon Knight | perfil predominantemente anti-heróico |
 | 724 | X-Man | versão alternativa e reconhecimento limitado |
@@ -39,8 +40,15 @@ Os codinomes alternativos permanecem como contexto da mesma identidade, não com
 | 484 | Namorita | reconhecimento muito restrito |
 | 600 | Simon Baz | reconhecimento restrito |
 | 607 | Snowbird | personagem de nicho |
-| 611 | Space Ghost | fora do núcleo de super-heróis de quadrinhos |
+| 611 | Space Ghost | reintegrado: super-herói de animação/quadrinhos, compatível com o escopo ampliado |
 | 719 | Wonder Man | reconhecimento geral limitado |
+
+### Reintegrações após definição do escopo
+
+| ID | Personagem | Justificativa |
+|---:|---|---|
+| 729 | Yoda | Personagem heroico de Star Wars, amplamente reconhecido; não precisa ser super-herói de quadrinhos para entrar no recorte. |
+| 611 | Space Ghost | Super-herói de animação e quadrinhos; a restrição anterior de franquia foi removida. |
 
 ### Revisão obrigatória antes dos perfis
 
