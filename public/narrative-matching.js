@@ -16,11 +16,13 @@ export function isUsableDimension(dimension, profileSources = []) {
   if (dimension.confidence === "very-low") return false;
   const rationale = String(dimension.rationale || "").trim();
   if (!rationale || /placeholder|não há evidência|nenhuma evidência|not enough evidence/i.test(rationale)) return false;
+  if (dimension.method === "interpretive-estimate") return dimension.confidence === "low" && dimension.evidenceLevel === "ESTIMATE";
   const sources = Array.isArray(dimension.sources) ? dimension.sources : profileSources;
   return sources.some(source => typeof source === "string" ? /^https?:\/\//i.test(source) : /^https?:\/\//i.test(source?.url || ""));
 }
 
 export function dimensionEvidenceWeight(dimension) {
+  if (dimension?.method === "interpretive-estimate") return 0.25;
   const confidence = CONFIDENCE_WEIGHTS[dimension?.confidence] ?? CONFIDENCE_WEIGHTS.low;
   return confidence * evidenceWeight(dimension?.evidenceLevel);
 }
