@@ -324,9 +324,9 @@ function drawShareCard(result){
  const bg=ctx.createLinearGradient(0,0,1080,1350);bg.addColorStop(0,"#171326");bg.addColorStop(1,"#34204c");ctx.fillStyle=bg;ctx.fillRect(0,0,1080,1350);
  ctx.fillStyle="#ffe14a";ctx.fillRect(0,0,1080,22);
  ctx.globalAlpha=.12;ctx.fillStyle="#fff";for(let y=70;y<1350;y+=42)for(let x=35;x<1080;x+=42){ctx.beginPath();ctx.arc(x,y,2,0,Math.PI*2);ctx.fill();}ctx.globalAlpha=1;
- ctx.fillStyle="#ffe14a";ctx.font="bold 58px Arial";ctx.fillText("WHO ARE YOU?",64,112);
+ ctx.fillStyle="#ffe14a";ctx.font="64px Bangers, Arial";ctx.fillText("WHO ARE YOU?",64,112);
  ctx.fillStyle="#f04438";ctx.fillRect(64,142,250,8);
- ctx.fillStyle="#fff8e9";ctx.font="bold 26px Arial";ctx.fillText("MEU ALTER EGO NO MULTIVERSO",64,205);
+ ctx.fillStyle="#fff8e9";ctx.font="bold 26px Inter, Arial";ctx.fillText("MEU ALTER EGO NO MULTIVERSO",64,205);
  const image=$("apiPortrait");
  if(image&&image.complete&&image.naturalWidth){
   const frame={x:64,y:250,w:420,h:570};
@@ -338,23 +338,26 @@ function drawShareCard(result){
  }else{
   roundedRect(ctx,64,250,420,570,18,"#49365f");ctx.fillStyle="#ffe14a";ctx.font="bold 170px Arial";ctx.textAlign="center";ctx.fillText("?",274,600);ctx.textAlign="left";
  }
- ctx.fillStyle="#fff8e9";ctx.font="bold 68px Arial";
+ ctx.fillStyle="#fff8e9";ctx.font="62px Bangers, Arial";
  let name=result.top.name.toUpperCase();if(name.length>18){ctx.font="bold 52px Arial";}
  const words=name.split(" ");let lines=[],line="";
  for(const word of words){const test=line?line+" "+word:word;if(ctx.measureText(test).width>510&&line){lines.push(line);line=word;}else line=test;}if(line)lines.push(line);
  lines.slice(0,3).forEach((t,i)=>ctx.fillText(t,535,340+i*70));
  roundedRect(ctx,535,565,475,185,18,"#ffe14a");
- ctx.fillStyle="#171326";ctx.font="bold 32px Arial";ctx.fillText("AFINIDADE ESTIMADA",570,620);
- ctx.fillStyle="#f04438";ctx.font="bold 112px Arial";ctx.fillText(result.pct+"%",565,720);
+ ctx.fillStyle="#171326";ctx.font="28px Bangers, Arial";ctx.fillText("AFINIDADE ESTIMADA",570,620);
+ ctx.fillStyle="#f04438";ctx.font="112px Bangers, Arial";ctx.fillText(result.pct+"%",565,720);
  ctx.fillStyle="#fff8e9";ctx.font="bold 27px Arial";ctx.fillText(String(result.top.universe||"UNIVERSO").toUpperCase().slice(0,34),535,805);
- ctx.fillStyle="#ffe14a";ctx.font="bold 30px Arial";ctx.fillText("MINHAS PRINCIPAIS CARACTERÍSTICAS",64,910);
+ ctx.fillStyle="#ffe14a";ctx.font="30px Bangers, Arial";ctx.fillText("MINHAS PRINCIPAIS CARACTERÍSTICAS",64,910);
  const traits=result.userTraits.slice(0,3);
  traits.forEach((trait,i)=>{const y=965+i*92;roundedRect(ctx,64,y,946,70,12,"#fff8e9");ctx.fillStyle="#171326";ctx.font="bold 30px Arial";ctx.fillText(trait.label.toUpperCase(),92,y+46);ctx.fillStyle="#f04438";ctx.textAlign="right";ctx.font="bold 32px Arial";ctx.fillText(trait.value+"/100",975,y+46);ctx.textAlign="left";});
- ctx.fillStyle="#fff8e9";ctx.font="bold 26px Arial";ctx.fillText("E VOCÊ? DESCUBRA SEU ALTER EGO.",64,1290);
- ctx.fillStyle="#ffe14a";ctx.font="bold 22px Arial";ctx.fillText("WHO ARE YOU? · TESTE DE PERSONALIDADE MULTIVERSAL",64,1325);
+ ctx.fillStyle="#fff8e9";ctx.font="bold 25px Inter, Arial";ctx.fillText("E VOCÊ? DESCUBRA SEU ALTER EGO.",64,1282);
+ ctx.fillStyle="#ffe14a";ctx.font="bold 22px Inter, Arial";ctx.fillText("who-are-you.ca-mota27-09.workers.dev",64,1325);
  return canvas;
 }
 async function makeShareCard(){
+ await document.fonts.ready;
+ const portrait=$("apiPortrait");
+ if(portrait&&!portrait.complete&&portrait.src){await Promise.race([new Promise(resolve=>{portrait.addEventListener("load",resolve,{once:true});portrait.addEventListener("error",resolve,{once:true});}),new Promise(resolve=>setTimeout(resolve,2500))]);}
  const canvas=drawShareCard(lastResult);
  const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));
  if(!blob)throw new Error("Não foi possível gerar a imagem.");
