@@ -139,7 +139,7 @@ function runScenario(mode, scenarioSeed) {
       partialUserTraits: partialTraits,
       partialUserTraitsByProfile
     });
-    if (ranking.length !== 75) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/75`);
+    if (ranking.length !== 141) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/141`);
     const winner = ranking[0];
     wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
     const fairTopTen = selectFairTopN(ranking, { topN: 10, relevanceSlots: 4, random });
@@ -188,19 +188,19 @@ const scenarios = [
   ["human-trend", 20261219],
   ["personality-coherent", 20261220]
 ];
-console.log("Simulação offline de robustez do WHO ARE YOU? — 75 perfis da seleção principal disponíveis / 30 perguntas.");
-console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 75).toLocaleString("pt-BR")}`);
+console.log("Simulação offline de robustez do WHO ARE YOU? — 141 heróis selecionados / 30 perguntas.");
+console.log(`Execuções por cenário: ${RUNS.toLocaleString("pt-BR")} | avaliações de perfil: ${(RUNS * scenarios.length * 141).toLocaleString("pt-BR")}`);
 console.log("Cenários: escolha uniforme; tendências humanas moderadas; respostas coerentes com arquétipos de personalidade.");
 for (const [mode, seed] of scenarios) {
   const result = runScenario(mode, seed);
   const label = mode === "random" ? "ALEATÓRIO" : mode === "human-trend" ? "TENDÊNCIA HUMANA" : "PERFIL COERENTE";
   console.log(`\n=== ${label} ===`);
   const distinctWinners = result.sorted.filter(([, count]) => count > 0).length;
-  console.log(`Personagens distintos vencedores: ${distinctWinners}/75`);
-  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/75`);
+  console.log(`Personagens distintos vencedores: ${distinctWinners}/141`);
+  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/141`);
   console.log(`Menor frequência observada no top 10: ${result.minimumTopTenRate.toFixed(2)}%`);
-  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/75`);
-  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(75,4,6,4)*100).toFixed(3)}%`);
+  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/141`);
+  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(141,4,6,4)*100).toFixed(3)}%`);
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
   for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
