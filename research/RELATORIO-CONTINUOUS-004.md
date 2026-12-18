@@ -38,6 +38,12 @@ Os 50 personagens receberam uma primeira revisão de fontes e continuidade. O JS
 
 A análise detalhada começou pelos dez primeiros personagens. Foram registrados exemplos narrativos específicos para Hela, Hellboy, Hellcat, Hercules, Hit-Girl, Hope Summers, Human Torch, Huntress, Husk e Hybrid. Hellboy e Huntress já apresentam evidências mais concretas para aprofundamento; nos demais, as fontes encontradas ainda são resumos editoriais, evidência indireta ou insuficientes. Nenhuma pontuação numérica foi atribuída: os registros indicam dimensões candidatas, nível de evidência e o que falta validar.
 
+## Passagem detalhada — personagens 11 a 20
+
+A segunda dezena foi analisada. Impulse e Indiana Jones agora têm evidências editoriais específicas para aprofundar coragem, responsabilidade e vínculos, mas ainda sem pontuações numéricas. Hyperion permanece com alerta de variantes de continuidade; Indigo, com alerta sobre agência e possível influência do espectro emocional. Hydro-Man, Iceman, Ink, Mulher Invisível, Iron Fist e Iron Monger continuam sem evidência narrativa primária suficiente para pontuar nesta etapa.
+
+Nenhuma nota foi atribuída. As fontes e ressalvas estão registradas individualmente no JSON.
+
 ## Próximas passagens
 
 1. **Média:** reunir sinopses, arcos e decisões narrativas para cada personagem, mantendo a continuidade fixa.
