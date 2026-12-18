@@ -73,3 +73,11 @@ test("metadados deixam explícito que a base continua pendente de validação na
   assert.equal(catalog.profileEstimationPolicy?.userAuthorized, true);
   assert.equal(catalog.profileEstimationPolicy?.status, "unvalidated-estimates");
 });
+
+test("o ranking do quiz contém somente heróis segundo o alinhamento da API", async () => {
+  const eligibility = JSON.parse(await readFile(new URL("../research/hero-eligibility-snapshot-001.json", import.meta.url), "utf8"));
+  assert.equal(eligibility.catalogProfileCount, 138);
+  assert.equal(eligibility.eligibleHeroCount, 102);
+  assert.equal(new Set(eligibility.heroProfileIds).size, 102);
+  assert.ok(eligibility.heroProfileIds.every(id => byId.has(String(id))));
+});
