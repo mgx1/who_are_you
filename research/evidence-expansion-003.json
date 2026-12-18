@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "baseFile": "public/character-profiles.json",
+  "researchBatch": "evidence-expansion-003",
+  "changes": [
+    {
+      "apiId": "38",
+      "name": "Aquaman",
+      "newTrait": {"empatia": 78},
+      "knownDimensions": 2,
+      "rankingEligibleV2": false,
+      "summary": "A DC apresenta Arthur Curry como elo entre a superfície e Atlantis, rei e membro fundador da Justice League. A sinopse de Aquaman: Rebirth #1 acrescenta que ele busca reconciliar sua herança dividida e integrar Atlantis à comunidade global. Isso sustenta uma nota moderada de empatia voltada à convivência entre comunidades, além do compromisso público já registrado em justiça. As demais dimensões permanecem desconhecidas.",
+      "evidence": {
+        "claim": "A sinopse oficial de Aquaman: Rebirth #1 descreve Arthur tentando reconciliar sua herança dividida e defendendo que Atlantis passe a integrar a comunidade global. Isso oferece evidência moderada de consideração por comunidades culturalmente separadas e busca de convivência; não prova empatia elevada em todas as relações.",
+        "source": "https://www.dc.com/comics/dc-universe-rebirth-2016/aquaman-rebirth-1",
+        "type": "sinopse oficial DC com comentário editorial do roteirista"
+      }
+    },
+    {
+      "apiId": "92",
+      "name": "Bishop (Lucas Bishop)",
+      "newTrait": {"independencia": 80},
+      "knownDimensions": 4,
+      "rankingEligibleV2": true,
+      "summary": "O material oficial Marvel descreve Bishop como sobrevivente de uma linha temporal devastada pelos Sentinelas. Ele inicialmente trabalhou para eles, mas rompeu com essa força e se uniu à resistência mutante. Sua decisão de lutar para impedir catástrofes sustenta coragem, lealdade e justiça; a ruptura com a autoridade que antes servia também oferece evidência moderada de independência de julgamento. A leitura permanece limitada à adaptação X-Men '97.",
+      "evidence": {
+        "claim": "A ficha oficial Marvel para X-Men '97 relata que Bishop rompeu com os Sentinelas e se juntou à resistência mutante após perceber que a força que servia também se voltava contra ele e contra seu povo. A mudança de posição diante de uma autoridade anterior sustenta autonomia de julgamento, embora sua nova aliança também expresse lealdade comunitária.",
+        "source": "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf",
+        "type": "material oficial Marvel — RPG X-Men '97"
+      }
+    },
+    {
+      "apiId": "103",
+      "name": "Black Lightning (Jefferson Pierce)",
+      "newTrait": {"coragem": 84},
+      "knownDimensions": 4,
+      "rankingEligibleV2": true,
+      "summary": "A DC descreve Jefferson como professor que escolheu a educação para ajudar jovens a desenvolver seu potencial e como herói que procura fortalecer comunidades, não apenas punir criminosos. Isso sustenta empatia, lealdade e justiça. A decisão de enfrentar gangues e criminosos que ameaçavam seus alunos e sua comunidade também sustenta coragem. Estratégia e controle não foram inferidos de sua profissão ou habilidades.",
+      "evidence": {
+        "claim": "A DC relata que Jefferson decidiu deixar de se esconder atrás de suas habilidades e enfrentar gangues e criminosos que ameaçavam sua comunidade e seus alunos. A escolha de agir diante de ameaças concretas sustenta coragem; a nota não deriva de seus poderes ou de sua condição de vigilante.",
+        "source": "https://www.dc.com/characters/black-lightning",
+        "type": "perfil oficial da DC"
+      }
+    }
+  ]
+}
