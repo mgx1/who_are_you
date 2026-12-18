@@ -221,22 +221,27 @@ async function loadCharacterCatalog(){
  catalogPromise=(async()=>{
   const status=$("catalogStatus"),button=$("start");
   button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";
-  status.textContent="Carregando os personagens disponíveis no catálogo...";
+  status.textContent="Carregando os 141 heróis da seleção editorial...";
   try{
    const response=await fetch("/api/characters/catalog");
    const payload=await response.json().catch(()=>({}));
    if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<500||Number(payload.count||payload.characters.length)<500)throw new Error(payload.error||"O catálogo não foi carregado corretamente (mínimo esperado: 500 personagens válidos).");
-   const narrativeResponse=await fetch("/data/narrative-profiles.json");
+   const [narrativeResponse,selectionResponse]=await Promise.all([fetch("/data/narrative-profiles.json"),fetch("/data/hero-profile-ids.json")]);
    const narrativeData=await narrativeResponse.json().catch(()=>({}));
+   const selectionData=await selectionResponse.json().catch(()=>({}));
    if(!narrativeResponse.ok||!Array.isArray(narrativeData.profiles))throw new Error("Os perfis narrativos não foram carregados.");
+   if(!selectionResponse.ok||!Array.isArray(selectionData.selectedHeroIds))throw new Error("A seleção editorial de heróis não foi carregada.");
+   const selectedIds=selectionData.selectedHeroIds.map(String);
+   if(selectedIds.length!==141||new Set(selectedIds).size!==141)throw new Error("A seleção editorial precisa conter exatamente 141 IDs únicos.");
    const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
-   characters=narrativeData.profiles
-    .filter(profile=>catalogById.get(String(profile.apiId))?.biography?.alignment==="good")
-    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))));
+   const profilesById=new Map(narrativeData.profiles.map(p=>[String(p.apiId),p]));
+   const missing=selectedIds.filter(id=>!catalogById.has(id)||!profilesById.has(id));
+   if(missing.length)throw new Error(`A seleção editorial está incompleta: ${missing.length} IDs sem perfil ou sem registro na API (${missing.join(", ")}).`);
+   characters=selectedIds.map(id=>buildNarrativeProfile(profilesById.get(id),catalogById.get(id)));
    narrativeProfileCount=characters.length;
-   if(characters.length<3)throw new Error("Não há heróis suficientes no cadastro.");
+   if(characters.length!==141)throw new Error("O ranking precisa receber os 141 heróis selecionados.");
    catalogLoaded=true;
-   status.textContent=`${characters.length} heróis cadastrados · somente personagens com alinhamento heroico participam do ranking · perfis estimados entram com peso reduzido e são identificados como estimativas`;
+   status.textContent=`${characters.length} heróis da seleção editorial · 141 personagens no ranking · estimativas interpretativas identificadas e com peso reduzido`;
    return true;
   }catch(error){
    characters=[];
