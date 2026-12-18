@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0",
+  "researchBatch": "evidence-expansion-006",
+  "reviewedProfiles": [
+    {
+      "apiId": "278",
+      "name": "General Zod (Dru-Zod)",
+      "result": "no_change",
+      "note": "A DC caracteriza Zod como líder militar e estrategista, mas essas evidências já estão refletidas em estratégia e ambição; não equivalem a controle emocional, lealdade ou coragem.",
+      "source": "https://www.dc.com/characters/zod"
+    },
+    {
+      "apiId": "294",
+      "name": "Gorilla Grodd",
+      "result": "no_change",
+      "note": "A busca por dominar humanos e símios já está representada em ambição e justiça; inteligência e poderes mentais não sustentam novas dimensões.",
+      "source": "https://www.dc.com/characters/gorilla-grodd"
+    },
+    {
+      "apiId": "298",
+      "name": "Green Arrow (Oliver Queen)",
+      "result": "no_change",
+      "note": "A DC destaca preocupação com pobreza e sofrimento e combate à corrupção, já refletidos em empatia e justiça; habilidades de arqueiro não foram usadas como estratégia.",
+      "source": "https://www.dc.com/characters/green-arrow"
+    },
+    {
+      "apiId": "306",
+      "name": "Green Lantern (Hal Jordan)",
+      "result": "no_change",
+      "note": "A DC descreve Hal como honesto, destemido e disposto a proteger necessitados; coragem e justiça já estão pontuadas. Não inferir empatia adicional sem ação narrativa específica.",
+      "source": "https://www.dc.com/characters/green-lantern"
+    },
+    {
+      "apiId": "361",
+      "name": "Jessica Jones",
+      "result": "no_change",
+      "note": "As fontes institucionais localizadas apresentam sinopses de casos e sua atuação como investigadora, mas não sustentam com precisão uma nova dimensão sem misturar versões ou inferir de sua profissão.",
+      "source": "https://share.marvel.com/comics/discover/1444/self-contained-stories"
+    },
+    {
+      "apiId": "367",
+      "name": "John Constantine",
+      "result": "no_change",
+      "note": "A DC descreve moralidade ambígua, egoísmo e desejo de fazer o certo; essas características não autorizam converter automaticamente cinismo em controle, nem sacrifícios em lealdade geral. Adaptações variam.",
+      "source": "https://www.dc.com/characters/john-constantine"
+    },
+    {
+      "apiId": "381",
+      "name": "Katniss Everdeen",
+      "result": "no_change",
+      "note": "A sinopse oficial de Scholastic destaca decisões entre sobrevivência, humanidade e amor, mas não oferece exemplos suficientes para adicionar uma nota específica sem reanalisar cenas e livros.",
+      "source": "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html"
+    },
+    {
+      "apiId": "405",
+      "name": "Lex Luthor",
+      "result": "no_change",
+      "note": "Não adicionar nota nesta rodada: inteligência, riqueza e carreira empresarial não são proxies de estratégia psicológica, independência ou controle.",
+      "source": "https://www.dc.com/characters/lex-luthor"
+    },
+    {
+      "apiId": "432",
+      "name": "Martian Manhunter (J'onn J'onzz)",
+      "result": "no_change",
+      "note": "A DC o descreve como gentil, sábio e dedicado a proteger a Terra; empatia, lealdade e justiça já estão representadas. Não converter liderança ou poderes telepáticos em estratégia.",
+      "source": "https://www.dc.com/characters/martian-manhunter"
+    },
+    {
+      "apiId": "435",
+      "name": "Master Chief (John-117)",
+      "result": "no_change",
+      "note": "A fonte oficial Halo consultada descreve missão e liderança operacional, mas isso não basta para atribuir empatia, controle ou independência psicológica.",
+      "source": "https://www.halowaypoint.com/news/audiobook-club-shadows-of-reach"
+    },
+    {
+      "apiId": "446",
+      "name": "Metamorpho (Rex Mason)",
+      "result": "no_change",
+      "note": "A DC o descreve explicitamente como bravo e como alguém que já deu a vida para salvar companheiros; coragem e lealdade já estão registradas.",
+      "source": "https://www.dc.com/characters/metamorpho"
+    },
+    {
+      "apiId": "216",
+      "name": "Deathstroke (Slade Wilson)",
+      "result": "no_change",
+      "note": "Não usar treinamento militar ou competência tática como proxy de estratégia psicológica; a evidência disponível não justifica uma nova dimensão.",
+      "source": "https://www.dc.com/characters/deathstroke"
+    },
+    {
+      "apiId": "38",
+      "name": "Aquaman (Arthur Curry)",
+      "result": "no_change",
+      "note": "Empatia, independência e justiça já estão registradas; não duplicar inferências derivadas de diplomacia ou dever de governante.",
+      "source": "https://www.dc.com/characters/aquaman"
+    },
+    {
+      "apiId": "194",
+      "name": "Cyborg (Victor Stone)",
+      "result": "no_change",
+      "note": "Coragem, empatia e justiça já estão registradas. Tecnologia e capacidade computacional não são proxies de estratégia ou controle.",
+      "source": "https://www.dc.com/characters/cyborg"
+    },
+    {
+      "apiId": "274",
+      "name": "Gambit (Remy LeBeau)",
+      "result": "no_change",
+      "note": "Empatia e lealdade já estão registradas; não usar perícia como ladrão ou sacrifício em uma adaptação para generalizar estratégia e independência em todas as continuidades.",
+      "source": "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
+    },
+    {
+      "apiId": "157",
+      "name": "Captain Marvel (Carol Danvers)",
+      "result": "no_change",
+      "note": "Independência e justiça já estão registradas; não misturar automaticamente o MCU com a continuidade de quadrinhos do perfil.",
+      "source": "https://www.marvel.com/characters/captain-marvel-carol-danvers"
+    },
+    {
+      "apiId": "214",
+      "name": "Deadshot (Floyd Lawton)",
+      "result": "no_change",
+      "note": "Controle já está registrado com base em caracterização autodestrutiva; habilidade de tiro não é autocontrole nem estratégia psicológica.",
+      "source": "https://www.dc.com/characters/deadshot"
+    },
+    {
+      "apiId": "212",
+      "name": "Deadman (Boston Brand)",
+      "result": "no_change",
+      "note": "Não inferir independência ou empatia adicional a partir do poder de possuir corpos; as dimensões existentes já refletem sua busca por justiça e proteção.",
+      "source": "https://www.dc.com/characters/deadman"
+    },
+    {
+      "apiId": "227",
+      "name": "Domino (Neena Thurman)",
+      "result": "no_change",
+      "note": "O poder de alterar probabilidades não constitui coragem, controle ou independência; não adicionar nota sem ação narrativa que sustente o construto.",
+      "source": "https://www.marvel.com/characters/domino-neena-thurman"
+    },
+    {
+      "apiId": "263",
+      "name": "Flash (Jay Garrick)",
+      "result": "no_change",
+      "note": "Empatia e lealdade já estão registradas; velocidade ou longevidade não sustentam novas dimensões psicológicas.",
+      "source": "https://www.dc.com/characters/flash"
+    }
+  ],
+  "addedDimensions": [],
+  "totals": {
+    "reviewedInThisBatch": 20,
+    "newDimensions": 0,
+    "profilesWithAnyNarrativeScores": 56,
+    "eligibleProfiles": 17,
+    "profilesBelowCoverageAmongScored": 39,
+    "profilesWithoutNarrativeScores": 507,
+    "catalogRecords": 563
+  },
+  "methodNote": "Nenhuma nota foi adicionada porque as fontes consultadas não sustentaram uma nova dimensão com evidência narrativa específica e compatível com a continuidade do perfil. Null permanece desconhecido."
+}
