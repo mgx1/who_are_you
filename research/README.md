@@ -86,3 +86,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Calibração de Dossiês de Heróis — Passagem 011](./RELATORIO-HERO-DOSSIERS-011.md): primeira recalibração de Cassandra Cain, Stephanie Brown, Bruce Wayne, Dick Grayson e Kate Kane; oito sugestões mantidas apenas como hipóteses, nenhuma nota final validada.
 
 - [Calibração de Dossiês de Heróis — Passagem 012](./RELATORIO-HERO-DOSSIERS-012.md): segunda rodada com Jefferson Pierce, Karen Beecher, Billy Batson, Victor Stone e Matt Murdock; duas hipóteses numéricas removidas por insuficiência de evidência.
+
+- [Comparação Cruzada das Dez Recalibrações — Passagem 013](./RELATORIO-HERO-DOSSIERS-013.md): comparação das dez sugestões antigas; nove números permanecem apenas como hipóteses e quatro foram removidos, sem pontuações finais validadas.
