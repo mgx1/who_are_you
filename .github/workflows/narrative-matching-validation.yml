@@ -1,0 +1,44 @@
+name: Narrative matching validation
+
+on:
+  push:
+    branches:
+      - research/narrative-matching-implementation-001
+  pull_request:
+    branches:
+      - research/matching-coverage-policy-001
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: npm install
+      - name: Run unit and dataset tests
+        run: npm test
+      - name: Simulate 50,000 random answers
+        run: npm run simulate
+        env:
+          SIM_RUNS: 50000
+      - name: Smoke test local Worker preview
+        run: |
+          set -e
+          (npx wrangler dev --local --port 8787 > /tmp/wrangler.log 2>&1 & echo $! > /tmp/wrangler.pid)
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8787/ > /tmp/home.html; then
+              break
+            fi
+            sleep 2
+          done
+          grep -q "WHO ARE YOU" /tmp/home.html
+          curl --fail --silent http://127.0.0.1:8787/data/narrative-profiles.json > /tmp/profiles.json
+          node -e 'const d=require("/tmp/profiles.json"); if(d.profiles.length!==400) process.exit(1); console.log("Worker preview served 400 narrative dossiers.")'
