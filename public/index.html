@@ -106,7 +106,7 @@ import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait, s
 
 let characters=[];
 let narrativeProfileCount=0;
-let catalogLoaded=false;
+let catalogLoaded=false,catalogPromise=null;
 let current=0,answers=Array(questions.length).fill(null),lastResult=null,advanceTimer=null;
 
 function statValue(stats,key){const raw=stats?.[key];if(raw===null||raw===undefined||raw===""||raw==="null")return null;const n=Number(raw);return Number.isFinite(n)?Math.max(0,Math.min(100,n)):null;}
@@ -124,29 +124,33 @@ const traitMeaning={
 };
 async function loadCharacterCatalog(){
  if(catalogLoaded)return true;
- const status=$("catalogStatus"),button=$("start");
- button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";
- status.textContent="Carregando os personagens disponíveis no catálogo...";
- try{
-  const response=await fetch("/api/characters/catalog");
-  const payload=await response.json().catch(()=>({}));
-  if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<500||Number(payload.count||payload.characters.length)<500)throw new Error(payload.error||"O catálogo não foi carregado corretamente (mínimo esperado: 500 personagens válidos).");
-  const narrativeResponse=await fetch("/data/narrative-profiles.json");
-  const narrativeData=await narrativeResponse.json().catch(()=>({}));
-  if(!narrativeResponse.ok||!Array.isArray(narrativeData.profiles))throw new Error("Os perfis narrativos não foram carregados.");
-  const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
-  narrativeProfileCount=narrativeData.profiles.length;
-  characters=narrativeData.profiles
-   .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))||null));
-  if(characters.length!==narrativeProfileCount||characters.length!==400)throw new Error("O conjunto de dossiês está incompleto: o ranking exige os 400 personagens.");
-  catalogLoaded=true;
-  status.textContent=`${characters.length}/400 personagens participam do ranking · ${narrativeProfileCount} dossiês · evidências ausentes tratadas como desconhecidas`;
-  return true;
- }catch(error){
-  characters=[];
-  status.textContent="Não foi possível carregar o catálogo. Verifique a conexão e tente novamente; o teste não usará uma lista reduzida.";
-  return false;
- }finally{button.disabled=false;button.textContent="INICIAR TESTE →";}
+ if(catalogPromise)return catalogPromise;
+ catalogPromise=(async()=>{
+  const status=$("catalogStatus"),button=$("start");
+  button.disabled=true;button.textContent="CARREGANDO MULTIVERSO...";
+  status.textContent="Carregando os personagens disponíveis no catálogo...";
+  try{
+   const response=await fetch("/api/characters/catalog");
+   const payload=await response.json().catch(()=>({}));
+   if(!response.ok||!Array.isArray(payload.characters)||payload.characters.length<500||Number(payload.count||payload.characters.length)<500)throw new Error(payload.error||"O catálogo não foi carregado corretamente (mínimo esperado: 500 personagens válidos).");
+   const narrativeResponse=await fetch("/data/narrative-profiles.json");
+   const narrativeData=await narrativeResponse.json().catch(()=>({}));
+   if(!narrativeResponse.ok||!Array.isArray(narrativeData.profiles))throw new Error("Os perfis narrativos não foram carregados.");
+   const catalogById=new Map(payload.characters.map(c=>[String(c.id),c]));
+   narrativeProfileCount=narrativeData.profiles.length;
+   characters=narrativeData.profiles
+    .map(profile=>buildNarrativeProfile(profile,catalogById.get(String(profile.apiId))||null));
+   if(characters.length!==narrativeProfileCount||characters.length!==400)throw new Error("O conjunto de dossiês está incompleto: o ranking exige os 400 personagens.");
+   catalogLoaded=true;
+   status.textContent=`${characters.length}/400 personagens participam do ranking · ${narrativeProfileCount} dossiês · evidências ausentes tratadas como desconhecidas`;
+   return true;
+  }catch(error){
+   characters=[];
+   status.textContent="Não foi possível carregar o catálogo. Verifique a conexão e tente novamente; o teste não usará uma lista reduzida.";
+   return false;
+  }finally{button.disabled=false;button.textContent="INICIAR TESTE →";}
+ })();
+ try{return await catalogPromise;}finally{catalogPromise=null;}
 }
 const $=id=>document.getElementById(id);
 function show(id){["home","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id));window.scrollTo({top:0,behavior:"smooth"});}
@@ -258,7 +262,16 @@ function escapeHtml(value){
   return "&#39;";
  });
 }
-function showResult(){
+async function showResult(){
+ if(!catalogLoaded){
+  $("hint").textContent="Carregando os 400 personagens para calcular seu resultado...";
+  const ready=await loadCharacterCatalog();
+  if(!ready){
+   $("hint").textContent="Não foi possível carregar os personagens. Tente novamente quando a conexão estiver estável.";
+   alert("O catálogo completo não carregou. Suas respostas continuam salvas; tente revelar o resultado novamente.");
+   return;
+  }
+ }
  let r;
  try{r=calculate();}catch(error){alert(error.message||"Não foi possível calcular o resultado.");return;}
  const c=r.top;
@@ -277,7 +290,7 @@ function showResult(){
  $("alternatives").innerHTML=r.discoveryTopTen.slice(1).map((item,index)=>`<div class="alt"><span>${escapeHtml(item.name)} <small>· ${escapeHtml(item.universe)} · ${item.coverage}/8 dimensões · ${item.selectionReason==="discovery"?"descoberta":"compatibilidade"}${item.coverage===0?" · sem evidência":""}</small></span><span>${item.coverage===0?"não estimável":Math.round(item.score)+"%"}</span></div>`).join("");
  $("progress").style.width="100%";show("result");
 }
-$("start").onclick=async()=>{const ok=await loadCharacterCatalog();if(!ok){alert("Não foi possível carregar o catálogo completo de personagens. Verifique a conexão e tente novamente.");return;}current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
+$("start").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");loadCharacterCatalog();};
 $("next").onclick=()=>{};
 $("back").onclick=()=>{window.clearTimeout(advanceTimer);if(current>0){current--;renderQuestion();}};
 $("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
