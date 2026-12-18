@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.0",
+  "pilot": "narrative-profile-hybrid-001",
+  "status": "methodology-pilot-not-production-data",
+  "scope": 20,
+  "dimensions": 8,
+  "evidenceLevels": {
+    "L1": "Evidência direta: decisão, ação, comportamento ou relação específica descrita na fonte.",
+    "L2": "Caracterização consistente: descrição editorial explícita, com continuidade identificada.",
+    "L3": "Inferência editorial controlada: interpretação de escolhas/consequências; explicitar o salto interpretativo."
+  },
+  "nullPolicy": "Desconhecido, nunca neutro; não usar powerstats, alinhamento, profissão, poderes, nome ou reputação como substitutos.",
+  "profiles": [
+    {
+      "apiId": "46",
+      "name": "Arsenal",
+      "evidenceLevel": "L2",
+      "existingScores": "justica:76",
+      "personalityDossier": "Roy busca recuperação após dependência/depressão e é descrito pela DC como pronto para levar justiça ao mundo.",
+      "sources": [
+        "https://www.dc.com/characters/arsenal"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": null
+    },
+    {
+      "apiId": "107",
+      "name": "Black Widow",
+      "evidenceLevel": "L2",
+      "existingScores": "estrategia:88; independencia:84",
+      "personalityDossier": "Reúne segredos por anos e busca respostas após traição de antigos aliados, usando engenhosidade e experiência.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/702/declan-shalveys-top-picks"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Não generalizar fases/adaptações."
+    },
+    {
+      "apiId": "115",
+      "name": "Blink",
+      "evidenceLevel": "L2/L3",
+      "existingScores": "independencia:78; justica:82",
+      "personalityDossier": "Combatente da resistência Age of Apocalypse e líder dos Exiles; missão coletiva sustenta justiça apenas por inferência.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/1147/blink"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Revisar continuidade e justiça inferida."
+    },
+    {
+      "apiId": "126",
+      "name": "Blue Beetle III (Jaime Reyes)",
+      "evidenceLevel": "L2",
+      "existingScores": "lealdade:92; justica:88",
+      "personalityDossier": "A DC enfatiza família, legado, responsabilidade e defesa de El Paso.",
+      "sources": [
+        "https://www.dc.com/characters/blue-beetle",
+        "https://www.dc.com/blog/2023/08/25/feeling-blue-why-jaime-reyes-is-the-hero-of-the-summer"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Não converter combate em coragem."
+    },
+    {
+      "apiId": "142",
+      "name": "Bumblebee",
+      "evidenceLevel": "L2",
+      "existingScores": "independencia:88; lealdade:94",
+      "personalityDossier": "Construiu o próprio traje; descrita como brilhante, adaptável e leal; em uma fase prioriza a família.",
+      "sources": [
+        "https://www.dc.com/characters/bumblebee",
+        "https://www.dc.com/blog/2021/02/01/the-history-of-bumblebee-d-cs-first-african-american-superheroine"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Afastamento familiar não prova empatia."
+    },
+    {
+      "apiId": "152",
+      "name": "Captain Cold",
+      "evidenceLevel": "L1/L3",
+      "existingScores": "controle:82; lealdade:88; justica:62",
+      "personalityDossier": "Código impede matar inocentes e regula os Rogues, embora Snart continue roubando.",
+      "sources": [
+        "https://www.dc.com/characters/captain-cold",
+        "https://www.dc.com/blog/2017/05/16/the-flash-villains-so-cold"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Justiça moderada; código limitado não é altruísmo."
+    },
+    {
+      "apiId": "181",
+      "name": "Clock King",
+      "evidenceLevel": "L2",
+      "existingScores": "estrategia:88",
+      "personalityDossier": "DC descreve precisão temporal e planos perfeitamente cronometrados.",
+      "sources": [
+        "https://www.dc.com/blog/2014/11/25/the-dctv-secrets-of-the-flash-episode-7-power-outage"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Fonte é da versão televisiva."
+    },
+    {
+      "apiId": "184",
+      "name": "Colossal Boy (Gim Allon)",
+      "evidenceLevel": "L3",
+      "existingScores": "lealdade:86",
+      "personalityDossier": "A evidência registrada é apenas identificação de personagem/alias em catálogo suplementar.",
+      "sources": [
+        "https://gist.github.com/graphicstone/be06b5fd0468a45c79aded445f81967d"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialFlag": "SINALIZAR REMOÇÃO: fonte não narrativa."
+    },
+    {
+      "apiId": "185",
+      "name": "Colossus",
+      "evidenceLevel": "L2",
+      "existingScores": "empatia:82",
+      "personalityDossier": "Marvel o descreve como gigante gentil e artista sob a forma metálica.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/445/colossus"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Caracterização promocional curta."
+    },
+    {
+      "apiId": "212",
+      "name": "Deadman",
+      "evidenceLevel": "L1",
+      "existingScores": "empatia:82; justica:92",
+      "personalityDossier": "Após encontrar o assassino, continua ajudando pessoas, protegendo inocentes e equilibrando a justiça.",
+      "sources": [
+        "https://www.dc.com/characters/deadman"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Não inferir coragem do poder."
+    },
+    {
+      "apiId": "214",
+      "name": "Deadshot",
+      "evidenceLevel": "L1/L3",
+      "existingScores": "lealdade:86; controle:30",
+      "personalityDossier": "É ferozmente leal à filha Zoe; também é descrito como autodestrutivo e buscador de emoções fortes.",
+      "sources": [
+        "https://www.dc.com/characters/deadshot"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Lealdade específica à filha; controle é inferência limitada."
+    },
+    {
+      "apiId": "216",
+      "name": "Deathstroke",
+      "evidenceLevel": "L1",
+      "existingScores": "lealdade:18",
+      "personalityDossier": "Prioriza benefício próprio e manipula o próprio código de honra para justificar traição.",
+      "sources": [
+        "https://www.dc.com/characters/deathstroke"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Lealdade baixa não significa ausência de afeto."
+    },
+    {
+      "apiId": "227",
+      "name": "Domino",
+      "evidenceLevel": "L3",
+      "existingScores": "coragem:78; independencia:82",
+      "personalityDossier": "Escapou de programa governamental que pretendia transformá-la em arma e construiu trajetória própria.",
+      "sources": [
+        "https://share.marvel.com/comics/discover/934/domino"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Notas inferenciais; não usar poder de probabilidade."
+    },
+    {
+      "apiId": "263",
+      "name": "Flash (Jay Garrick)",
+      "evidenceLevel": "L2/L3",
+      "existingScores": "empatia:88; lealdade:88",
+      "personalityDossier": "Descrito como compassivo e gentil; atua como mentor de novas gerações.",
+      "sources": [
+        "https://www.dc.com/characters/jay-garrick"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Lealdade comunitária é inferida."
+    },
+    {
+      "apiId": "274",
+      "name": "Gambit",
+      "evidenceLevel": "L2",
+      "existingScores": "empatia:82; lealdade:88",
+      "personalityDossier": "Material oficial X-Men '97 destaca cuidado com amigos e lealdade aos X-Men; o sacrifício está descrito na adaptação.",
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Coragem 90 do Lote 005 segue em patch separado."
+    },
+    {
+      "apiId": "278",
+      "name": "General Zod",
+      "evidenceLevel": "L2",
+      "existingScores": "estrategia:88; ambicao:94",
+      "personalityDossier": "DC o descreve como líder militar/estrategista que tentou tomar o controle de Krypton.",
+      "sources": [
+        "https://www.dc.com/characters/zod",
+        "https://www.dc.com/blog/2024/01/05/the-rise-and-fall-and-rise-and-fall-and-rise-of-general-zod"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Não inferir coragem/justiça de ser antagonista."
+    },
+    {
+      "apiId": "298",
+      "name": "Green Arrow",
+      "evidenceLevel": "L2",
+      "existingScores": "empatia:92; justica:96",
+      "personalityDossier": "Preocupação com pobreza e sofrimento social; defensor de justiça social.",
+      "sources": [
+        "https://www.dc.com/characters/green-arrow"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Não usar arquearia como traço psicológico."
+    },
+    {
+      "apiId": "306",
+      "name": "Green Lantern (Hal Jordan)",
+      "evidenceLevel": "L2",
+      "existingScores": "coragem:90; justica:88",
+      "personalityDossier": "DC o caracteriza como honesto, destemido e disposto a proteger necessitados.",
+      "sources": [
+        "https://www.dc.com/characters/green-lantern"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Não converter anel/força de vontade em controle."
+    },
+    {
+      "apiId": "367",
+      "name": "John Constantine",
+      "evidenceLevel": "L2/L3",
+      "existingScores": "estrategia:82; independencia:78",
+      "personalityDossier": "Investigador ocultista astuto e manipulador, mas capaz de deixar egoísmo de lado para fazer o que considera certo.",
+      "sources": [
+        "https://www.dc.com/characters/john-constantine"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Independência é inferência; justiça permanece desconhecida."
+    },
+    {
+      "apiId": "405",
+      "name": "Lex Luthor",
+      "evidenceLevel": "L2",
+      "existingScores": "estrategia:88; ambicao:94",
+      "personalityDossier": "Usa inteligência para ganho próprio e vingança; planos quase derrotam Superman, mas ego compromete estratégias.",
+      "sources": [
+        "https://www.dc.com/characters/lex-luthor"
+      ],
+      "unscoredDimensions": "null = desconhecido; manter sem nota até evidência",
+      "editorialCaveat": "Estratégia não é competência moral."
+    }
+  ],
+  "findings": {
+    "profilesReviewed": 20,
+    "existingScoresReviewed": 36,
+    "newScoresAdded": 0,
+    "flaggedForReview": 1,
+    "flaggedCharacter": "Colossal Boy (Gim Allon)",
+    "note": "Primeiro teste valida dossiê e classificação da evidência; notas antigas preservadas. Uma nota sinalizada porque a fonte registrada é apenas identificação de catálogo, não evidência narrativa.",
+    "profilesFlaggedForReview": 1
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.1",
+  "pilot": "narrative-profile-hybrid-continuous-013",
+  "status": "provisional-research-complete-validation-pending",
+  "batchSize": 3,
+  "catalog": {
+    "source": "akabab/superhero-api@0.3.0/api/all.json",
+    "records": 563,
+    "selection": "final three unused records in upstream catalog order, excluding profile IDs in continuous batches 001-012 and evidence-expansion dossiers 003-006",
+    "coveredBefore": 561,
+    "remainingBefore": 3,
+    "remainingAfter": 0
+  },
+  "method": "hybrid-dossier-with-evidence-tiered-provisional-scoring",
+  "evidenceLevels": {
+    "L1": "specific action/decision in a primary narrative source",
+    "L2": "explicit editorial or official characterization",
+    "L3": "controlled inference or explicit placeholder when evidence is insufficient"
+  },
+  "coverageScoringPolicy": {
+    "rules": [
+      "Use narrative decisions, motivations, bonds, conflicts and change; never use powerstats, alignment, occupation, powers, name or reputation as personality evidence.",
+      "Each dimension carries independent confidence and rationale.",
+      "Use 50 only as an explicitly labeled neutral placeholder when evidence is insufficient; it is not a factual neutral score.",
+      "Flag continuity, identity, agency, age, non-human cognition, host influence and adaptations.",
+      "A complete provisional record is not a validated production profile.",
+      "Do not transfer behavior between continuities or distinct character identities."
+    ],
+    "completion": "3/3 records, 24/24 numeric fields; 2 profiles have official editorial sources; 1 full placeholder; all estimates require primary-scene validation."
+  },
+  "dimensions": [
+    "estrategia",
+    "coragem",
+    "ambicao",
+    "empatia",
+    "independencia",
+    "controle",
+    "lealdade",
+    "justica"
+  ],
+  "profiles": [
+    {
+      "apiId": "728",
+      "name": "Ymir",
+      "identity": "Ymir",
+      "apiPublisher": "Marvel Comics",
+      "firstAppearance": "JOURNEY INTO MYSTERY #97",
+      "continuityStatus": "source-review-pending",
+      "identityNote": "Identidade inicial conforme Akabab 0.3.0 (Ymir); confirmar versão e continuidade antes de comparação.",
+      "sources": [],
+      "rapidPass": {
+        "scores": {
+          "estrategia": 50,
+          "coragem": 50,
+          "ambicao": 50,
+          "empatia": 50,
+          "independencia": 50,
+          "controle": 50,
+          "lealdade": 50,
+          "justica": 50
+        },
+        "decision": "provisional-placeholder-not-comparable"
+      },
+      "continuity": "Marvel Comics; interpretar como Ymir, o gigante de gelo da mitologia de Thor, sem fundir com outros seres chamados Ymir ou com entidades de outras adaptações.",
+      "mediumPass": {
+        "status": "source-review-pending",
+        "sources": [],
+        "narrativeEvidence": "Não foi reunida evidência narrativa oficial/editorial específica suficiente para pontuar sem recorrer a proxies proibidos.",
+        "openQuestions": "Validar decisões concretas em cenas primárias, contraexemplos, mudanças ao longo do tempo e limites da continuidade selecionada. Não usar powerstats, alinhamento, profissão, poderes, nome ou reputação como evidência.",
+        "scoring": "Pontuações provisórias de pesquisa; não validadas para produção."
+      },
+      "detailedPass": {
+        "status": "provisional-placeholder-not-comparable",
+        "scores": {
+          "estrategia": 50,
+          "coragem": 50,
+          "ambicao": 50,
+          "empatia": 50,
+          "independencia": 50,
+          "controle": 50,
+          "lealdade": 50,
+          "justica": 50
+        },
+        "dimensions": {
+          "estrategia": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "coragem": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "ambicao": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "empatia": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "independencia": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "controle": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "lealdade": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          },
+          "justica": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: não foi encontrada evidência narrativa oficial/editorial específica suficiente nesta revisão para sustentar esta dimensão. Não interpretar como traço real nem como neutralidade factual."
+          }
+        },
+        "basis": "Nenhuma evidência narrativa oficial/editorial específica suficiente foi anexada nesta rodada.",
+        "decision": "All eight values are explicit neutral placeholders (50); not factual personality scores."
+      }
+    },
+    {
+      "apiId": "729",
+      "name": "Yoda",
+      "identity": "Yoda",
+      "apiPublisher": "George Lucas",
+      "firstAppearance": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "continuityStatus": "source-backed-provisional",
+      "identityNote": "Identidade inicial conforme Akabab 0.3.0 (Yoda); confirmar versão e continuidade antes de comparação.",
+      "sources": [
+        "https://www.starwars.com/databank/yoda",
+        "https://www.starwars.com/databank/yoda-biography-gallery"
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": 85,
+          "coragem": 80,
+          "ambicao": 55,
+          "empatia": 75,
+          "independencia": 75,
+          "controle": 85,
+          "lealdade": 80,
+          "justica": 85
+        },
+        "decision": "provisional-profile-needs-primary-scene-validation"
+      },
+      "continuity": "Star Wars; continuidade audiovisual oficial da Lucasfilm conforme Databank consultado. Não transferir automaticamente para Legends ou adaptações derivadas.",
+      "mediumPass": {
+        "status": "official-editorial-summary-reviewed-primary-scenes-pending",
+        "sources": [
+          {
+            "url": "https://www.starwars.com/databank/yoda",
+            "description": "Fonte oficial/editorial consultada; resumo de caracterização, não substitui análise de cenas primárias."
+          },
+          {
+            "url": "https://www.starwars.com/databank/yoda-biography-gallery",
+            "description": "Fonte oficial/editorial consultada; resumo de caracterização, não substitui análise de cenas primárias."
+          }
+        ],
+        "narrativeEvidence": "O Databank oficial descreve Yoda como mestre Jedi que orienta Anakin sobre desapego, atribui Ahsoka como aprendiz para ajudar Anakin a amadurecer, conduz uma jornada de autoconhecimento durante as Guerras Clônicas, reconhece a própria hubris e os erros da Ordem ao se tornar guerreira, depois treina Luke e o alerta contra a imprudência. O perfil oficial também relata seu confronto com Darth Sidious e seu exílio após a derrota.",
+        "openQuestions": "Validar decisões concretas em cenas primárias, contraexemplos, mudanças ao longo do tempo e limites da continuidade selecionada. Não usar powerstats, alinhamento, profissão, poderes, nome ou reputação como evidência.",
+        "scoring": "Pontuações provisórias de pesquisa; não validadas para produção."
+      },
+      "detailedPass": {
+        "status": "provisional-profile-complete-low-confidence",
+        "scores": {
+          "estrategia": 85,
+          "coragem": 80,
+          "ambicao": 55,
+          "empatia": 75,
+          "independencia": 75,
+          "controle": 85,
+          "lealdade": 80,
+          "justica": 85
+        },
+        "dimensions": {
+          "estrategia": {
+            "score": 85,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "A designação de Ahsoka como aprendiz de Anakin e a orientação a longo prazo de Luke indicam planejamento pedagógico e leitura das consequências; inferência editorial a partir da cronologia resumida."
+          },
+          "coragem": {
+            "score": 80,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Enfrenta Sidious e encara visões de seu próprio lado sombrio; a fonte sustenta disposição para enfrentar ameaças e autoconfronto, sem medir coragem em todas as situações."
+          },
+          "ambicao": {
+            "score": 55,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Mantém o objetivo de preservar a possibilidade de retorno dos Jedi, mas a fonte não sugere busca por poder pessoal. Nota moderada e provisória para orientação a um objetivo coletivo."
+          },
+          "empatia": {
+            "score": 75,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Procura orientar Anakin diante do medo de perder alguém e investe no amadurecimento dele e de Luke; sua doutrina de desapego também pode limitar a expressão de empatia em certos conflitos."
+          },
+          "independencia": {
+            "score": 75,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Reconhece a hubris e os erros institucionais da Ordem Jedi, sinal de revisão crítica; permanece, contudo, profundamente ligado à tradição Jedi."
+          },
+          "controle": {
+            "score": 85,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Ensina calma e desapego, atravessa provas espirituais e confronta o próprio lado sombrio. A nota descreve disciplina como ideal e prática apresentada, não ausência absoluta de falhas."
+          },
+          "lealdade": {
+            "score": 80,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Permanece dedicado à Ordem e à formação de novos Jedi, mesmo após a queda da República; sua revisão crítica da instituição torna a lealdade menos automática."
+          },
+          "justica": {
+            "score": 85,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "A atuação contra os Sith e a reflexão sobre o erro dos Jedi ao se tornarem guerreiros apontam compromisso com paz e justiça, não apenas obediência institucional."
+          }
+        },
+        "basis": "O Databank oficial descreve Yoda como mestre Jedi que orienta Anakin sobre desapego, atribui Ahsoka como aprendiz para ajudar Anakin a amadurecer, conduz uma jornada de autoconhecimento durante as Guerras Clônicas, reconhece a própria hubris e os erros da Ordem ao se tornar guerreira, depois treina Luke e o alerta contra a imprudência. O perfil oficial também relata seu confronto com Darth Sidious e seu exílio após a derrota.",
+        "decision": "Provisional estimates based on official editorial character summaries; primary-scene validation required."
+      }
+    },
+    {
+      "apiId": "731",
+      "name": "Zoom",
+      "identity": "Hunter Zolomon",
+      "apiPublisher": "DC Comics",
+      "firstAppearance": "Flash Secret Files #3",
+      "continuityStatus": "source-backed-provisional",
+      "identityNote": "Identidade inicial conforme Akabab 0.3.0 (Hunter Zolomon); confirmar versão e continuidade antes de comparação.",
+      "sources": [
+        "https://www.dc.com/characters/zoom"
+      ],
+      "rapidPass": {
+        "scores": {
+          "estrategia": 70,
+          "coragem": 50,
+          "ambicao": 85,
+          "empatia": 15,
+          "independencia": 85,
+          "controle": 25,
+          "lealdade": 30,
+          "justica": 15
+        },
+        "decision": "provisional-profile-needs-primary-scene-validation"
+      },
+      "continuity": "DC Comics; Hunter Zolomon como Zoom, separado de Eobard Thawne/Professor Zoom e de outras versões ou identidades que usem o codinome.",
+      "mediumPass": {
+        "status": "official-editorial-summary-reviewed-primary-scenes-pending",
+        "sources": [
+          {
+            "url": "https://www.dc.com/characters/zoom",
+            "description": "Fonte oficial/editorial consultada; resumo de caracterização, não substitui análise de cenas primárias."
+          }
+        ],
+        "narrativeEvidence": "O perfil oficial da DC relata que Hunter Zolomon estudou psicologia e criminologia após traumas familiares, ingressou no FBI, perdeu o sogro após uma falha operacional, ficou paralisado após ataque de Gorilla Grodd, pediu ao Flash para alterar o passado, e, após a recusa, tentou fazê-lo por conta própria. Passou a impor tragédias a heróis, alegando que isso os tornaria melhores, ameaçando também pessoas próximas ao Flash.",
+        "openQuestions": "Validar decisões concretas em cenas primárias, contraexemplos, mudanças ao longo do tempo e limites da continuidade selecionada. Não usar powerstats, alinhamento, profissão, poderes, nome ou reputação como evidência.",
+        "scoring": "Pontuações provisórias de pesquisa; não validadas para produção."
+      },
+      "detailedPass": {
+        "status": "provisional-profile-complete-low-confidence",
+        "scores": {
+          "estrategia": 70,
+          "coragem": 50,
+          "ambicao": 85,
+          "empatia": 15,
+          "independencia": 85,
+          "controle": 25,
+          "lealdade": 30,
+          "justica": 15
+        },
+        "dimensions": {
+          "estrategia": {
+            "score": 70,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "A formação em psicologia e criminologia e o plano deliberado de provocar tragédias para moldar heróis indicam planejamento instrumental; a tentativa temporal mal calculada mostra limites dessa estratégia."
+          },
+          "coragem": {
+            "score": 50,
+            "confidence": "very-low",
+            "evidenceLevel": "L3",
+            "rationale": "Placeholder neutro 50: assumir riscos ou tentar alterar o tempo não comprova, por si só, coragem moral ou disposição altruísta para enfrentar perigo."
+          },
+          "ambicao": {
+            "score": 85,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Dedica-se persistentemente a impor sua própria visão de como os heróis deveriam evoluir, mesmo por meios violentos; a meta é ideológica e obsessiva, não busca convencional por status."
+          },
+          "empatia": {
+            "score": 15,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Submete terceiros a sofrimento deliberado e ameaça pessoas próximas ao Flash sob a justificativa de fazê-los melhores; demonstra baixa consideração pela autonomia e pelo dano alheio."
+          },
+          "independencia": {
+            "score": 85,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "Após a recusa do Flash, decide agir por conta própria e adota método próprio; autonomia alta, embora usada de forma coercitiva."
+          },
+          "controle": {
+            "score": 25,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "A fixação em provocar trauma e a escalada para ameaçar entes queridos sugerem regulação deficiente e domínio da ideia sobre o julgamento; inferência editorial."
+          },
+          "lealdade": {
+            "score": 30,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "A relação com o Flash é central, mas Hunter transforma a amizade em instrumento de coerção e ameaça os próximos dele. Não confundir obsessão relacional com lealdade."
+          },
+          "justica": {
+            "score": 15,
+            "confidence": "low",
+            "evidenceLevel": "L2/L3",
+            "rationale": "A DC descreve sua visão de heroísmo e vilania como distorcida: impõe sofrimento em nome de um ideal próprio, ignorando consentimento e proporcionalidade."
+          }
+        },
+        "basis": "O perfil oficial da DC relata que Hunter Zolomon estudou psicologia e criminologia após traumas familiares, ingressou no FBI, perdeu o sogro após uma falha operacional, ficou paralisado após ataque de Gorilla Grodd, pediu ao Flash para alterar o passado, e, após a recusa, tentou fazê-lo por conta própria. Passou a impor tragédias a heróis, alegando que isso os tornaria melhores, ameaçando também pessoas próximas ao Flash.",
+        "decision": "Provisional estimates based on official editorial character summaries; primary-scene validation required."
+      }
+    }
+  ]
+}

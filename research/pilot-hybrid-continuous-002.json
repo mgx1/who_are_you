@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "1.0",
+  "pilot": "narrative-profile-hybrid-continuous-002",
+  "status": "research-only-suggestions-not-integrated",
+  "method": "hybrid-dossier-per-character",
+  "catalogReconciliation": {
+    "upstreamSource": "Akabab Superhero API all.json",
+    "upstreamRawCount": 563,
+    "applicationCatalogCountExpectedByMain": 731,
+    "verifiedIds": "IDs in this batch were checked against upstream all.json record names; main maps the complete upstream array without filtering.",
+    "liveWorkerCheck": "The live diagnostic endpoint was not queried in this turn.",
+    "applicationCatalogCount": 563,
+    "note": "A API all.json da versão 0.3.0 contém 563 registros únicos, com ID máximo 731 e inclui o ID 731. O Worker carrega o array completo; 731 é o maior ID, não a quantidade de registros."
+  },
+  "evidenceLevels": {
+    "L1": "Ação/decisão específica narrada.",
+    "L2": "Caracterização editorial explícita, com identidade/continuidade identificada.",
+    "L3": "Inferência editorial controlada, mais fraca e sujeita a revisão."
+  },
+  "nullPolicy": "Sem evidência suficiente = null; não usar powerstats, alinhamento, ocupação, poderes, reputação, nome ou filiação como substitutos.",
+  "comparisonScope": {
+    "noOverlapConfirmedAgainst": [
+      "research/pilot-hybrid-continuous-001.json",
+      "research/pilot-hybrid-001.json",
+      "research/pilot-hybrid-002.json",
+      "research/evidence-expansion-003.json",
+      "research/evidence-expansion-004.json",
+      "research/evidence-expansion-005.json",
+      "research/evidence-expansion-006.json"
+    ],
+    "legacyBatches001and002": "Name-level deduplication remains pending because the two oldest batch files are not present on this branch."
+  },
+  "profiles": [
+    {
+      "apiId": "17",
+      "name": "Alfred Pennyworth",
+      "continuity": "DC mainline; Alfred Pennyworth",
+      "reviewResult": "suggestion",
+      "signals": [
+        "A DC o descreve como o amigo e confidente mais leal de Bruce Wayne e Batman.",
+        "É apresentado como figura paterna de Bruce e dos Robins, consciência moral de Bruce e alguém que mantém a Bat-Família unida por compaixão e liderança."
+      ],
+      "suggested": {
+        "lealdade": 92,
+        "empatia": 84
+      },
+      "levels": {
+        "lealdade": "L2",
+        "empatia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/alfred-pennyworth"
+      ],
+      "caveat": "A lealdade é explicitamente descrita em relações próximas; não significa lealdade indiscriminada. Empatia vem da caracterização editorial de compaixão e cuidado familiar, não da profissão."
+    },
+    {
+      "apiId": "63",
+      "name": "Batgirl (Barbara Gordon)",
+      "continuity": "DC mainline; Barbara Gordon — não Cassandra Cain",
+      "reviewResult": "suggestion",
+      "signals": [
+        "Barbara constrói o próprio uniforme e se junta à cruzada de Batman sem que o pai saiba.",
+        "A DC a descreve como heroína que se fez por conta própria e que permanece fiel ao que acredita."
+      ],
+      "suggested": {
+        "independencia": 86
+      },
+      "levels": {
+        "independencia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/batgirl"
+      ],
+      "caveat": "O ID 63 da API é Barbara Gordon. Não confundir com Batgirl IV/Cassandra Cain (ID 66) nem com outras portadoras do nome."
+    },
+    {
+      "apiId": "70",
+      "name": "Batman (Bruce Wayne)",
+      "continuity": "DC mainline; Bruce Wayne",
+      "reviewResult": "suggestion",
+      "signals": [
+        "A DC o caracteriza como estrategista brilhante e afirma que prepara planos de contingência para cenários de emergência, inclusive ameaças de grande escala."
+      ],
+      "suggested": {
+        "estrategia": 90
+      },
+      "levels": {
+        "estrategia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/batman"
+      ],
+      "caveat": "A nota se apoia na descrição explícita de planejamento tático e planos de contingência; não foi derivada de inteligência, riqueza, treinamento ou equipamentos."
+    },
+    {
+      "apiId": "76",
+      "name": "Beast Boy (Garfield Logan)",
+      "continuity": "DC mainline; Garfield Logan",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A DC o descreve como sociável, otimista e bem-humorado, capaz de elevar o moral do grupo mesmo em situações difíceis."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/beast-boy"
+      ],
+      "caveat": "Sociabilidade e bom humor, isoladamente, não bastam para atribuir empatia, lealdade ou controle. Manter sem nota nova."
+    },
+    {
+      "apiId": "81",
+      "name": "Big Barda",
+      "continuity": "DC mainline; Barda Free",
+      "reviewResult": "suggestion",
+      "signals": [
+        "Depois de conhecer Mister Miracle, Barda passa a questionar a crueldade e a filosofia totalitária de Darkseid.",
+        "Ela abandona Apokolips e enfrenta antigos aliados para escapar do regime."
+      ],
+      "suggested": {
+        "independencia": 88,
+        "justica": 80
+      },
+      "levels": {
+        "independencia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/big-barda"
+      ],
+      "caveat": "Independência é sustentada pela ruptura com uma autoridade e pela escolha de outro caminho. Justiça é uma leitura moderada de sua rejeição explícita à crueldade e ao totalitarismo; não deriva de capacidade de combate."
+    },
+    {
+      "apiId": "224",
+      "name": "Doctor Fate (Kent Nelson)",
+      "continuity": "DC; registro da API associado a Kent Nelson, mas o manto é compartilhado por várias pessoas",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "O perfil oficial associa Kent Nelson ao Capacete de Fate; a DC registra diferentes pessoas que assumiram o manto ao longo das continuidades."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/doctor-fate",
+        "https://www.dc.com/blog/2022/10/13/paging-doctor-fate-meet-d-cs-sorcerer-superhero"
+      ],
+      "caveat": "Sem nota nova. A identidade compartilhada e a influência do Capacete de Fate exigem separar Kent Nelson de Khalid Nassour, Inza e outras versões. 'Defensor da ordem' não foi tratado como evidência suficiente de justiça ou controle."
+    },
+    {
+      "apiId": "196",
+      "name": "Cyclops (Scott Summers)",
+      "continuity": "Marvel Comics; a fonte nova consultada é especificamente X-Men '97",
+      "reviewResult": "existing_score_recheck_continuity_pending",
+      "signals": [
+        "O material oficial de X-Men '97 descreve Scott como líder experiente, corajoso e tático, mas essa caracterização está delimitada à adaptação."
+      ],
+      "previousRecordedScores": {
+        "estrategia": 90,
+        "coragem": 92
+      },
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240520.pdf#page=3"
+      ],
+      "caveat": "Os valores anteriores foram mantidos sem alteração. A fonte X-Men '97 não valida automaticamente notas para a continuidade de quadrinhos; a continuidade de origem dos valores antigos deve ser conferida antes de qualquer integração."
+    },
+    {
+      "apiId": "346",
+      "name": "Iron Man (Tony Stark)",
+      "continuity": "Marvel Comics; Tony Stark",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A página oficial de leituras da Marvel o descreve como inventor e filantropo e menciona seu ego, mas não apresenta evidência comportamental suficientemente delimitada para uma nota."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/97/iron-man-must-reads"
+      ],
+      "caveat": "Sem nota nova. Não usar riqueza, profissão, genialidade, filantropia como rótulo ou ego isolado como substitutos de dimensões psicológicas."
+    },
+    {
+      "apiId": "356",
+      "name": "Jean Grey",
+      "continuity": "Marvel; material oficial especificamente X-Men '97",
+      "reviewResult": "suggestion",
+      "signals": [
+        "Na história do material oficial, após perder o controle como Dark Phoenix, Jean aparentemente se sacrifica para evitar ferir seus amigos e o mundo."
+      ],
+      "suggested": {
+        "empatia": 84
+      },
+      "levels": {
+        "empatia": "L1"
+      },
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf#page=5"
+      ],
+      "caveat": "Sugestão restrita à história adaptada em X-Men '97. Apoia-se na decisão específica de evitar dano a outras pessoas; a disciplina para controlar poderes psíquicos não foi tratada como controle emocional."
+    },
+    {
+      "apiId": "418",
+      "name": "Luke Skywalker",
+      "continuity": "Star Wars canon; perfil do Databank oficial, sem misturar Legends",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "O Databank oficial resume sua trajetória entre a Rebelião, o exílio após a queda de Ben Solo e seu retorno para dar à Resistência a oportunidade de escapar."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.starwars.com/databank/luke-skywalker"
+      ],
+      "caveat": "Sem nota nova. A sinopse reúne muitos eventos, mas não oferece caracterização comportamental detalhada suficiente para uma dimensão específica."
+    },
+    {
+      "apiId": "423",
+      "name": "Magneto (Max Eisenhardt)",
+      "continuity": "Marvel Comics; Magneto, sem misturar adaptações",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A Marvel o descreve como dedicado à defesa da espécie mutante por quaisquer meios necessários e como defensor de uma visão separatista."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/1038/magneto"
+      ],
+      "caveat": "Sem nota nova. Uma causa política e o compromisso com um grupo não demonstram automaticamente justiça, lealdade interpessoal ou ambição; os meios controversos exigem evidência mais específica."
+    },
+    {
+      "apiId": "527",
+      "name": "Professor X (Charles Xavier)",
+      "continuity": "Marvel Comics; Charles Xavier",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A Marvel afirma que Xavier fundou uma escola para treinar jovens mutantes e promover a coexistência entre humanos e mutantes."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/1378/professor-x"
+      ],
+      "caveat": "Sem nota nova. O objetivo institucional de coexistência, isoladamente, não basta para medir empatia ou justiça; não pontuar a partir de profissão ou cargo de liderança."
+    },
+    {
+      "apiId": "638",
+      "name": "Storm (Ororo Munroe)",
+      "continuity": "Marvel Comics; Ororo Munroe",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A página oficial da Marvel apresenta uma seleção de histórias e títulos ligados à personagem, mas não descreve comportamento individual suficiente para atribuir uma dimensão."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/2397/women-of-marvel-storm"
+      ],
+      "caveat": "Sem nota nova. A posição de líder e regente não foi usada como proxy de estratégia, justiça ou lealdade."
+    },
+    {
+      "apiId": "641",
+      "name": "Superboy (Kon-El / Conner Kent)",
+      "continuity": "DC mainline; Kon-El/Conner Kent, não Jon Kent",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A DC descreve Conner como alguém que questiona sua identidade e procura corresponder ao legado de Superman."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/superboy",
+        "https://www.dc.com/blog/2023/04/17/meet-conner-kent-the-hero-who-reinvented-superboy"
+      ],
+      "caveat": "Sem nota nova. Dúvidas de identidade e legado não demonstram, por si, independência, coragem ou controle. Distinguir Conner Kent de Jon Kent."
+    },
+    {
+      "apiId": "643",
+      "name": "Supergirl (Kara Zor-El)",
+      "continuity": "DC mainline; Kara Zor-El",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A DC descreve a dificuldade de Kara em construir uma identidade em um mundo novo e menciona sua adaptação como jovem heroína."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/supergirl"
+      ],
+      "caveat": "Sem nota nova. A observação sobre falta de autocontenção se refere ao controle de poderes e à juventude; não foi convertida em controle emocional."
+    },
+    {
+      "apiId": "717",
+      "name": "Wolverine (Logan)",
+      "continuity": "Marvel Comics; Logan, sem misturar versões cinematográficas",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "Foi localizada uma ficha oficial de RPG Marvel com seção de personalidade, mas a captura visual da página não ficou acessível para validação nesta rodada."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_CharacterProfiles_20240717.pdf"
+      ],
+      "caveat": "Sem nota nova nesta rodada. Não usar informação extraída parcialmente do PDF sem validação visual; retomar com fonte acessível antes de pontuar."
+    },
+    {
+      "apiId": "99",
+      "name": "Black Cat (Felicia Hardy)",
+      "continuity": "Marvel Comics; Felicia Hardy",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A leitura oficial da Marvel apresenta Felicia em uma seleção de histórias, mas o material recuperado trata principalmente de sua estreia e de sua relação narrativa com Spider-Man, sem comportamento suficiente para uma dimensão."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/1174/marvels-spider-man-the-heist"
+      ],
+      "caveat": "Sem nota nova. Não usar profissão, poderes de azar, romance ou rótulo de anti-heroína como proxies psicológicos."
+    },
+    {
+      "apiId": "226",
+      "name": "Doctor Strange (Stephen Strange)",
+      "continuity": "Marvel Comics; Stephen Strange",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "As fontes oficiais consultadas descrevem sua trajetória e conflitos mágicos, mas não trazem, nesta rodada, um comportamento psicológico suficientemente específico para uma nota."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/2235/death-of-doctor-strange",
+        "https://latency.marvel.com/comics/discover/690/al-ewings-recommended-reads"
+      ],
+      "caveat": "Sem nota nova. A menção a autocontrole em uma sinopse de uma história isolada não comprova controle emocional estável; não inferir estratégia da profissão de feiticeiro."
+    },
+    {
+      "apiId": "598",
+      "name": "Silver Surfer (Norrin Radd)",
+      "continuity": "Marvel Comics; Norrin Radd, especialmente Fantastic Four #49 e Silver Surfer: Parable",
+      "reviewResult": "suggestion",
+      "signals": [
+        "Na sinopse oficial de Fantastic Four #49, as maravilhas de Alicia Masters abalam a motivação do Surfista Prateado e ele decide enfrentar Galactus, seu mestre."
+      ],
+      "suggested": {
+        "empatia": 82
+      },
+      "levels": {
+        "empatia": "L1"
+      },
+      "sources": [
+        "https://share.marvel.com/comics/discover/27/fantastic-four-must-reads",
+        "https://share.marvel.com/comics/discover/1444/self-contained-stories"
+      ],
+      "caveat": "Sugestão moderada e ancorada em uma decisão narrativa específica; a fonte resumida não detalha toda a motivação. Não inferir justiça universal nem transferir automaticamente a pontuação a todas as versões."
+    },
+    {
+      "apiId": "655",
+      "name": "Thanos",
+      "continuity": "Marvel Comics; sugestão baseada na história Thanos Wins (2016), futuro alternativo do personagem",
+      "reviewResult": "no_new_score",
+      "signals": [
+        "A sinopse oficial de Thanos Wins descreve um Thanos que alcança vitória completa no fim dos tempos e ainda assim não se sente satisfeito."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://latency.marvel.com/comics/discover/1214/thanos-wins"
+      ],
+      "caveat": "Sem nota nova. O recorte é um futuro alternativo específico e não deve ser generalizado para todo o personagem; a insatisfação com a vitória, isoladamente, não define uma dimensão estável."
+    }
+  ],
+  "findings": {
+    "profilesReviewed": 20,
+    "profilesWithSuggestions": 6,
+    "profilesWithoutNewSuggestions": 13,
+    "profilesWithExistingScoresRechecked": 1,
+    "suggestedValues": 8,
+    "flaggedForContinuityReview": [
+      "Cyclops (Scott Summers)"
+    ],
+    "statusNote": "Todas as sugestões permanecem apenas em pesquisa. Nenhuma nota foi integrada ao banco de produção, ranking, algoritmo ou Worker."
+  }
+}

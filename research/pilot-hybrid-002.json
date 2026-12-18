@@ -1,0 +1,387 @@
+{
+  "schemaVersion": "1.0",
+  "pilot": "narrative-profile-hybrid-002",
+  "status": "research-only-suggestions-not-integrated",
+  "method": "hybrid-dossier-per-character",
+  "evidenceLevels": {
+    "L1": "Ação/decisão específica narrada.",
+    "L2": "Caracterização editorial explícita.",
+    "L3": "Inferência controlada, mais fraca e sujeita a revisão."
+  },
+  "nullPolicy": "Sem evidência suficiente = null; não usar powerstats, alinhamento, ocupação, poderes ou reputação.",
+  "profiles": [
+    {
+      "name": "Aquaman (Arthur Curry)",
+      "continuity": "DC mainline, official character profile",
+      "signals": [
+        "Cresceu exilado e desconhecendo a origem; assumiu o trono e tornou-se rei; atua como ponte entre superfície e Atlântida."
+      ],
+      "suggested": {
+        "lealdade": 82,
+        "independencia": 78
+      },
+      "levels": {
+        "lealdade": "L2",
+        "independencia": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/aquaman"
+      ],
+      "caveat": "Lealdade ao povo é inferida da função e trajetória; não pontuar empatia apenas por proteger o reino."
+    },
+    {
+      "name": "Animal Man (Buddy Baker)",
+      "continuity": "DC mainline; precisa distinguir fases Morrison/Taylor",
+      "signals": [
+        "Perfil oficial não recuperado nesta rodada; sem evidência narrativa suficiente nesta fonte."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Não pontuar neste lote; buscar arcos específicos sobre família, direitos animais e identidade."
+    },
+    {
+      "name": "Astro Boy (Atom)",
+      "continuity": "Manga/anime Osamu Tezuka; versões não misturadas",
+      "signals": [
+        "Fontes oficiais suficientes não localizadas nesta busca."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem notas novas; requer fonte Tezuka/Mushi Production."
+    },
+    {
+      "name": "Bane",
+      "continuity": "DC mainline",
+      "signals": [
+        "Foi criado em prisão sem compaixão; planeja a longo prazo para derrotar Batman; busca poder e território e quer provar que merece governar."
+      ],
+      "suggested": {
+        "estrategia": 88,
+        "ambicao": 86
+      },
+      "levels": {
+        "estrategia": "L2",
+        "ambicao": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/bane",
+        "https://www.dc.com/blog/2022/11/17/the-90s-nine-d-cs-most-enduring-characters-from-its-wildest-decade"
+      ],
+      "caveat": "Estratégia sustentada por planos narrativos; não inferir controle emocional a partir de disciplina."
+    },
+    {
+      "name": "Beast (Hank McCoy)",
+      "continuity": "X-Men '97 RPG profile, adaptação animada identificada",
+      "signals": [
+        "É descrito como gentil; prefere soluções não violentas; é defensor público dos direitos mutantes e acredita no sonho de Xavier."
+      ],
+      "suggested": {
+        "empatia": 88,
+        "justica": 86,
+        "lealdade": 84
+      },
+      "levels": {
+        "empatia": "L2",
+        "justica": "L2",
+        "lealdade": "L2"
+      },
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_XMen97_20240517.pdf"
+      ],
+      "caveat": "Não transferir automaticamente para todas as fases dos quadrinhos; fase posterior de Hank pode contradizer."
+    },
+    {
+      "name": "Black Panther (T'Challa)",
+      "continuity": "Marvel comics; precisa separar versões MCU",
+      "signals": [
+        "Resultado oficial recuperado descreve rei e mente brilhante, mas não oferece comportamento narrativo suficiente para atribuir traços."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.youtube.com/watch?v=DXDq0kvbHxk"
+      ],
+      "caveat": "Não pontuar com base em ser rei, inteligência ou poderes."
+    },
+    {
+      "name": "Brainiac (Vril Dox)",
+      "continuity": "DC mainline; múltiplas encarnações",
+      "signals": [
+        "Busca conhecimento absoluto mesmo ao custo de vidas inocentes; valoriza conhecimento apenas quando ele é exclusivo; lógica rígida causa sua derrota."
+      ],
+      "suggested": {
+        "ambicao": 94,
+        "empatia": 12,
+        "controle": 88
+      },
+      "levels": {
+        "ambicao": "L2",
+        "empatia": "L2",
+        "controle": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/brainiac"
+      ],
+      "caveat": "Controle é inferência; não confundir organização/intelecto com autocontrole."
+    },
+    {
+      "name": "Captain Marvel / Shazam (Billy Batson)",
+      "continuity": "DC mainline; Billy Batson",
+      "signals": [
+        "Órfão que acreditava não ter ninguém; torna-se campeão para impedir o mal e ajudar pessoas necessitadas."
+      ],
+      "suggested": {
+        "empatia": 82,
+        "justica": 86
+      },
+      "levels": {
+        "empatia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/shazam"
+      ],
+      "caveat": "Motivação heroica é descrita genericamente; notas moderadas."
+    },
+    {
+      "name": "Captain Marvel (Carol Danvers)",
+      "continuity": "Marvel comics; não misturar MCU",
+      "signals": [
+        "Nenhuma fonte oficial com evidência narrativa suficiente recuperada nesta rodada."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [],
+      "caveat": "Sem novas notas; requer fonte que descreva decisões e relações, não perfil de poderes."
+    },
+    {
+      "name": "Catwoman (Selina Kyle)",
+      "continuity": "DC mainline",
+      "signals": [
+        "Age parcialmente por interesse próprio e prazer; sua bússola moral é ambígua; ocasionalmente atua como heroína."
+      ],
+      "suggested": {
+        "independencia": 88,
+        "justica": 48
+      },
+      "levels": {
+        "independencia": "L2",
+        "justica": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/catwoman"
+      ],
+      "caveat": "Justiça 48 é inferência de moralidade ambígua, não uma medida factual; manter como sugestão fraca."
+    },
+    {
+      "name": "Crystal (Crystalia Amaquelin)",
+      "continuity": "Marvel RPG character profiles; continuidade geral Marvel",
+      "signals": [
+        "É descrita como sociável, expansiva, aventureira e impetuosa; busca a irmã e ajuda a família real a reconstruir Attilan."
+      ],
+      "suggested": {
+        "independencia": 82,
+        "coragem": 84,
+        "lealdade": 86
+      },
+      "levels": {
+        "independencia": "L2",
+        "coragem": "L2",
+        "lealdade": "L2"
+      },
+      "sources": [
+        "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_CharacterProfiles_20240717.pdf"
+      ],
+      "caveat": "Fonte também contém estatísticas de jogo; ignoradas. Usar apenas biografia e personalidade."
+    },
+    {
+      "name": "Cyborg (Victor Stone)",
+      "continuity": "DC mainline",
+      "signals": [
+        "Luta para preservar a humanidade após upgrades; apesar de conflitos internos, deixa-os de lado para salvar inocentes e proteger a Terra."
+      ],
+      "suggested": {
+        "empatia": 82,
+        "justica": 84
+      },
+      "levels": {
+        "empatia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/cyborg"
+      ],
+      "caveat": "Coragem não deve ser inferida de suas capacidades físicas."
+    },
+    {
+      "name": "Daredevil (Matt Murdock)",
+      "continuity": "Marvel comics; não misturar séries de TV",
+      "signals": [
+        "Marvel o descreve como advogado e vigilante com paixão por justiça, defensor de Hell's Kitchen."
+      ],
+      "suggested": {
+        "justica": 94,
+        "lealdade": 76
+      },
+      "levels": {
+        "justica": "L2",
+        "lealdade": "L3"
+      },
+      "sources": [
+        "https://latency.marvel.com/comics/discover/877/daredevil-legacy"
+      ],
+      "caveat": "Lealdade é inferência da defesa comunitária; não pontuar coragem pelo codinome."
+    },
+    {
+      "name": "Darkseid (Uxas)",
+      "continuity": "DC mainline",
+      "signals": [
+        "Busca eliminar o livre-arbítrio de todos os seres e substituí-lo pela própria vontade; governa por tirania e obediência."
+      ],
+      "suggested": {
+        "ambicao": 100,
+        "controle": 96,
+        "justica": 0
+      },
+      "levels": {
+        "ambicao": "L2",
+        "controle": "L2",
+        "justica": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/darkseid"
+      ],
+      "caveat": "Justiça 0 é inferência editorial de tirania; não assumir que escala tem zero absoluto sem regra formal."
+    },
+    {
+      "name": "Gorilla Grodd",
+      "continuity": "DC mainline",
+      "signals": [
+        "Enquanto seu povo escolheu viver pacificamente, Grodd busca conquistar a humanidade para governá-la; participa de organizações criminosas por dominação."
+      ],
+      "suggested": {
+        "ambicao": 96,
+        "justica": 8
+      },
+      "levels": {
+        "ambicao": "L2",
+        "justica": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/gorilla-grodd"
+      ],
+      "caveat": "Não usar inteligência/poder telepático como estratégia; justiça baixa é inferência moral."
+    },
+    {
+      "name": "Jessica Jones",
+      "continuity": "Marvel comics; separar série Netflix/MCU",
+      "signals": [
+        "Foi heroína Jewel; agora trabalha como investigadora particular e seu passado continua afetando sua vida e relações."
+      ],
+      "suggested": {
+        "independencia": 86
+      },
+      "levels": {
+        "independencia": "L2"
+      },
+      "sources": [
+        "https://share.marvel.com/comics/discover/1444/self-contained-stories"
+      ],
+      "caveat": "A sinopse não basta para empatia, coragem ou justiça; não inferir de trauma."
+    },
+    {
+      "name": "Martian Manhunter (J'onn J'onzz)",
+      "continuity": "DC mainline",
+      "signals": [
+        "Descrito como alma gentil, líder ponderado, voz de sabedoria; defende apaixonadamente a Terra após perder quase toda sua família e espécie."
+      ],
+      "suggested": {
+        "empatia": 94,
+        "lealdade": 90,
+        "controle": 84
+      },
+      "levels": {
+        "empatia": "L2",
+        "lealdade": "L2",
+        "controle": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/martian-manhunter"
+      ],
+      "caveat": "Controle é inferência da liderança ponderada, não telepatia."
+    },
+    {
+      "name": "Master Chief (John-117)",
+      "continuity": "Halo game canon / Halo Waypoint",
+      "signals": [
+        "Descrito como corajoso e sempre alerta; tem capacidade de liderança operacional de equipes de tamanhos variados."
+      ],
+      "suggested": {
+        "coragem": 94,
+        "lealdade": 86,
+        "estrategia": 82
+      },
+      "levels": {
+        "coragem": "L2",
+        "lealdade": "L3",
+        "estrategia": "L2"
+      },
+      "sources": [
+        "https://www.halowaypoint.com/en-us/news/master-class"
+      ],
+      "caveat": "Lealdade é inferência de serviço militar; estratégia sustentada pela liderança operacional descrita."
+    },
+    {
+      "name": "Mera",
+      "continuity": "DC mainline",
+      "signals": [
+        "Protege Atlântida e a superfície; apesar de discordar da visão de Arthur sobre humanos, defende-os e trabalha pela paz entre os povos."
+      ],
+      "suggested": {
+        "justica": 86,
+        "lealdade": 82,
+        "independencia": 78
+      },
+      "levels": {
+        "justica": "L2",
+        "lealdade": "L3",
+        "independencia": "L3"
+      },
+      "sources": [
+        "https://www.dc.com/characters/mera"
+      ],
+      "caveat": "Lealdade e independência são inferências de parceria e posição própria."
+    },
+    {
+      "name": "Metamorpho (Rex Mason)",
+      "continuity": "DC mainline",
+      "signals": [
+        "Já deu a vida para salvar companheiros; recusou inicialmente convite para a Liga e depois tornou-se integrante de equipe."
+      ],
+      "suggested": {
+        "coragem": 90,
+        "lealdade": 90,
+        "independencia": 82
+      },
+      "levels": {
+        "coragem": "L2",
+        "lealdade": "L2",
+        "independencia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/metamorpho",
+        "https://www.dc.com/blog/2025/07/15/meet-a-morpho-get-to-know-dc-s-most-misunderstood-character"
+      ],
+      "caveat": "A recusa à Liga tem contexto e não significa rejeição geral a colaboração."
+    }
+  ],
+  "summary": {
+    "profilesReviewed": 20,
+    "profilesWithPotentialEvidence": 16,
+    "profilesWithoutNewScoreSuggestions": 4,
+    "suggestedDimensionValues": 38,
+    "notes": "Valores são sugestões editoriais preliminares, não integradas ao banco; níveis e ressalvas precisam de revisão humana."
+  }
+}

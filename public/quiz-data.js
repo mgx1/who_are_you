@@ -1,5 +1,5 @@
 export const dimensions=["estrategia","coragem","ambicao","empatia","independencia","controle","lealdade","justica"];
-export const questions=[
+export const originalQuestions=[
  {q:"Uma crise explode e ninguém sabe o que fazer. Qual é seu primeiro movimento?",a:[
   ["Observo tudo e monto um plano antes de agir.",{estrategia:3,controle:2,independencia:1}],
   ["Vou direto para onde precisam de ajuda.",{coragem:3,empatia:2,justica:1}],
@@ -93,9 +93,9 @@ export const questions=[
 ];
 const questionNuance = [["controle", "justica", "independencia", "lealdade"], ["empatia", "coragem", "independencia", "lealdade"], ["estrategia", "coragem", "ambicao", "empatia"], ["controle", "coragem", "ambicao", "lealdade"], ["estrategia", "justica", "ambicao", "empatia"], ["controle", "coragem", "independencia", "lealdade"], ["estrategia", "coragem", "ambicao", "empatia"], ["estrategia", "coragem", "independencia", "lealdade"], ["estrategia", "coragem", "independencia", "empatia"], ["controle", "justica", "ambicao", "empatia"], ["estrategia", "coragem", "ambicao", "lealdade"], ["controle", "estrategia", "independencia", "lealdade"], ["estrategia", "justica", "ambicao", "lealdade"], ["estrategia", "coragem", "independencia", "empatia"], ["controle", "coragem", "ambicao", "lealdade"], ["estrategia", "ambicao", "independencia", "empatia"], ["controle", "coragem", "ambicao", "empatia"], ["estrategia", "justica", "independencia", "lealdade"], ["estrategia", "coragem", "ambicao", "empatia"], ["controle", "coragem", "ambicao", "lealdade"], ["estrategia", "coragem", "independencia", "empatia"], ["estrategia", "coragem", "ambicao", "independencia"], ["estrategia", "coragem", "ambicao", "lealdade"], ["estrategia", "coragem", "ambicao", "empatia"], ["controle", "coragem", "independencia", "empatia"], ["estrategia", "coragem", "independencia", "lealdade"], ["estrategia", "coragem", "ambicao", "lealdade"], ["controle", "coragem", "ambicao", "empatia"], ["estrategia", "coragem", "ambicao", "empatia"], ["estrategia", "coragem", "ambicao", "lealdade"], ["estrategia", "coragem", "independencia", "empatia"], ["estrategia", "controle", "ambicao", "independencia"], ["estrategia", "coragem", "ambicao", "lealdade"], ["estrategia", "coragem", "ambicao", "empatia"], ["controle", "coragem", "independencia", "empatia"], ["estrategia", "coragem", "independencia", "lealdade"], ["estrategia", "coragem", "ambicao", "lealdade"], ["controle", "coragem", "ambicao", "empatia"], ["estrategia", "coragem", "ambicao", "empatia"], ["estrategia", "coragem", "ambicao", "lealdade"]];
 const traitUse = Object.fromEntries(dimensions.map(d => [d, 0]));
-for (const q of questions) for (const answer of q.a) for (const d of Object.keys(answer[1])) traitUse[d]++;
-for (let qi=10; qi<questions.length; qi++) {
-  questions[qi].a.forEach((answer, ai) => {
+for (const q of originalQuestions) for (const answer of q.a) for (const d of Object.keys(answer[1])) traitUse[d]++;
+for (let qi=10; qi<originalQuestions.length; qi++) {
+  originalQuestions[qi].a.forEach((answer, ai) => {
     const used = new Set(Object.keys(answer[1]));
     const preferred = questionNuance[qi-10].filter(d => !used.has(d));
     const candidates = preferred.length ? preferred : dimensions.filter(d => !used.has(d));
@@ -104,3 +104,16 @@ for (let qi=10; qi<questions.length; qi++) {
     if (trait) { answer[1][trait] = (answer[1][trait] || 0) + 0.8; traitUse[trait]++; }
   });
 }
+
+import { starredQuestions } from "./starred-questions.js";
+if (starredQuestions.length !== 40) throw new Error("O quiz precisa conter exatamente 40 perguntas especiais.");
+export const questions = [];
+let specialIndex = 0;
+for (let index = 0; index < originalQuestions.length; index++) {
+  questions.push(originalQuestions[index]);
+  const targetSpecialCount = Math.floor((index + 1) * starredQuestions.length / originalQuestions.length);
+  if (targetSpecialCount > specialIndex) questions.push(starredQuestions[specialIndex++]);
+}
+if (specialIndex !== 40 || questions.length !== 90) throw new Error("O quiz deve misturar 50 perguntas originais e 40 especiais.");
+
+export { starredQuestions };

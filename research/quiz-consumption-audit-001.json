@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "audit": "quiz-consumption-audit-001",
+  "runtimeRef": "main",
+  "researchBase": "research/integrate-evidence-patches-001",
+  "scope": [
+    "public/index.html",
+    "public/quiz-data.js",
+    "src/index.js",
+    "server.js",
+    "package.json",
+    "scripts/simulate-catalog.mjs"
+  ],
+  "staticChecks": {
+    "dimensions": 8,
+    "questions": 50,
+    "answers": 200,
+    "answerOptionsPerQuestion": 4,
+    "detailedPassRuntimeReferences": 0,
+    "researchFileRuntimeReferences": 0,
+    "profileBuilder": "profileFromStats(powerstats, alignment)",
+    "confidenceFormula": "0.25 + (knownPowerstats / 6) * 0.75",
+    "researchProfilesEndpoint": false,
+    "placeholderAwareMatching": false,
+    "automatedTestScript": false
+  },
+  "conclusion": "The live quiz does not consume narrative research profiles. It derives personality vectors from powerstats and alignment; research patches are currently inert with respect to quiz results.",
+  "blockingDecisions": [
+    "Define runtime profile data contract",
+    "Replace powerstats/alignment personality proxies",
+    "Treat explicit 50 placeholders as unknown, not neutral scores",
+    "Set minimum evidence coverage and insufficient-data behavior",
+    "Use per-dimension narrative confidence",
+    "Label match percentage as algorithmic similarity",
+    "Add automated tests for placeholders, partial coverage, identity and continuity",
+    "Update simulator to share the narrative adapter",
+    "Resolve catalog-count documentation mismatch"
+  ],
+  "noCodeChanges": true,
+  "noMerge": true,
+  "noDeploy": true
+}

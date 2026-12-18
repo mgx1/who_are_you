@@ -1,0 +1,383 @@
+{
+  "schemaVersion": "1.0",
+  "pilot": "narrative-profile-hybrid-continuous-001",
+  "status": "research-only-suggestions-not-integrated",
+  "method": "hybrid-dossier-per-character",
+  "catalogReconciliation": {
+    "upstreamSource": "Akabab Superhero API all.json; upstream IDs verified",
+    "upstreamRawCount": 563,
+    "applicationCatalogCount": 563,
+    "applicationCatalogMembership": "main source code maps the entire Akabab all.json array without filtering or truncation; 731 records are expected. The live diagnostic endpoint could not be independently read in this turn.",
+    "note": "A API all.json da versão 0.3.0 contém 563 registros únicos, com ID máximo 731 e inclui o ID 731. O Worker carrega o array completo; 731 é o maior ID, não a quantidade de registros."
+  },
+  "evidenceLevels": {
+    "L1": "Ação/decisão específica narrada.",
+    "L2": "Caracterização editorial explícita, com identidade/continuidade identificada.",
+    "L3": "Inferência editorial controlada, mais fraca e sujeita a revisão."
+  },
+  "nullPolicy": "Sem evidência suficiente = null; não usar powerstats, alinhamento, ocupação, poderes, reputação, nome ou filiação como substitutos.",
+  "comparisonScope": {
+    "noOverlapConfirmedAgainst": [
+      "research/pilot-hybrid-001.json",
+      "research/pilot-hybrid-002.json",
+      "research/evidence-expansion-003.json",
+      "research/evidence-expansion-004.json",
+      "research/evidence-expansion-005.json",
+      "research/evidence-expansion-006.json"
+    ],
+    "legacyBatches001and002": "not available in this branch; name-level deduplication remains pending"
+  },
+  "profiles": [
+    {
+      "apiId": "95",
+      "name": "Black Adam (Teth-Adam)",
+      "continuity": "DC mainline; caracterização geral do perfil oficial, com fases distintas",
+      "signals": [
+        "A fonte oficial descreve Teth-Adam como antigo campeão da humanidade cujos ideais foram corrompidos pelo poder; ele acredita que deve liderar a humanidade e que qualquer ação pode ser justificada pelo bem maior."
+      ],
+      "suggested": {
+        "ambicao": 86
+      },
+      "levels": {
+        "ambicao": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/black-adam"
+      ],
+      "caveat": "Ambição é uma leitura da pretensão de governar a humanidade; não pontuar justiça/empatia como baixas a partir do rótulo de antagonista. O personagem tem fases e interpretações diferentes."
+    },
+    {
+      "apiId": "98",
+      "name": "Black Canary (Dinah Lance)",
+      "continuity": "DC mainline; Dinah Lance",
+      "signals": [
+        "O perfil oficial afirma que Dinah enfrenta injustiças e atua tanto sozinha quanto em equipes."
+      ],
+      "suggested": {
+        "justica": 80
+      },
+      "levels": {
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/black-canary"
+      ],
+      "caveat": "A nota se apoia no compromisso explícito com combater injustiças, não em artes marciais, poderes ou reputação."
+    },
+    {
+      "apiId": "542",
+      "name": "Raven (Rachel Roth)",
+      "continuity": "DC mainline; Rachel Roth",
+      "signals": [
+        "Raven treina continuamente para controlar e dominar as próprias emoções, apesar de sua herança demoníaca.",
+        "A DC a descreve como amiga leal por toda a vida para aqueles que conseguem se aproximar dela."
+      ],
+      "suggested": {
+        "controle": 86,
+        "lealdade": 84
+      },
+      "levels": {
+        "controle": "L2",
+        "lealdade": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/raven"
+      ],
+      "caveat": "A lealdade é explicitamente circunscrita a vínculos próximos; não generalizar para qualquer grupo ou relação. Controle se refere à regulação emocional descrita, não aos poderes."
+    },
+    {
+      "apiId": "632",
+      "name": "Starfire (Koriand'r)",
+      "continuity": "DC mainline; Koriand'r",
+      "signals": [
+        "A DC a descreve como gentil, curiosa e compassiva, rápida para fazer amizades e afeiçoada à Terra e a seus habitantes."
+      ],
+      "suggested": {
+        "empatia": 88
+      },
+      "levels": {
+        "empatia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/starfire"
+      ],
+      "caveat": "A nota é baseada na caracterização explícita de compaixão e abertura às pessoas; não deriva de origem alienígena ou poderes."
+    },
+    {
+      "apiId": "491",
+      "name": "Nightwing (Dick Grayson)",
+      "continuity": "DC mainline; Dick Grayson",
+      "signals": [
+        "Dick se afasta da posição de parceiro subordinado de Batman, constrói identidade própria e mantém um código pessoal.",
+        "A fonte destaca que ele procura não se tornar tão controlador e isolado quanto Bruce Wayne."
+      ],
+      "suggested": {
+        "independencia": 88
+      },
+      "levels": {
+        "independencia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/nightwing"
+      ],
+      "caveat": "Independência é sustentada pela construção de identidade própria. Não pontuar controle: rejeitar o modelo de Bruce não comprova autocontrole psicológico."
+    },
+    {
+      "apiId": "644",
+      "name": "Superman (Clark Kent / Kal-El)",
+      "continuity": "DC mainline; Clark Kent / Kal-El",
+      "signals": [
+        "A DC o caracteriza explicitamente como referência de compaixão e responsabilidade e como alguém que procura agir corretamente com seus vizinhos.",
+        "O perfil oficial associa sua atuação à verdade, justiça e esperança."
+      ],
+      "suggested": {
+        "empatia": 90,
+        "justica": 86
+      },
+      "levels": {
+        "empatia": "L2",
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/superman"
+      ],
+      "caveat": "Caracterização editorial geral, não psicometria. Não usar poderes, invulnerabilidade ou reputação de herói como evidência."
+    },
+    {
+      "apiId": "720",
+      "name": "Wonder Woman (Diana Prince)",
+      "continuity": "DC mainline; Diana Prince",
+      "signals": [
+        "Diana é apresentada como defensora da paz, justiça e igualdade, com missão de proteger o mundo de injustiças.",
+        "A DC descreve sua compaixão como elemento constante em sua tentativa de equilibrar paz e resposta à violência."
+      ],
+      "suggested": {
+        "justica": 90,
+        "empatia": 82
+      },
+      "levels": {
+        "justica": "L2",
+        "empatia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/wonder-woman"
+      ],
+      "caveat": "As notas derivam da caracterização editorial explícita; não pontuar coragem a partir de combate ou poderes."
+    },
+    {
+      "apiId": "315",
+      "name": "Hawkgirl",
+      "continuity": "DC; identidade compartilhada por diferentes encarnações, incluindo Shayera Hol e Kendra Saunders",
+      "signals": [
+        "O perfil oficial reúne várias mulheres e versões diferentes sob o nome Hawkgirl e cita diferentes origens e equipes."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/hawkgirl"
+      ],
+      "caveat": "Sem nota nova. A página agrega identidades e continuidades; separar a versão do registro antes de atribuir traços psicológicos."
+    },
+    {
+      "apiId": "522",
+      "name": "Poison Ivy (Pamela Isley)",
+      "continuity": "DC mainline; Pamela Isley",
+      "signals": [
+        "A DC descreve paixão persistente pela proteção da Terra e afirma que Ivy demonstrou compaixão repetidamente, especialmente por mulheres que sofreram vitimização."
+      ],
+      "suggested": {
+        "empatia": 72
+      },
+      "levels": {
+        "empatia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/poison-ivy"
+      ],
+      "caveat": "Evidência de compaixão é contextual e seletiva; 72 é uma sugestão moderada que não deve ser generalizada para todas as relações. Não usar poderes vegetais nem o rótulo ecoterrorista como base de nota."
+    },
+    {
+      "apiId": "309",
+      "name": "Harley Quinn (Harleen Quinzel)",
+      "continuity": "DC mainline; Harleen Quinzel / Harley Quinn",
+      "signals": [
+        "Depois de perceber que o relacionamento com o Coringa a impedia de avançar, Harleen rompe a posição de ajudante e constrói uma trajetória própria."
+      ],
+      "suggested": {
+        "independencia": 88
+      },
+      "levels": {
+        "independencia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/harley-quinn"
+      ],
+      "caveat": "A nota se refere à decisão de se desvincular e formar caminho próprio. Não inferir traços a partir de trauma, diagnóstico ou violência."
+    },
+    {
+      "apiId": "370",
+      "name": "Joker",
+      "continuity": "DC mainline; identidade civil não estabelecida no perfil oficial",
+      "signals": [
+        "A DC afirma que o Coringa encontra humor apenas no sofrimento alheio e o descreve como sem bússola moral."
+      ],
+      "suggested": {
+        "empatia": 8
+      },
+      "levels": {
+        "empatia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/the-joker"
+      ],
+      "caveat": "Nota baixa é interpretação editorial da ausência de consideração pelo sofrimento alheio, não avaliação clínica. Não transformar imprevisibilidade ou crueldade em controle/justiça sem evidência específica."
+    },
+    {
+      "apiId": "105",
+      "name": "Black Manta (David Hyde)",
+      "continuity": "DC mainline; David Hyde",
+      "signals": [
+        "O perfil oficial registra ódio persistente por Aquaman e o descreve como criminoso implacável e determinado."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/black-manta"
+      ],
+      "caveat": "Sem nota nova. Uma rivalidade pessoal persistente não basta para pontuar ambição, lealdade, controle ou justiça de forma geral."
+    },
+    {
+      "apiId": "730",
+      "name": "Zatanna Zatara",
+      "continuity": "DC mainline; Zatanna Zatara",
+      "signals": [
+        "O perfil institucional consultado a caracteriza como confiante e autossuficiente e descreve sua oposição a pessoas que usam magia para prejudicar terceiros."
+      ],
+      "suggested": {
+        "justica": 76
+      },
+      "levels": {
+        "justica": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/zatanna"
+      ],
+      "caveat": "Nota moderada, dependente de caracterização geral da DC. Não inferir estratégia ou controle a partir de habilidade mágica."
+    },
+    {
+      "apiId": "678",
+      "name": "Two-Face (Harvey Dent)",
+      "continuity": "DC mainline; Harvey Dent",
+      "signals": [
+        "O perfil oficial descreve Harvey Dent como antigo promotor que buscava defender a lei; após sua transformação, passa a tomar decisões frequentemente com base no resultado de uma moeda."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://www.dc.com/characters/two-face"
+      ],
+      "caveat": "Sem nota nova. A mudança de fase e o mecanismo da moeda não são medidas válidas de controle emocional; o cargo anterior também não basta para pontuar justiça atual."
+    },
+    {
+      "apiId": "558",
+      "name": "Riddler (Edward Nygma)",
+      "continuity": "DC mainline; Edward Nygma",
+      "signals": [
+        "A DC afirma que Edward usa civis inocentes como isca e trata as vidas dessas pessoas como peças descartáveis em seus jogos."
+      ],
+      "suggested": {
+        "empatia": 8
+      },
+      "levels": {
+        "empatia": "L2"
+      },
+      "sources": [
+        "https://www.dc.com/characters/riddler"
+      ],
+      "caveat": "Nota baixa baseada na indiferença explicitamente descrita ao dano causado a inocentes. Não inferir estratégia psicológica ou inteligência emocional a partir de enigmas e intelecto."
+    },
+    {
+      "apiId": "149",
+      "name": "Captain America (Steve Rogers)",
+      "continuity": "Marvel Comics; o registro da API aponta Steve Rogers",
+      "signals": [
+        "As fontes oficiais consultadas enfatizam o escudo como símbolo de esperança, justiça e proteção de inocentes, mas o texto recuperado mistura diferentes pessoas que assumiram o manto."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/2376/captain-americas-of-the-multiverse"
+      ],
+      "caveat": "Sem nota nova. A fonte é sobre múltiplos Capitães América e não sustenta atribuição exclusiva a Steve Rogers."
+    },
+    {
+      "apiId": "659",
+      "name": "Thor",
+      "continuity": "Marvel Comics; Thor Odinson, sem usar adaptações cinematográficas",
+      "signals": [
+        "As fontes oficiais localizadas nesta rodada apresentam listas de histórias e conflitos, sem caracterização comportamental suficientemente específica para uma dimensão do modelo."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/1479/8-best-stories-of-walt-simonsons-thor",
+        "https://share.marvel.com/comics/discover/1072/warriors-three"
+      ],
+      "caveat": "Sem nota nova. Não inferir coragem, lealdade ou justiça de títulos, feitos de combate ou condição de deus."
+    },
+    {
+      "apiId": "313",
+      "name": "Hawkeye (Clint Barton)",
+      "continuity": "Marvel Comics; Clint Barton, não Kate Bishop",
+      "signals": [
+        "A fonte oficial encontrada cita Clint Barton em uma chamada de série, mas não apresenta ações ou caracterização suficientes para uma nota psicológica."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/2219/kate-bishops-west-coast-avengers"
+      ],
+      "caveat": "Sem nota nova. Não confundir Clint Barton com Kate Bishop, que também usa o nome Hawkeye."
+    },
+    {
+      "apiId": "620",
+      "name": "Spider-Man (Peter Parker)",
+      "continuity": "Marvel Comics; Peter Parker, sem misturar Miles Morales ou adaptações",
+      "signals": [
+        "Materiais oficiais retomam o princípio de responsabilidade associado ao personagem e citam histórias de suas primeiras decisões heroicas, mas a fonte consultada não fornece evidência comportamental suficiente para mapear uma dimensão com segurança."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/109/amazing-spider-man-must-reads"
+      ],
+      "caveat": "Sem nota nova. Não converter o lema de responsabilidade diretamente em justiça, empatia ou lealdade."
+    },
+    {
+      "apiId": "332",
+      "name": "Hulk (Bruce Banner)",
+      "continuity": "Marvel Comics; Bruce Banner/Hulk, sem misturar encarnações derivadas",
+      "signals": [
+        "A sinopse oficial de Planet Hulk descreve exílio e sobrevivência em um planeta opressivo, mas não oferece base suficiente para concluir uma dimensão psicológica geral do personagem."
+      ],
+      "suggested": {},
+      "levels": {},
+      "sources": [
+        "https://share.marvel.com/comics/discover/376/planet-hulk"
+      ],
+      "caveat": "Sem nota nova. Não inferir controle emocional ou coragem de poderes, raiva, transformação ou situações de combate."
+    }
+  ],
+  "findings": {
+    "profilesReviewed": 20,
+    "profilesWithSuggestions": 12,
+    "profilesWithoutNewSuggestions": 8,
+    "suggestedValues": 15,
+    "byEvidenceLevel": {
+      "L1": 0,
+      "L2": 12,
+      "L3": 0
+    },
+    "statusNote": "Todas as sugestões permanecem apenas em pesquisa. Nenhuma nota foi integrada ao banco de produção, ranking, algoritmo ou Worker."
+  }
+}

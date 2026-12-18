@@ -5,7 +5,7 @@ Esta versão substitui o servidor Express por um Cloudflare Worker e mantém o s
 ## Arquivos principais
 - `wrangler.jsonc`: configura o Worker e os arquivos estáticos.
 - `src/index.js`: rotas `/api/*`, catálogo, detalhes e proxy de imagens.
-- `public/`: interface do quiz e as 50 perguntas.
+- `public/`: interface, perguntas, adaptador narrativo e dataset dos dossiês (`public/data/narrative-profiles.json`).
 
 ## Configuração na tela Workers Builds
 - Repository: `mqx1/who_are_you`
@@ -33,7 +33,7 @@ Nunca coloque o token em `public/`, `index.html`, `quiz-data.js`, `wrangler.json
 - `https://SEU-WORKER.workers.dev/api/characters/catalog`
 - `https://SEU-WORKER.workers.dev/`
 
-O endpoint do catálogo deve retornar `count` de pelo menos 500 registros válidos e uma lista `characters`.
+O endpoint do catálogo deve retornar `count` de pelo menos 500 registros válidos e uma lista `characters`. O quiz usa esse endpoint somente para identificação e imagens; os traços de personalidade vêm dos dossiês narrativos estáticos. O runtime atual só ranqueia perfis com ao menos três dimensões válidas em comum (75 elegíveis entre 400 dossiês na versão desta branch; nove casos com continuidade pendente ficam preservados mas fora do ranking).
 
 ## Simulação
-O script `scripts/simulate-catalog.mjs` pode ser executado com Node.js 18+ em um ambiente de desenvolvimento, apontando `CATALOG_URL` para o endpoint público do Worker. Não é executado no Worker porque milhares de comparações podem exceder os limites de CPU de uma requisição gratuita.
+Execute `npm test` localmente para validar o adaptador e os dossiês. O script `scripts/simulate-catalog.mjs` pode ser executado com Node.js 18+ em um ambiente de desenvolvimento, apontando `CATALOG_URL` para o endpoint público do Worker. Ele compartilha o adaptador e o dataset usados no navegador. Não é executado no Worker porque milhares de comparações podem exceder os limites de CPU de uma requisição gratuita.

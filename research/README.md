@@ -1,0 +1,50 @@
+# Pesquisa de perfis — WHO ARE YOU?
+
+Registro incremental de pesquisas e evidências narrativas para o catálogo de 563 personagens.
+
+## Lotes disponíveis
+- [Lote 003 — dados](./evidence-expansion-003.json) · [relatório](./evidence-expansion-003.md)
+- [Lote 004 — dados](./evidence-expansion-004.json) · [relatório](./evidence-expansion-004.md)
+- [Lote 005 — dados](./evidence-expansion-005.json) · [relatório](./evidence-expansion-005.md)
+- [Lote 006 — dados](./evidence-expansion-006.json) · [relatório](./evidence-expansion-006.md)
+
+## Novo método híbrido — piloto
+- [Dados do piloto com 20 personagens](./pilot-hybrid-001.json)
+- [Relatório do piloto](./RELATORIO-PILOTO-HIBRIDO-001.md)
+- [Método híbrido de perfis](./METODO-HIBRIDO-PERFIS.md)
+
+
+## Revisão híbrida contínua — lotes de 50
+- [Lote contínuo 003 — dados (50 dossiês)](./pilot-hybrid-continuous-003.json)
+- [Lote contínuo 003 — relatório](./RELATORIO-CONTINUOUS-003.md)
+- [Lote contínuo 004 — dados (50 personagens, três passagens)](./pilot-hybrid-continuous-004.json)
+- [Lote contínuo 004 — relatório das três passagens](./RELATORIO-CONTINUOUS-004.md)
+- [Lote contínuo 005 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-005.json) · [relatório](./RELATORIO-CONTINUOUS-005.md)
+- [Lote contínuo 006 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-006.json) · [relatório](./RELATORIO-CONTINUOUS-006.md)
+- [Lote contínuo 007 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-007.json) · [relatório](./RELATORIO-CONTINUOUS-007.md)
+- [Lote contínuo 008 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-008.json) · [relatório](./RELATORIO-CONTINUOUS-008.md)
+- [Lote contínuo 009 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-009.json) · [relatório](./RELATORIO-CONTINUOUS-009.md)
+- [Lote contínuo 010 — dados (50 registros, placeholders explícitos)](./pilot-hybrid-continuous-010.json) · [relatório](./RELATORIO-CONTINUOUS-010.md)
+- [Lote contínuo 011 — dados (50 perfis; pesquisa editorial parcial)](./pilot-hybrid-continuous-011.json) · [relatório](./RELATORIO-CONTINUOUS-011.md)
+- [Lote contínuo 012 — dados (50 perfis; pesquisa editorial parcial)](./pilot-hybrid-continuous-012.json) · [relatório](./RELATORIO-CONTINUOUS-012.md)
+- [Lote contínuo 013 — dados (3 perfis; fechamento do catálogo)](./pilot-hybrid-continuous-013.json) · [relatório](./RELATORIO-CONTINUOUS-013.md)
+- [Lote contínuo 008 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-008.json) · [relatório](./RELATORIO-CONTINUOUS-008.md)
+- [Lote contínuo 007 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-007.json) · [relatório](./RELATORIO-CONTINUOUS-007.md)
+- [Lote contínuo 006 — dados (50 perfis com notas provisórias)](./pilot-hybrid-continuous-006.json) · [relatório](./RELATORIO-CONTINUOUS-006.md)
+
+## Integração de evidências
+- [Integração 001 — quatro dimensões aplicadas e uma adiada](./evidence-integration-001.json) · [relatório](./evidence-integration-001.md)
+
+## Auditoria do quiz
+- [Auditoria de consumo de perfis narrativos](./quiz-consumption-audit-001.json) · [relatório](./quiz-consumption-audit-001.md)
+
+## Cobertura acumulada registrada
+- Catálogo: 563 registros.
+- Perfis com alguma pontuação narrativa: 56.
+- Elegíveis com 4/8 ou mais dimensões: 17.
+- Perfis pontuados abaixo do limiar: 39.
+- Sem perfil narrativo: 507.
+
+O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 concluiu a primeira cobertura provisória (400/400 campos, quatro placeholders). O lote 006 concluiu 50/50 perfis e 400/400 campos numéricos, com três placeholders explícitos. O lote 007 concluiu 50/50 perfis e 400/400 campos numéricos, com cinco placeholders explícitos. O lote 008 concluiu 50/50 perfis e 400/400 campos numéricos, com quatro placeholders explícitos. O lote 009 também concluiu 50/50 perfis e 400/400 campos numéricos, com cinco placeholders explícitos. O lote 010 estruturou 50/50 registros e 400/400 campos numéricos, mas manteve todos os 50 perfis como placeholders de confiança muito baixa por falta de evidência narrativa específica anexada. O lote 011 acrescentou 50 registros, com fontes oficiais/editoriais específicas para parte dos personagens e placeholders explícitos onde a evidência não sustenta uma nota. O lote 012 acrescentou mais 50 registros, com quatro perfis apoiados em fontes oficiais/editoriais e placeholders explícitos para os demais. O lote 013 fechou os registros restantes do catálogo Akabab 0.3.0: Yoda e Zoom receberam estimativas provisórias com base em perfis oficiais; Ymir permaneceu placeholder por falta de evidência narrativa específica. Todos os valores permanecem em pesquisa e exigem validação antes de integração.
+
+O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
