@@ -102,7 +102,7 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
   <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A afinidade compara suas respostas com dimensões de personalidade sustentadas por evidências narrativas disponíveis. Não representa probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
 </div>
 <script type="module">
-import { dimensions, questions } from "/quiz-data.js";
+import { dimensions, questions, originalQuestions, starredQuestions } from "/quiz-data.js";
 import { buildNarrativeProfile, rankNarrativeProfiles } from "/narrative-matching.js";
 
 let characters=[];
@@ -161,20 +161,46 @@ function renderQuestion(){
  $("next").disabled=answers[current]===null;$("next").textContent=current===questions.length-1?"REVELAR RESULTADO →":"PRÓXIMA →";
  $("progress").style.width=`${(current+(answers[current]!==null?1:0))/questions.length*100}%`;
 }
-function calculate(){
- if(!catalogLoaded||characters.length<3)throw new Error("Não há perfis narrativos suficientes para comparar.");
+function deriveTraits(questionSet){
  const raw=Object.fromEntries(dimensions.map(d=>[d,0]));
  const evidence=Object.fromEntries(dimensions.map(d=>[d,[]]));
- answers.forEach((idx,qi)=>{const answer=questions[qi].a[idx];Object.entries(answer[1]).forEach(([k,v])=>{raw[k]+=v;evidence[k].push({question:questions[qi].q,answer:answer[0],weight:v});});});
- const stats=Object.fromEntries(dimensions.map(d=>{let mean=0,variance=0;questions.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});return [d,{mean,sd:Math.sqrt(variance)||1}];}));
+ questionSet.forEach(q=>{
+  const qi=questions.indexOf(q),idx=answers[qi];
+  if(idx===null||idx===undefined)return;
+  const answer=q.a[idx];
+  Object.entries(answer[1]).forEach(([k,v])=>{raw[k]+=v;evidence[k].push({question:q.q,answer:answer[0],weight:v});});
+ });
+ const stats=Object.fromEntries(dimensions.map(d=>{
+  let mean=0,variance=0;
+  questionSet.forEach(q=>{const vals=q.a.map(a=>Number(a[1][d]||0));const m=average(vals);mean+=m;variance+=average(vals.map(v=>(v-m)**2));});
+  return [d,{mean,sd:Math.sqrt(variance)||1}];
+ }));
  const zScores=Object.fromEntries(dimensions.map(d=>[d,(raw[d]-stats[d].mean)/(stats[d].sd||1)]));
  const traits=Object.fromEntries(dimensions.map(d=>[d,Math.round(100/(1+Math.exp(-zScores[d])))]));
- const ranked=rankNarrativeProfiles(traits,characters);
+ return {traits,zScores,evidence};
+}
+function deriveFocusedTraits(){
+ const traits={};
+ for(const dimension of dimensions){
+  const set=starredQuestions.filter(q=>q.focus===dimension);
+  const raw=set.reduce((sum,q)=>{const idx=answers[questions.indexOf(q)];return sum+(idx===null||idx===undefined?0:Number(q.a[idx][1][dimension]||0));},0);
+  let mean=0,variance=0;
+  for(const q of set){const values=q.a.map(a=>Number(a[1][dimension]||0));const m=average(values);mean+=m;variance+=average(values.map(v=>(v-m)**2));}
+  const z=(raw-mean)/(Math.sqrt(variance)||1);
+  traits[dimension]=Math.round(100/(1+Math.exp(-z)));
+ }
+ return traits;
+}
+function calculate(){
+ if(!catalogLoaded||characters.length<3)throw new Error("Não há perfis narrativos suficientes para comparar.");
+ const standard=deriveTraits(originalQuestions);
+ const targeted=deriveFocusedTraits();
+ const ranked=rankNarrativeProfiles(standard.traits,characters,{partialUserTraits:targeted});
  if(ranked.length!==characters.length)throw new Error("O ranking não incluiu todos os personagens do catálogo.");
  const top=ranked[0],pct=Math.round(top.score);
- const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:traits[d],meaning:traitMeaning[d][traits[d]>=60?"high":"low"],evidence:evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
- const shared=top.shared.map(item=>({...item,label:traitLabels[item.key],meaning:traitMeaning[item.key][traits[item.key]>=60?"high":"low"]}));
- lastResult={top,ranked,scores:zScores,traits,pct,catalogCount:characters.length,profileCount:narrativeProfileCount,userTraits,shared,evidence};
+ const userTraits=dimensions.map(d=>({key:d,label:traitLabels[d],value:standard.traits[d],meaning:traitMeaning[d][standard.traits[d]>=60?"high":"low"],evidence:standard.evidence[d].sort((a,b)=>b.weight-a.weight)})).sort((a,b)=>b.value-a.value);
+ const shared=top.shared.map(item=>({...item,label:traitLabels[item.key],meaning:traitMeaning[item.key][standard.traits[item.key]>=60?"high":"low"]}));
+ lastResult={top,ranked,scores:standard.zScores,traits:standard.traits,partialTraits:targeted,pct,catalogCount:characters.length,profileCount:narrativeProfileCount,userTraits,shared,evidence:standard.evidence};
  return lastResult;
 }
 async function enrichResultFromApi(characterName, apiId){
@@ -221,7 +247,7 @@ function showResult(){
  $("description").textContent=`Perfil narrativo provisório de ${c.name}, limitado à continuidade descrita no dossiê e às dimensões com evidência disponível.`;
  const best=r.shared.slice(0,3);
  const matchExplanation=best.length?`<p>O cálculo comparou somente dimensões com evidência narrativa válida em comum. As aproximações mais próximas foram:</p><div class="trait-tags">${best.map(t=>`<span class="trait-tag">${escapeHtml(t.label)}</span>`).join("")}</div><p>${best.map(t=>`<strong>${escapeHtml(t.label)}:</strong> suas respostas indicaram ${t.value}/100 e o dossiê registra ${t.characterValue}/100.`).join(" ")}</p>`:`<p>Este dossiê ainda não contém dimensões narrativas válidas. Por isso, ele recebe apenas a referência neutra do conjunto nesta rodada; nenhuma característica foi presumida.</p>`;
- $("whyMatch").innerHTML=`${matchExplanation}<p><strong>Cobertura:</strong> ${c.coverage}/8 dimensões. <strong>Confiança média da evidência:</strong> ${Math.round(c.evidenceConfidence*100)}%. <strong>Referência neutra:</strong> ${Math.round(c.neutralBaseline)}%. A cobertura ajusta a influência da nota parcial; não concede bônus nem penalidade.</p>`;
+ $("whyMatch").innerHTML=`${matchExplanation}<p><strong>Cobertura:</strong> ${c.coverage}/8 dimensões. <strong>Confiança média da evidência:</strong> ${Math.round(c.evidenceConfidence*100)}%. <strong>Referência neutra:</strong> ${Math.round(c.neutralBaseline)}%. ${c.coverage<8?"Este dossiê é incompleto: as respostas ★ foram usadas para refinar somente as dimensões documentadas nele.":"Este dossiê completo foi comparado com seu perfil formado pelas 50 perguntas originais."}</p>`;
  const strongest=r.userTraits.slice(0,3);
  $("answerReading").innerHTML=strongest.map(t=>{const ex=t.evidence[0];return `<p><strong>${escapeHtml(t.label[0].toUpperCase()+t.label.slice(1))} (${t.value}/100):</strong> ${escapeHtml(t.meaning)}${ex?` Uma resposta que contribuiu para esse traço foi: “${escapeHtml(ex.answer)}”`:""}</p>`;}).join("");
  const evidenceHtml=r.shared.length?r.shared.map(item=>{
