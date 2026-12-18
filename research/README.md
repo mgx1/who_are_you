@@ -82,3 +82,5 @@ O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produçã
 - [Relatório de Dossiês de Heróis — Passagem 009](./RELATORIO-HERO-DOSSIERS-009.md): revisão de Ben 10, as duas Canários Negros, Jefferson Pierce e Buffy; sem novas pontuações, com alertas de identidade e continuidade.
 
 - [Relatório de Dossiês de Heróis — Passagem 010](./RELATORIO-HERO-DOSSIERS-010.md): revisão de Alan Scott, Hank Pym, Scott Lang, Aquaman e Archangel; sem novas pontuações.
+
+- [Calibração de Dossiês de Heróis — Passagem 011](./RELATORIO-HERO-DOSSIERS-011.md): primeira recalibração de Cassandra Cain, Stephanie Brown, Bruce Wayne, Dick Grayson e Kate Kane; oito sugestões mantidas apenas como hipóteses, nenhuma nota final validada.
