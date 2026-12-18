@@ -117,9 +117,14 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
     // Moderate calibration: a one-dimension dossier retains ~51.5% of its
     // observed affinity difference. This gives sparse profiles a real chance
     // without letting the four partial dossiers dominate the winner pool.
-    const coverageFactor = item.coverage === 0
+    const standardCoverageFactor = item.coverage === 0
       ? 0
       : 0.25 + 0.75 * Math.sqrt(Math.min(1, item.coverage / dimensionCount));
+    // Character-targeted questions are intentionally more influential for the
+    // exact profile they were written for. Simulation calibrated this at 0.75.
+    const coverageFactor = item.comparisonMode === "character-targeted-questions"
+      ? Math.max(standardCoverageFactor, 0.75)
+      : standardCoverageFactor;
     const score = item.rawAffinity === null
       ? priorScore
       : priorScore + (item.rawAffinity - priorScore) * coverageFactor;
