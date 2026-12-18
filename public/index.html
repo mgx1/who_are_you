@@ -57,6 +57,14 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
 .alt{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #d8d0c3;font-weight:700;font-size:14px}
 .alt small{color:#6f6879;font-weight:500}
 .result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.share-preview{margin-top:22px;padding:18px;background:#211c32;border:2px dashed #ffe14a;border-radius:8px}
+.share-preview h3{font:26px Bangers;color:#ffe14a;margin:0 0 5px}
+.share-preview p{font-size:12px;color:#c9c2d5;margin:0 0 14px}
+.share-preview img{display:block;width:min(100%,360px);height:auto;margin:0 auto;border:3px solid #fff8e9;box-shadow:7px 7px 0 #080610}
+.share-preview-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.share-preview-actions button{font:700 13px Inter;padding:12px 16px;border:2px solid #090711;background:#ffe14a;color:#171326;cursor:pointer}
+.share-preview-actions button.primary-share{background:#25d366;color:#082b16}
+
 .secondary{background:var(--yellow);color:var(--ink)}
 .footer{text-align:center;color:#8e879e;font-size:11px;margin-top:30px;line-height:1.6}
 @media(max-width:700px){.result-panels{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}@media(max-width:620px){.answers{grid-template-columns:1fr}.answer{height:88px;min-height:88px;max-height:88px}.top{margin-bottom:20px}.brand{font-size:29px}.stats{grid-template-columns:1fr 1fr}.result-top{align-items:flex-start;flex-direction:column}.match{font-size:50px}}
@@ -96,6 +104,16 @@ h2{font:clamp(31px,6vw,48px)/.98 Bangers;margin:12px 0 25px;letter-spacing:.5px}
         <section class="insight alt-results"><h3>4. OUTRAS COMPATIBILIDADES</h3><p style="font-size:13px;line-height:1.5;color:#393346">As quatro primeiras posições priorizam compatibilidade. As seis vagas seguintes são de descoberta e não representam maior afinidade.</p><div id="alternatives"></div></section>
       </div>
       <div class="result-actions"><button class="btn" id="restart">REFAZER TESTE ↻</button><button class="btn secondary" id="share">COMPARTILHAR RESULTADO</button></div>
+      <section id="sharePreview" class="share-preview hidden" aria-live="polite">
+        <h3>SEU CARD ESTÁ PRONTO!</h3>
+        <p>Compartilhe sua identidade do multiverso com seus amigos.</p>
+        <img id="shareCardImage" alt="Card de resultado do WHO ARE YOU?">
+        <div class="share-preview-actions">
+          <button type="button" class="primary-share" id="shareCard">ENVIAR PELO WHATSAPP</button>
+          <button type="button" id="downloadCard">SALVAR IMAGEM</button>
+          <button type="button" id="closeShareCard">FECHAR</button>
+        </div>
+      </section>
     </section>
   </main>
   <div class="footer">WHO ARE YOU? é um projeto de entretenimento e personalidade. Os resultados são interpretações lúdicas, não avaliações psicológicas.<br>A afinidade compara suas respostas com dimensões de personalidade sustentadas por evidências narrativas disponíveis. Não representa probabilidade científica. Personagens e universos pertencem aos respectivos titulares.</div>
@@ -297,7 +315,62 @@ $("start").onclick=()=>{current=0;answers=Array(questions.length).fill(null);ren
 $("next").onclick=()=>{};
 $("back").onclick=()=>{window.clearTimeout(advanceTimer);if(current>0){current--;renderQuestion();}};
 $("restart").onclick=()=>{current=0;answers=Array(questions.length).fill(null);renderQuestion();show("quiz");};
-$("share").onclick=async()=>{const text=`Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}% de afinidade estimada; ${lastResult.top.coverage}/8 dimensões comparadas) — ${lastResult.top.universe}. Minhas maiores afinidades: ${lastResult.userTraits.slice(0,3).map(t=>t.label).join(", ")}. Qual personagem combina com você?`;try{if(navigator.share)await navigator.share({title:"WHO ARE YOU?",text});else{await navigator.clipboard.writeText(text);$("share").textContent="COPIADO!";}}catch(e){}};
+
+let generatedShareCard=null;
+function roundedRect(ctx,x,y,w,h,r,fill){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle=fill;ctx.fill();}
+function drawShareCard(result){
+ const canvas=document.createElement("canvas");canvas.width=1080;canvas.height=1350;
+ const ctx=canvas.getContext("2d");
+ const bg=ctx.createLinearGradient(0,0,1080,1350);bg.addColorStop(0,"#171326");bg.addColorStop(1,"#34204c");ctx.fillStyle=bg;ctx.fillRect(0,0,1080,1350);
+ ctx.fillStyle="#ffe14a";ctx.fillRect(0,0,1080,22);
+ ctx.globalAlpha=.12;ctx.fillStyle="#fff";for(let y=70;y<1350;y+=42)for(let x=35;x<1080;x+=42){ctx.beginPath();ctx.arc(x,y,2,0,Math.PI*2);ctx.fill();}ctx.globalAlpha=1;
+ ctx.fillStyle="#ffe14a";ctx.font="bold 58px Arial";ctx.fillText("WHO ARE YOU?",64,112);
+ ctx.fillStyle="#f04438";ctx.fillRect(64,142,250,8);
+ ctx.fillStyle="#fff8e9";ctx.font="bold 26px Arial";ctx.fillText("MEU ALTER EGO NO MULTIVERSO",64,205);
+ const image=$("apiPortrait");
+ if(image&&image.complete&&image.naturalWidth){
+  const frame={x:64,y:250,w:420,h:570};
+  ctx.save();ctx.beginPath();ctx.roundRect(frame.x,frame.y,frame.w,frame.h,18);ctx.clip();
+  const scale=Math.max(frame.w/image.naturalWidth,frame.h/image.naturalHeight);
+  const iw=image.naturalWidth*scale,ih=image.naturalHeight*scale;
+  ctx.drawImage(image,frame.x+(frame.w-iw)/2,frame.y+(frame.h-ih)/2,iw,ih);ctx.restore();
+  ctx.strokeStyle="#ffe14a";ctx.lineWidth=10;ctx.strokeRect(frame.x,frame.y,frame.w,frame.h);
+ }else{
+  roundedRect(ctx,64,250,420,570,18,"#49365f");ctx.fillStyle="#ffe14a";ctx.font="bold 170px Arial";ctx.textAlign="center";ctx.fillText("?",274,600);ctx.textAlign="left";
+ }
+ ctx.fillStyle="#fff8e9";ctx.font="bold 68px Arial";
+ let name=result.top.name.toUpperCase();if(name.length>18){ctx.font="bold 52px Arial";}
+ const words=name.split(" ");let lines=[],line="";
+ for(const word of words){const test=line?line+" "+word:word;if(ctx.measureText(test).width>510&&line){lines.push(line);line=word;}else line=test;}if(line)lines.push(line);
+ lines.slice(0,3).forEach((t,i)=>ctx.fillText(t,535,340+i*70));
+ roundedRect(ctx,535,565,475,185,18,"#ffe14a");
+ ctx.fillStyle="#171326";ctx.font="bold 32px Arial";ctx.fillText("AFINIDADE ESTIMADA",570,620);
+ ctx.fillStyle="#f04438";ctx.font="bold 112px Arial";ctx.fillText(result.pct+"%",565,720);
+ ctx.fillStyle="#fff8e9";ctx.font="bold 27px Arial";ctx.fillText(String(result.top.universe||"UNIVERSO").toUpperCase().slice(0,34),535,805);
+ ctx.fillStyle="#ffe14a";ctx.font="bold 30px Arial";ctx.fillText("MINHAS PRINCIPAIS CARACTERÍSTICAS",64,910);
+ const traits=result.userTraits.slice(0,3);
+ traits.forEach((trait,i)=>{const y=965+i*92;roundedRect(ctx,64,y,946,70,12,"#fff8e9");ctx.fillStyle="#171326";ctx.font="bold 30px Arial";ctx.fillText(trait.label.toUpperCase(),92,y+46);ctx.fillStyle="#f04438";ctx.textAlign="right";ctx.font="bold 32px Arial";ctx.fillText(trait.value+"/100",975,y+46);ctx.textAlign="left";});
+ ctx.fillStyle="#fff8e9";ctx.font="bold 26px Arial";ctx.fillText("E VOCÊ? DESCUBRA SEU ALTER EGO.",64,1290);
+ ctx.fillStyle="#ffe14a";ctx.font="bold 22px Arial";ctx.fillText("WHO ARE YOU? · TESTE DE PERSONALIDADE MULTIVERSAL",64,1325);
+ return canvas;
+}
+async function makeShareCard(){
+ const canvas=drawShareCard(lastResult);
+ const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));
+ if(!blob)throw new Error("Não foi possível gerar a imagem.");
+ generatedShareCard=new File([blob],"meu-resultado-who-are-you.png",{type:"image/png"});
+ $("shareCardImage").src=canvas.toDataURL("image/png");
+ $("sharePreview").classList.remove("hidden");
+ $("sharePreview").scrollIntoView({behavior:"smooth",block:"center"});
+}
+function shareText(){
+ return `Meu resultado no WHO ARE YOU?: ${lastResult.top.name} (${lastResult.pct}% de afinidade estimada) — ${lastResult.top.universe}. Qual personagem combina com você?`;
+}
+$("share").onclick=async()=>{try{if(!lastResult)return;await makeShareCard();}catch(e){alert(e.message||"Não foi possível criar o card.");}};
+$("shareCard").onclick=async()=>{try{if(!generatedShareCard)await makeShareCard();const text=shareText();if(navigator.canShare&&navigator.canShare({files:[generatedShareCard]})){await navigator.share({files:[generatedShareCard],title:"Meu resultado — WHO ARE YOU?",text});}else if(navigator.share){await navigator.share({title:"Meu resultado — WHO ARE YOU?",text,url:location.origin});}else{const link=document.createElement("a");link.href=URL.createObjectURL(generatedShareCard);link.download=generatedShareCard.name;link.click();URL.revokeObjectURL(link.href);}}catch(e){if(e.name!=="AbortError")alert("Não foi possível abrir o compartilhamento. Você pode salvar a imagem.");}};
+$("downloadCard").onclick=()=>{if(!generatedShareCard)return;const link=document.createElement("a");link.href=URL.createObjectURL(generatedShareCard);link.download=generatedShareCard.name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);};
+$("closeShareCard").onclick=()=>{$("sharePreview").classList.add("hidden");};
+
 </script>
 </body>
 </html>
