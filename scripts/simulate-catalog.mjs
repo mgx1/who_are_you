@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { dimensions, questions, originalQuestions, starredQuestions } from "../public/quiz-data.js";
-import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait } from "../public/narrative-matching.js";
+import { buildNarrativeProfile, rankNarrativeProfiles, normalizeTargetedTrait, selectFairTopN, topNInclusionProbability } from "../public/narrative-matching.js";
 
 const RUNS = Math.max(1000, Math.min(100000, Number(process.env.SIM_RUNS || 10000)));
 const average = values => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0;
@@ -103,6 +103,7 @@ function focusedTraits(selected, questionsForProfile) {
 function runScenario(mode, scenarioSeed) {
   const random = seededRandom(scenarioSeed);
   const wins = new Map();
+  const topTenWins = new Map();
   const targetWins = new Map();
   const targetTopThree = new Map();
   const coverageWins = new Map();
@@ -137,6 +138,8 @@ function runScenario(mode, scenarioSeed) {
     if (ranking.length !== 400) throw new Error(`Ranking incompleto na simulação ${run}: ${ranking.length}/400`);
     const winner = ranking[0];
     wins.set(winner.name, (wins.get(winner.name) || 0) + 1);
+    const fairTopTen = selectFairTopN(ranking, { topN: 10, relevanceSlots: 4, random });
+    for (const item of fairTopTen) topTenWins.set(item.name, (topTenWins.get(item.name) || 0) + 1);
     coverageWins.set(winner.coverage, (coverageWins.get(winner.coverage) || 0) + 1);
     for (const item of ranking.slice(0, 3)) {
       topThree.set(item.name, (topThree.get(item.name) || 0) + 1);
@@ -148,6 +151,11 @@ function runScenario(mode, scenarioSeed) {
   const sorted = characters
     .map(profile => [profile.name, wins.get(profile.name) || 0, profile.validDimensionCount])
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const sortedTopTen = characters
+    .map(profile => [profile.name, topTenWins.get(profile.name) || 0, profile.validDimensionCount])
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const belowOnePercentTopTen = sortedTopTen.filter(([, count]) => count / RUNS < 0.01).map(([name]) => name);
+  const minimumTopTenRate = Math.min(...sortedTopTen.map(([, count]) => count / RUNS * 100));
   const sortedTopThree = characters
     .map(profile => [profile.name, topThree.get(profile.name) || 0, profile.validDimensionCount])
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
@@ -166,7 +174,7 @@ function runScenario(mode, scenarioSeed) {
     return [profile?.name || id, targetWins.get(profile?.name) || 0];
   });
   return {
-    mode, sorted, sortedTopThree, zeroWinProfiles, targetSummary, targetTopThree, traitSamples,
+    mode, sorted, sortedTopTen, belowOnePercentTopTen, minimumTopTenRate, sortedTopThree, zeroWinProfiles, targetSummary, targetTopThree, traitSamples,
     topThreeConcentration, coverageWins, coverageTopThree, coverageBuckets
   };
 }
@@ -185,7 +193,10 @@ for (const [mode, seed] of scenarios) {
   console.log(`\n=== ${label} ===`);
   const distinctWinners = result.sorted.filter(([, count]) => count > 0).length;
   console.log(`Personagens distintos vencedores: ${distinctWinners}/400`);
-  console.log(`Perfis sem nenhuma vitória: ${result.zeroWinProfiles.length}/400`);
+  console.log(`Perfis sem nenhuma vitória em 1º lugar: ${result.zeroWinProfiles.length}/400`);
+  console.log(`Menor frequência observada no top 10: ${result.minimumTopTenRate.toFixed(2)}%`);
+  console.log(`Personagens abaixo de 1% no top 10: ${result.belowOnePercentTopTen.length}/400`);
+  console.log(`Garantia teórica por perfil fora do top 4: ${(topNInclusionProbability(400,4,6)*100).toFixed(3)}%`);
   console.log(`Concentração dos três perfis mais frequentes no top 3: ${result.topThreeConcentration.toFixed(2)}% das vagas de top 3`);
   console.log("Cobertura dos dossiês (perfis / vitórias):");
   for (const [bucket, data] of Object.entries(result.coverageBuckets)) console.log(`  ${bucket} dimensões: ${data.profiles} perfis / ${data.wins} vitórias`);
@@ -202,8 +213,9 @@ for (const [mode, seed] of scenarios) {
       console.log(`  ${profile?.name || id}: genérico ${generic.mean.toFixed(1)} / ${generic.sd.toFixed(1)}; direcionado ${targeted.mean.toFixed(1)} / ${targeted.sd.toFixed(1)}`);
     }
   }
-  console.log("Top 10 vencedores:");
-  for (const [name, count] of result.sorted.slice(0, 10)) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% (${count} vitórias)`);
+  console.log("Top 10 por frequência de aparição:");
+  for (const [name, count] of result.sortedTopTen.slice(0, 10)) console.log(`  ${name}: ${(count / RUNS * 100).toFixed(2)}% (${count} aparições)`);
+  if (result.belowOnePercentTopTen.length) console.log("Abaixo de 1% no top 10: " + result.belowOnePercentTopTen.join("; "));
   console.log("Perfis sem vitória (primeiros 40): " + (result.zeroWinProfiles.slice(0, 40).join("; ") || "nenhum"));
   console.log("Três nomes mais frequentes no top 3:");
   for (const [name, count] of result.sortedTopThree.slice(0, 3)) console.log(`  ${name}: ${(count / (RUNS * 3) * 100).toFixed(2)}% das vagas`);

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildNarrativeProfile, isUsableDimension, normalizeTargetedTrait, rankNarrativeProfiles } from "../public/narrative-matching.js";
+import { buildNarrativeProfile, isUsableDimension, normalizeTargetedTrait, rankNarrativeProfiles, selectFairTopN, topNInclusionProbability } from "../public/narrative-matching.js";
 
 const evidence = (score, confidence = "low", evidenceLevel = "L2", rationale = "Ações narrativas documentadas sustentam esta estimativa.") => ({
   score, confidence, evidenceLevel, rationale, sources: ["https://example.com/source"]
@@ -257,4 +257,34 @@ test("normalização das perguntas direcionadas usa escala comparável de 0 a 10
   assert.equal(normalizeTargetedTrait([q1, q2], [0, 0], "coragem"), 0);
   assert.equal(normalizeTargetedTrait([q1, q2], [2, 2], "coragem"), 100);
   assert.equal(normalizeTargetedTrait([q1, q2], [2, 0], "coragem"), 43);
+});
+
+
+test("top 10 mantém quatro melhores compatibilidades e garante pelo menos 1% de exposição aos 400 perfis", () => {
+  const ranked = Array.from({ length: 400 }, (_, index) => ({
+    apiId: String(index + 1), name: `Personagem ${index + 1}`, score: 100 - index
+  }));
+  const selected = selectFairTopN(ranked, { topN: 10, relevanceSlots: 4, random: () => 0.5 });
+  assert.equal(selected.length, 10);
+  assert.deepEqual(selected.slice(0, 4).map(item => item.apiId), ["1", "2", "3", "4"]);
+  assert.equal(new Set(selected.map(item => item.apiId)).size, 10);
+  assert.ok(selected.slice(0, 4).every(item => item.selectionReason === "compatibility"));
+  assert.ok(selected.slice(4).every(item => item.selectionReason === "discovery"));
+  assert.equal(topNInclusionProbability(400, 4, 6, 0), 1);
+  assert.ok(topNInclusionProbability(400, 4, 6, 4) >= 0.01);
+  assert.ok(Math.abs(topNInclusionProbability(400, 4, 6, 4) - 6 / 396) < 1e-12);
+});
+
+test("top 10 explora sem repetição e inclui todos os perfis como candidatos possíveis", () => {
+  const ranked = Array.from({ length: 400 }, (_, index) => ({ apiId: String(index), score: 400 - index }));
+  let seed = 20261218;
+  const random = () => { seed = (1664525 * seed + 1013904223) >>> 0; return seed / 4294967296; };
+  const appearances = new Map(ranked.map(item => [item.apiId, 0]));
+  for (let run = 0; run < 10000; run++) {
+    const selected = selectFairTopN(ranked, { topN: 10, relevanceSlots: 4, random });
+    assert.equal(new Set(selected.map(item => item.apiId)).size, 10);
+    for (const item of selected) appearances.set(item.apiId, appearances.get(item.apiId) + 1);
+  }
+  assert.ok(ranked.every(item => appearances.get(item.apiId) > 0));
+  assert.ok(ranked.slice(4).every(item => appearances.get(item.apiId) / 10000 >= 0.01));
 });

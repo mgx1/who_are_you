@@ -168,3 +168,39 @@ export function rankNarrativeProfiles(userTraits, profiles, options = {}) {
       a.apiId.localeCompare(b.apiId);
   });
 }
+
+
+/**
+ * Keeps the strongest compatibility matches while reserving discovery slots.
+ * With 400 profiles, 4 relevance slots and 6 exploration slots give every
+ * profile outside the deterministic top four a 6/396 = 1.515% chance of
+ * appearing in the top ten for each answer set. The top four are always present.
+ * Exploration changes exposure only; it never changes affinity scores.
+ */
+export function topNInclusionProbability(profileCount, relevanceSlots = 4, explorationSlots = 6, rank = 0) {
+  if (!Number.isInteger(profileCount) || profileCount <= 0) return 0;
+  const relevance = Math.max(0, Math.min(profileCount, relevanceSlots));
+  const exploration = Math.max(0, Math.min(profileCount - relevance, explorationSlots));
+  if (rank >= 0 && rank < relevance) return 1;
+  return profileCount > relevance ? exploration / (profileCount - relevance) : 0;
+}
+
+export function selectFairTopN(rankedProfiles, options = {}) {
+  const profiles = Array.isArray(rankedProfiles) ? rankedProfiles : [];
+  const topN = Math.max(0, Math.min(profiles.length, Math.floor(options.topN ?? 10)));
+  const relevanceSlots = Math.max(0, Math.min(topN, Math.floor(options.relevanceSlots ?? 4)));
+  const explorationSlots = topN - relevanceSlots;
+  const random = typeof options.random === "function" ? options.random : Math.random;
+  const selected = profiles.slice(0, relevanceSlots).map(profile => ({
+    ...profile,
+    selectionReason: "compatibility"
+  }));
+  const pool = profiles.slice(relevanceSlots);
+  for (let index = 0; index < Math.min(explorationSlots, pool.length); index++) {
+    const offset = Math.max(0, Math.min(pool.length - index - 1, Math.floor(random() * (pool.length - index))));
+    const swapIndex = index + offset;
+    [pool[index], pool[swapIndex]] = [pool[swapIndex], pool[index]];
+    selected.push({ ...pool[index], selectionReason: "discovery" });
+  }
+  return selected;
+}
