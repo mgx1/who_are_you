@@ -21,7 +21,8 @@
       "Each dimension carries independent confidence and rationale; confidence is not transferred between dimensions.",
       "Use 50 only as an explicitly labeled neutral placeholder when a character is not comparable or evidence/agency is insufficient.",
       "Flag continuity, agency, age, non-human cognition and adaptation issues.",
-      "A complete provisional record is not a validated production profile."
+      "A complete provisional record is not a validated production profile.",
+      "Do not count generic publisher landing pages or unverified links as character-specific sources; profiles without a verified specific reference must explicitly report insufficient source coverage."
     ],
     "completion": "50/50 profiles and 400/400 numeric dimension fields; 3 explicit non-comparable/insufficient-evidence placeholders. Research only."
   },
@@ -44,9 +45,7 @@
       "firstAppearance": "Birds of Prey #96",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Charlotte Gage-Radcliffe); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.dc.com/characters/batgirl"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 65,
@@ -62,14 +61,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (Batgirl V); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.dc.com/characters/batgirl",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Charlotte Gage-Radcliffe; a younger Gotham vigilante whose portrayal and continuity vary. This pass uses the broad comic identity, with limited direct behavioral evidence.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Charlotte Gage-Radcliffe; a younger Gotham vigilante whose portrayal and continuity vary. This pass uses the broad comic identity, with limited direct behavioral evidence. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -147,9 +141,7 @@
       "firstAppearance": "Teen Titans Vol 3 #37 (August, 2006)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (M'gann M'orzz); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.dc.com/characters/miss-martian"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 70,
@@ -165,14 +157,9 @@
       },
       "continuity": "DC Comics; baseline comic continuity requires version confirmation.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.dc.com/characters/miss-martian",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "M'gann's recurring conflict between concealment, belonging, compassion and responsibility to teammates informs the provisional profile; distinguish comic and animated adaptations.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "M'gann's recurring conflict between concealment, belonging, compassion and responsibility to teammates informs the provisional profile; distinguish comic and animated adaptations. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -273,11 +260,11 @@
         "sources": [
           {
             "url": "https://share.marvel.com/comics/discover/2506/things-reed-richards-feels-guilty-about",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           },
           {
             "url": "https://share.marvel.com/comics/discover/2508/the-future-foundation",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel editorial material foregrounds Reed's guilt, family responsibilities and founding of the Future Foundation to solve problems beyond his reach.",
@@ -380,7 +367,7 @@
         "sources": [
           {
             "url": "https://www.dc.com/characters/mister-freeze",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "DC describes Victor Fries as driven by devotion to Nora and willing to do whatever it takes to revive her; obsession creates tension between loyalty and harm.",
@@ -461,9 +448,7 @@
       "firstAppearance": "Inhumans Vol 3 #2 (July, 2000)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (J'son); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters/star-lord-peter-quill"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 65,
@@ -479,14 +464,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters/star-lord-peter-quill",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "J'son is a politically ambitious ruler whose choices and relationship to Peter Quill vary by continuity; score is especially provisional.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "J'son is a politically ambitious ruler whose choices and relationship to Peter Quill vary by continuity; score is especially provisional. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -586,7 +566,7 @@
         "sources": [
           {
             "url": "https://static.dc.com/2025-09/Timeline%20Part%20Two.pdf",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "DC timeline identifies the fifth-dimensional imp's obsession with Superman; playful antagonism is not enough to infer stable empathy or justice.",
@@ -689,7 +669,7 @@
         "sources": [
           {
             "url": "https://share.marvel.com/comics/discover/514/mister-sinister",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel describes Essex as conducting mutant experimentation in pursuit of a perfected mutant race, supporting high ambition and instrumental treatment of others.",
@@ -770,9 +750,7 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Victor Zsasz); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.dc.com/characters/batman"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 35,
@@ -788,14 +766,9 @@
       },
       "continuity": "DC Comics; baseline comic continuity requires version confirmation.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.dc.com/characters/batman",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "The character is generally depicted as a serial killer; this alone does not establish a complete psychological profile. Most dimensions remain low-confidence inference.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "The character is generally depicted as a serial killer; this alone does not establish a complete psychological profile. Most dimensions remain low-confidence inference. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -895,7 +868,7 @@
         "sources": [
           {
             "url": "https://share.marvel.com/comics/discover/1444/self-contained-stories",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel describes Bobbi Morse as an agent who turns from espionage toward superhero work and investigates institutional wrongdoing in her solo series.",
@@ -998,7 +971,7 @@
         "sources": [
           {
             "url": "https://marvel-united.siegelmodularforms.org/season1/season-1-villains-combined-2x4.pdf",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "The published character profile describes Tarleton overthrowing his creators and redirecting his role toward domination and killing.",
@@ -1079,9 +1052,7 @@
       "firstAppearance": "Amazing Spider-Man #28 (1965)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Mark Raxton); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters/spider-man-peter-parker"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 45,
@@ -1097,14 +1068,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters/spider-man-peter-parker",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Mark Raxton's arcs include criminal choices and later attempts at reform; moral direction and loyalty vary across stories.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Mark Raxton's arcs include criminal choices and later attempts at reform; moral direction and loyalty vary across stories. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -1182,9 +1148,7 @@
       "firstAppearance": "Heroes S02E04 - The Kindness of Strangers",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Monica Dawson); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://heroes.fandom.com/wiki/Monica_Dawson"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 45,
@@ -1200,14 +1164,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (NBC - Heroes); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://heroes.fandom.com/wiki/Monica_Dawson",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Heroes portrays Monica as a young woman discovering abilities while balancing family and personal identity; evidence is adaptation-specific.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Heroes portrays Monica as a young woman discovering abilities while balancing family and personal identity; evidence is adaptation-specific. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -1307,7 +1266,7 @@
         "sources": [
           {
             "url": "https://www.youtube.com/watch?v=_9JflvKAff0",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel's official overview emphasizes Marc Spector's multiple identities; scores should not flatten the distinct voices and eras into one stable self.",
@@ -1388,9 +1347,7 @@
       "firstAppearance": "Captain America Vol. 1 #192 (December, 1975)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Karla Sofen); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 75,
@@ -1406,14 +1363,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Karla Sofen's shifting alliances and self-interest are central, but the degree of change differs across Avengers and Thunderbolts stories.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Karla Sofen's shifting alliances and self-interest are central, but the degree of change differs across Avengers and Thunderbolts stories. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -1491,9 +1443,7 @@
       "firstAppearance": "Amazing Spider-Man #30 (2001)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Morlun); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters/spider-man-peter-parker"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 40,
@@ -1509,14 +1459,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters/spider-man-peter-parker",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Morlun is usually framed as a predator pursuing Spider-Totems; limited relational evidence makes several dimensions uncertain.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Morlun is usually framed as a predator pursuing Spider-Totems; limited relational evidence makes several dimensions uncertain. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -1594,9 +1539,7 @@
       "firstAppearance": "Giant-Size Spider-Man #4 (1975)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Moses Magnum); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 65,
@@ -1612,14 +1555,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "A recurring antagonist whose political and personal motives require primary-issue review; this profile is a low-confidence first pass.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "A recurring antagonist whose political and personal motives require primary-issue review; this profile is a low-confidence first pass. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -1697,9 +1635,7 @@
       "firstAppearance": "West Coast Avengers Vol 2 #46",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Craig Hollis); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 50,
@@ -1715,14 +1651,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Craig Hollis's Great Lakes Avengers stories mix avoidance, humor and repeated returns to team obligations; tonal comedy complicates stable scoring.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Craig Hollis's Great Lakes Avengers stories mix avoidance, humor and repeated returns to team obligations; tonal comedy complicates stable scoring. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -1822,7 +1753,7 @@
         "sources": [
           {
             "url": "https://www.pixar.com/the-incredibles",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Bob Parr's arc centers on family commitment, nostalgia for heroic work and learning to prioritize his family over his own self-image.",
@@ -1903,9 +1834,7 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Sharon Ventura); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 45,
@@ -1921,14 +1850,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (She-Thing); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Sharon Ventura's path from adventurer to Fantastic Four ally and periods of trauma require era-specific review; identity is distinct from Kamala Khan.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Sharon Ventura's path from adventurer to Fantastic Four ally and periods of trauma require era-specific review; identity is distinct from Kamala Khan. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -2006,9 +1930,7 @@
       "firstAppearance": "GIANT-SIZE FANTASTIC FOUR #4",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (James Arthur); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 65,
@@ -2024,14 +1946,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Jamie Madrox's stories repeatedly explore identity, responsibility and the consequences of splitting; the profile averages a complicated evolving character.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Jamie Madrox's stories repeatedly explore identity, responsibility and the consequences of splitting; the profile averages a complicated evolving character. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -2109,9 +2026,7 @@
       "firstAppearance": "Amazing Spider-Man #13 (1964)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Quentin Beck); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters/spider-man-peter-parker"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 90,
@@ -2127,14 +2042,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters/spider-man-peter-parker",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Quentin Beck uses deception and staged realities to gain recognition and defeat Spider-Man; strong control of appearances does not equal emotional control.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Quentin Beck uses deception and staged realities to gain recognition and defeat Spider-Man; strong control of appearances does not equal emotional control. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -2212,9 +2122,7 @@
       "firstAppearance": "(as Raven Darkholme) MS. MARVEL #16, (as Mystique) MS. MARVEL #18",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Raven Darkholme); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 90,
@@ -2230,14 +2138,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Raven's choices are shaped by survival, mutant politics, family ties and shifting allegiances; loyalties are highly context-dependent.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Raven's choices are shaped by survival, mutant politics, family ties and shifting allegiances; loyalties are highly context-dependent. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -2337,7 +2240,7 @@
         "sources": [
           {
             "url": "https://share.marvel.com/comics/discover/1105/the-golden-age-hero",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel's editorial history presents Namor as defending Atlantis while sometimes bringing destruction to the surface world; justice is strongly perspective-dependent.",
@@ -2418,9 +2321,7 @@
       "firstAppearance": "Marvel Mystery Comics #82 (1947)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Aquaria Nautica Neptunia); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 55,
@@ -2436,14 +2337,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Aquaria's portrayals emphasize Atlantean duty and heroism, but continuity and her degree of independent agency vary by era.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Aquaria's portrayals emphasize Atlantean duty and heroism, but continuity and her degree of independent agency vary by era. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -2521,9 +2417,7 @@
       "firstAppearance": "SUB-MARINER Vol. 2 #50 (1972)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Namorita Prentiss); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 55,
@@ -2539,14 +2433,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Namorita's New Warriors stories emphasize friendship, team bonds and self-definition; her characterization changes across resurrection and clone-era arcs.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Namorita's New Warriors stories emphasize friendship, team bonds and self-definition; her characterization changes across resurrection and clone-era arcs. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -2646,7 +2535,7 @@
         "sources": [
           {
             "url": "https://www.viz.com/naruto",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Naruto's central arc repeatedly turns isolation into a commitment to bonds, protecting others and ending cycles of hatred; use manga continuity.",
@@ -2749,7 +2638,7 @@
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Nebula_(character)",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Nebula's comics characterization includes rivalry, survival and shifting alliances; MCU redemption must not be imported into the comics baseline.",
@@ -2852,7 +2741,7 @@
         "sources": [
           {
             "url": "https://staging.marvelsnap.com/character-spotlight-negasonic-teenage-warhead/",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel's editorial profile describes Ellie surviving catastrophe, choosing a quieter life and later cooperating with Deadpool; age and era matter.",
@@ -2933,9 +2822,7 @@
       "firstAppearance": "Sgt. Fury and His Howling Commandos #1 (1963)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Nicholas Joseph Fury); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://marvel.disney.co.jp/character"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 95,
@@ -2951,14 +2838,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://marvel.disney.co.jp/character",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Fury's long-running role involves strategic secrecy, command decisions and morally costly choices; classic and modern versions should be separated.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Fury's long-running role involves strategic secrecy, command decisions and morally costly choices; classic and modern versions should be separated. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -3036,9 +2918,7 @@
       "firstAppearance": "GIANT-SIZE X-MEN #1",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Kurt Wagner); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 60,
@@ -3054,14 +2934,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Kurt Wagner is repeatedly characterized by compassion, faith, humor and loyalty to the X-Men despite prejudice and personal hardship.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Kurt Wagner is repeatedly characterized by compassion, faith, humor and loyalty to the X-Men despite prejudice and personal hardship. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -3139,9 +3014,7 @@
       "firstAppearance": "Heroes S01E01 - Genesis",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Nicole Sanders); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://heroes.fandom.com/wiki/Niki_Sanders"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 35,
@@ -3157,14 +3030,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (NBC - Heroes); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://heroes.fandom.com/wiki/Niki_Sanders",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Heroes presents Niki's story through trauma, family protection and dissociative identity; the profile cannot treat all identities as one undifferentiated agent.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Heroes presents Niki's story through trauma, family protection and dissociative identity; the profile cannot treat all identities as one undifferentiated agent. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -3242,9 +3110,7 @@
       "firstAppearance": "-",
       "continuityStatus": "identity-or-agency-unresolved",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Nina Theroux); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://haven.fandom.com/wiki/Nina_Theroux"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 50,
@@ -3260,14 +3126,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (SyFy); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://haven.fandom.com/wiki/Nina_Theroux",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "The catalog identity is weakly documented in accessible sources; numerical values are provisional placeholders pending verification of the character and narrative.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "The catalog identity is weakly documented in accessible sources; numerical values are provisional placeholders pending verification of the character and narrative. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -3345,9 +3206,7 @@
       "firstAppearance": "X-Men #120 (1979)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Jean-Paul Beaubier); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 60,
@@ -3363,14 +3222,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Jean-Paul's stories explore pride, independence, family and team commitment; scores are based on the broad Alpha Flight/X-Men comic portrayal.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Jean-Paul's stories explore pride, independence, family and team commitment; scores are based on the broad Alpha Flight/X-Men comic portrayal. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -3448,9 +3302,7 @@
       "firstAppearance": "NOVA Vol. 1 #1 (September, 1976)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Richard Rider); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters/nova-richard-rider"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 75,
@@ -3466,14 +3318,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters/nova-richard-rider",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Richard Rider's Nova Corps stories emphasize duty, sacrifice and responsibility under extreme pressure; distinguish him from Frankie Raye.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Richard Rider's Nova Corps stories emphasize duty, sacrifice and responsibility under extreme pressure; distinguish him from Frankie Raye. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -3573,7 +3420,7 @@
         "sources": [
           {
             "url": "https://en.wikipedia.org/wiki/Nova_(Frankie_Raye)",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Frankie Raye's arc from Fantastic Four ally to Galactus's herald involves choice, fear and acceptance of a cosmic role; distinguish from Richard Rider.",
@@ -3676,7 +3523,7 @@
         "sources": [
           {
             "url": "https://latency.marvel.com/comics/discover/1048/odin",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Marvel's Odin stories combine paternal attachment, kingship, sacrifice and severe decisions made in the name of Asgard's survival.",
@@ -3779,7 +3626,7 @@
         "sources": [
           {
             "url": "https://www.dc.com/characters/plastic-man",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Luke O'Brian is Eel O'Brian's son; characterization is comparatively sparse and often comedic, so all scores remain low-confidence.",
@@ -3882,7 +3729,7 @@
         "sources": [
           {
             "url": "https://www.viz.com/one-punch-man",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "Saitama's manga characterization contrasts overwhelming capability with boredom, ordinary desires and a growing concern for genuine heroism and recognition.",
@@ -3981,7 +3828,7 @@
       "mediumPass": {
         "status": "source-review-insufficient",
         "sources": [],
-        "narrativeEvidence": "A supreme metaphysical entity rather than a consistently individuated character; ordinary personality dimensions are not comparable. Neutral values are placeholders only.",
+        "narrativeEvidence": "A supreme metaphysical entity rather than a consistently individuated character; ordinary personality dimensions are not comparable. Neutral values are placeholders only. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4059,9 +3906,7 @@
       "firstAppearance": "X-Man Vol 1 #15 (May, 1996)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Onslaught); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 80,
@@ -4077,14 +3922,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Onslaught is a composite psychic entity born from conflicting forces; its agency and motives are not equivalent to an ordinary individual.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Onslaught is a composite psychic entity born from conflicting forces; its agency and motives are not equivalent to an ordinary individual. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4162,9 +4002,7 @@
       "firstAppearance": "Suicide Squad #23 (Jan.1989)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Barbara Gordon); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.dc.com/characters/batgirl"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 95,
@@ -4180,14 +4018,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (Batgirl); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.dc.com/characters/batgirl",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Barbara Gordon's post-injury work coordinating heroes emphasizes autonomy, strategic support, trust and continued agency; continuity changes should be reviewed.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Barbara Gordon's post-injury work coordinating heroes emphasizes autonomy, strategic support, trust and continued agency; continuity changes should be reviewed. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4265,9 +4098,7 @@
       "firstAppearance": "-",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Amon Tomaz); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.dc.com/characters/black-adam"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 50,
@@ -4283,14 +4114,9 @@
       },
       "continuity": "DC Comics; baseline comic continuity requires version confirmation.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.dc.com/characters/black-adam",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Amon Tomaz's stories focus on family, justice and the consequences of power; limited source review keeps this estimate provisional.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Amon Tomaz's stories focus on family, justice and the consequences of power; limited source review keeps this estimate provisional. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4390,7 +4216,7 @@
         "sources": [
           {
             "url": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-modern-classics-edition",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "In Watchmen, Adrian Veidt orchestrates a mass-casualty deception believing it will avert global catastrophe; extraordinary planning is paired with utilitarian disregard for consent.",
@@ -4489,7 +4315,7 @@
       "mediumPass": {
         "status": "source-review-insufficient",
         "sources": [],
-        "narrativeEvidence": "A rank-and-file Apokoliptian soldier often depicted under coercive command; independent motives and agency are too limited for ordinary personality scoring.",
+        "narrativeEvidence": "A rank-and-file Apokoliptian soldier often depicted under coercive command; independent motives and agency are too limited for ordinary personality scoring. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4585,7 +4411,7 @@
       "mediumPass": {
         "status": "source-review-insufficient",
         "sources": [],
-        "narrativeEvidence": "A comedic film protagonist whose defining arc centers on duty, insecurity and persistence; source coverage is adaptation-specific and narrow.",
+        "narrativeEvidence": "A comedic film protagonist whose defining arc centers on duty, insecurity and persistence; source coverage is adaptation-specific and narrow. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4685,7 +4511,7 @@
         "sources": [
           {
             "url": "https://www.dc.com/characters/penguin",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "DC describes Oswald as a manipulator who uses information, blackmail and intimidation to build power in Gotham.",
@@ -4766,9 +4592,7 @@
       "firstAppearance": "Teen Titans/Legion Special #1 (2004)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Tinya Wazzo); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.dc.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 55,
@@ -4784,14 +4608,9 @@
       },
       "continuity": "DC Comics; baseline comic continuity requires version confirmation.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.dc.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Tinya Wazzo's Legion stories emphasize relationships, duty and independence, but her portrayals and continuity vary considerably.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Tinya Wazzo's Legion stories emphasize relationships, duty and independence, but her portrayals and continuity vary considerably. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4869,9 +4688,7 @@
       "firstAppearance": "X-Men #1 (September, 1963)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Jean Grey); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters/phoenix-jean-grey"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 70,
@@ -4887,14 +4704,9 @@
       },
       "continuity": "Baseline limited to the source continuity indicated by catalog (Jean Grey); do not mix adaptations.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters/phoenix-jean-grey",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Jean Grey's character arc includes compassion, self-sacrifice, autonomy and catastrophic loss of control; Phoenix Force stories must be separated from Jean's baseline.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Jean Grey's character arc includes compassion, self-sacrifice, autonomy and catastrophic loss of control; Phoenix Force stories must be separated from Jean's baseline. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -4972,9 +4784,7 @@
       "firstAppearance": "Strange Tales #113 (October, 1963)",
       "continuityStatus": "provisional-identity",
       "identityNote": "Identidade inicial conforme catálogo Akabab 0.3.0 (Samuel Smithers); continuidade e versão ainda precisam de confirmação editorial.",
-      "sources": [
-        "https://www.marvel.com/characters"
-      ],
+      "sources": [],
       "rapidPass": {
         "scores": {
           "estrategia": 60,
@@ -4990,14 +4800,9 @@
       },
       "continuity": "Marvel Comics; baseline Earth-616 only where applicable; alternate eras/adaptations must not be merged.",
       "mediumPass": {
-        "status": "source-review-partial",
-        "sources": [
-          {
-            "url": "https://www.marvel.com/characters",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
-          }
-        ],
-        "narrativeEvidence": "Samuel Smithers' recurring villain role is thinly characterized; motives and behavior require primary-issue verification before stronger claims.",
+        "status": "source-review-insufficient",
+        "sources": [],
+        "narrativeEvidence": "Samuel Smithers' recurring villain role is thinly characterized; motives and behavior require primary-issue verification before stronger claims. No sufficiently specific source was confirmed in this pass; the numerical profile is a low-confidence research placeholder pending source retrieval.",
         "openQuestions": "Compare at least two primary narrative scenes, identify counterexamples and verify continuity, agency, age and adaptation. Some linked pages are only identity/context references, not sufficient psychological evidence.",
         "scoring": "Provisional research estimate; not validated for production."
       },
@@ -5097,7 +4902,7 @@
         "sources": [
           {
             "url": "https://www.dc.com/characters/plastic-man",
-            "description": "Publisher/editorial or secondary reference; identity and characterization must be checked against primary narrative scenes."
+            "description": "Publisher/editorial or secondary reference found in this review; still requires primary-scene validation."
           }
         ],
         "narrativeEvidence": "DC's profile describes Eel O'Brian abandoning crime after being helped by monks and embracing a more altruistic, comedic heroic identity.",
