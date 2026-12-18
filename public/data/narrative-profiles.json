@@ -10,7 +10,8 @@
     "research/pilot-hybrid-continuous-010.json",
     "research/pilot-hybrid-continuous-011.json",
     "research/hero-dossiers-001.json",
-    "research/ESCALA-PONTUACAO-PSICOLOGICA-001.md"
+    "research/ESCALA-PONTUACAO-PSICOLOGICA-001.md",
+    "research/ESTIMATIVAS-INTERPRETATIVAS-001.md"
   ],
   "dimensionKeys": [
     "estrategia",
@@ -11366,9 +11367,9 @@
   },
   "integration": {
     "batch": "hero-dossiers-001",
-    "status": "integrated-unscored-pending-evidence-validation",
+    "status": "integrated-estimated-pending-evidence-validation",
     "scoringRubric": "research/ESCALA-PONTUACAO-PSICOLOGICA-001.md",
-    "note": "All 50 selected hero identities are represented. Provisional suggested numbers were intentionally not imported; all records from this batch remain non-comparable until evidence and continuity meet the rubric."
+    "note": "All 50 selected hero identities are represented with eight interpretive-estimate dimensions. Their values are explicitly speculative, low-weight, and pending narrative evidence validation."
   },
   "profileEstimationPolicy": {
     "method": "interpretive-estimate",
