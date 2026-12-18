@@ -199,6 +199,7 @@ Os codinomes alternativos permanecem como contexto da mesma identidade, não com
 | 595 | Silk | Cindy Moon | SELEÇÃO PRINCIPAL |
 | 598 | Silver Surfer | Norrin Radd | SELEÇÃO PRINCIPAL |
 | 610 | Songbird | Melissa Joan Gold | SECUNDÁRIO — reconhecimento |
+| 611 | Space Ghost | — | SELEÇÃO PRINCIPAL |
 | 613 | Spectre | Aztar | REVISÃO — continuidade/escopo |
 | 618 | Spider-Girl | May 'Mayday' Parker | SELEÇÃO PRINCIPAL |
 | 619 | Spider-Gwen | Gwen Stacy | SELEÇÃO PRINCIPAL |
@@ -220,6 +221,7 @@ Os codinomes alternativos permanecem como contexto da mesma identidade, não com
 | 718 | Wonder Girl | Cassandra Elizabeth Sandsmark | SELEÇÃO PRINCIPAL |
 | 720 | Wonder Woman | Diana Prince | SELEÇÃO PRINCIPAL |
 | 723 | X-23 | Laura Kinney | SELEÇÃO PRINCIPAL |
+| 729 | Yoda | Yoda | SELEÇÃO PRINCIPAL |
 | 730 | Zatanna | Zatanna Zatara | SELEÇÃO PRINCIPAL |
 
 ## Próxima etapa
