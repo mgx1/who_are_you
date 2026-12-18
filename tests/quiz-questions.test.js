@@ -43,3 +43,16 @@ test("perguntas especiais estão distribuídas pelo questionário, não agrupada
   const gaps = positions.slice(1).map((position, index) => position - positions[index]);
   assert.ok(gaps.every(gap => gap >= 2 && gap <= 3));
 });
+
+
+test("cinco perguntas específicas refinam somente os quatro perfis incompletos pretendidos", () => {
+  const targeted = questions.filter(question => Array.isArray(question.targetProfiles));
+  assert.equal(targeted.length, 5);
+  assert.deepEqual(
+    [...new Set(targeted.flatMap(question => question.targetProfiles))].sort(),
+    ["145", "150", "28", "8"]
+  );
+  assert.equal(targeted.filter(question => question.focus === "coragem").length, 3);
+  assert.equal(targeted.filter(question => question.focus === "empatia").length, 2);
+  assert.ok(targeted.every(question => question.targetProfiles.every(id => ["8", "28", "145", "150"].includes(id))));
+});
