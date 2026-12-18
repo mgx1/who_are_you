@@ -71,3 +71,17 @@ test("continuidade não delimitada não entra no ranking", () => {
   assert.equal(profile.continuityEligible, false);
   assert.equal(rankNarrativeProfiles({ estrategia: 70, coragem: 75, empatia: 50 }, [profile]).length, 0);
 });
+
+test("cobertura não dá bônus nem penalidade quando a afinidade empata", () => {
+  const three = buildNarrativeProfile({
+    apiId: "8", name: "A - três dimensões", sources: ["https://example.com/source"],
+    dimensions: { estrategia: evidence(60), coragem: evidence(60), empatia: evidence(60) }
+  });
+  const four = buildNarrativeProfile({
+    apiId: "9", name: "B - quatro dimensões", sources: ["https://example.com/source"],
+    dimensions: { estrategia: evidence(60), coragem: evidence(60), empatia: evidence(60), justica: evidence(60) }
+  });
+  const ranked = rankNarrativeProfiles({ estrategia: 60, coragem: 60, empatia: 60, justica: 60 }, [four, three]);
+  assert.equal(ranked[0].name, "A - três dimensões");
+  assert.equal(ranked[0].score, ranked[1].score);
+});
