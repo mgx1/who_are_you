@@ -653,6 +653,11 @@
         "narrativeEvidence": "The available search surfaced a secondary profile describing Morris Bench as a ship worker transformed by an accident and subsequently choosing crime and theft. This is a possible lead about choices after transformation, but it is not a primary source and offers no sufficiently detailed arc.",
         "openQuestions": "Retrieve Amazing Spider-Man #212 and later appearances; examine why he chooses crime and how he responds to consequences. No scores from villain label, powers, or criminal role.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. Current evidence is secondary and only summarizes origin and criminal activity. Need primary Amazing Spider-Man #212 and later appearances to establish motives, choices, and change. Do not score from villain label or powers."
       }
     },
     {
@@ -689,6 +694,18 @@
         "narrativeEvidence": "The character-reference record explicitly separates Mark Milton of Earth-712 from other Hyperions and King Hyperion variants. This confirms a continuity problem, not a psychological profile. The search did not surface an authoritative story synopsis sufficient for scoring.",
         "openQuestions": "Confirm the exact catalog mapping to Earth-712 before proceeding; then read Squadron Supreme (1985) and its resolution. Keep scores null until the continuity is fixed.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-continuity-flagged",
+        "items": [
+          {
+            "claim": "Grand Comics Database distinguishes Mark Milton of Earth-712 from the Squadron Sinister Hyperion, the Supremeverse version, and King Hyperion of Earth-4023.",
+            "level": "L2",
+            "dimensions": [],
+            "caution": "This is identity disambiguation, not personality evidence."
+          }
+        ],
+        "decision": "No score. Keep Earth-712 Mark Milton as the tentative mapping, but require confirmation that the catalog ID represents this version. Do not merge Hyperion variants."
       }
     },
     {
@@ -725,6 +742,11 @@
         "narrativeEvidence": "The official Marvel search did not return a substantive biography or plot synopsis for Bobby Drake in this pass. A catalogue entry alone is not evidence of personality or behavior.",
         "openQuestions": "Retrieve official Marvel character profile and primary stories, especially major decisions in X-Men and Iceman solo runs. All dimensions remain unknown pending narrative evidence.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. The official source search did not surface issue-level narrative evidence. Secondary descriptions of Bobby's insecurity or power development are not enough. Retrieve primary X-Men and Iceman solo stories."
       }
     },
     {
@@ -769,6 +791,40 @@
         "narrativeEvidence": "DC's collection synopsis describes Bart arriving from a future virtual-reality upbringing, seeing the present as a game, and learning to adjust with Max Mercury's mentorship while protecting Manchester. DC's editorial history explicitly notes his learning curve and mistakes. These are useful developmental leads for independence, control, and responsibility, but the synopsis alone does not justify numerical scores.",
         "openQuestions": "Review Impulse #1-12 and Young Justice appearances; distinguish impulsiveness from poor self-control and growth from stable personality.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "The official synopsis of Impulse #1 states that Bart must avert an industrialist's attempt to use a heat-seeking missile against a rival company, while struggling to slow down and pay attention to the actual threat.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "estrategia",
+              "controle"
+            ],
+            "caution": "The synopsis highlights both protective action and difficulty focusing, but it is not enough to score all three dimensions or to equate speed with strategy."
+          },
+          {
+            "claim": "DC's collection synopsis states that Bart was raised in a virtual-reality environment, initially treated the present like a game, and adjusted to life in Manchester under Max Mercury's mentorship.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "controle"
+            ],
+            "caution": "This is an adaptation/learning arc summary; score only after checking how Bart responds in the actual issues."
+          },
+          {
+            "claim": "Impulse #76's official synopsis says Bart is deeply depressed after losing his best friend and considers giving up being Impulse.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "empatia"
+            ],
+            "caution": "The synopsis indicates emotional attachment and grief, but does not establish a stable trait score."
+          }
+        ],
+        "decision": "No score yet. Strong candidate for further issue-level review of Impulse #1-12 and #76. Distinguish impulsivity from courage and self-control."
       }
     },
     {
@@ -800,6 +856,40 @@
         "narrativeEvidence": "No suitable official Lucasfilm source with concrete narrative detail was retrieved in this pass. The character's occupation, adventurous reputation, and skills cannot substitute for evidence.",
         "openQuestions": "Fix a continuity scope (prefer original film continuity) and gather official film synopses plus scene-level evidence from Raiders, Temple of Doom, Last Crusade, and later films.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-partial-evidence",
+        "items": [
+          {
+            "claim": "Lucasfilm's editorial essay says Indy does not act without fear; he persists despite fear, and explains his decision to prioritize rescuing Marion over obtaining the Ark.",
+            "level": "L2",
+            "dimensions": [
+              "coragem",
+              "empatia",
+              "lealdade"
+            ],
+            "caution": "This is official editorial interpretation of film scenes. Courage is supported more directly than generalized empathy or loyalty."
+          },
+          {
+            "claim": "Lucasfilm describes Indy travelling in The Last Crusade to find his missing father rather than to obtain the Grail.",
+            "level": "L2",
+            "dimensions": [
+              "lealdade",
+              "empatia"
+            ],
+            "caution": "The official synopsis supports a family-motivated mission, but the full film is needed to assess complexity and consistency."
+          },
+          {
+            "claim": "Lucasfilm's essay notes that in Temple of Doom Indy is tempted by the Sankara Stones but ultimately helps free the children.",
+            "level": "L2",
+            "dimensions": [
+              "justica",
+              "ambicao"
+            ],
+            "caution": "This is evidence of competing motives and a corrective choice, not a blanket score for justice or ambition."
+          }
+        ],
+        "decision": "No score yet. The official Lucasfilm essays provide a strong basis for detailed review of the original film continuity; scene-level analysis should determine whether these are stable traits or specific turning points."
       }
     },
     {
@@ -840,6 +930,21 @@
         "narrativeEvidence": "The available secondary references state that Iroque's past identity was abandoned after her encounter with Abin Sur and that she became a leader of the Indigo Tribe, whose central emotional theme is compassion. Because the Indigo light and its effects can alter behavior, this is not sufficient to treat compassion as her freely expressed stable trait.",
         "openQuestions": "Read Blackest Night: Tales of the Corps and Green Lantern issues revealing Iroque's past and the Tribe's influence. Separate coerced/emotionally induced behavior from autonomous values.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-continuity-and-agency-flagged",
+        "items": [
+          {
+            "claim": "Secondary DC continuity references say Iroque abandoned her former identity after meeting Abin Sur and became Indigo-1, a leader of the Indigo Tribe.",
+            "level": "L2",
+            "dimensions": [
+              "independencia",
+              "empatia"
+            ],
+            "caution": "The transformation is associated with an external emotional spectrum and possible coercion; it cannot be read straightforwardly as autonomous compassion."
+          }
+        ],
+        "decision": "No score. Need primary Blackest Night: Tales of the Corps #1 and Green Lantern issues that reveal Iroque's prior actions and the mechanism of the Indigo light. Preserve the question of agency rather than scoring the imposed state."
       }
     },
     {
@@ -876,6 +981,11 @@
         "narrativeEvidence": "A secondary biography depicts Eric as a petty criminal before his mutation, then shows him testing tattoo-based abilities and being arrested. This suggests a starting point for examining responsibility and change, but no official source or sufficiently rich sequence of later decisions was retrieved.",
         "openQuestions": "Retrieve New X-Men and Young X-Men primary issues; examine whether his behavior changes through team relationships. Do not treat criminal past or mutation as a trait score.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. Evidence remains secondary and lacks sufficiently documented primary decisions. Retrieve New X-Men and Young X-Men issues and verify the character's arc before considering any dimension."
       }
     },
     {
@@ -916,6 +1026,18 @@
         "narrativeEvidence": "Marvel's official reading list describes Sue going into labor while Reed must obtain a life-saving element from the Negative Zone, and later lists a crisis in which Sue and others are held hostage. These summaries establish high-stakes family and team conflicts, but do not by themselves show Sue's own choices in enough detail for scores.",
         "openQuestions": "Read Fantastic Four Annual #6, Fantastic Four #141 and later arcs focused on Sue's agency and leadership; avoid inferring strategy or control from her powers or team role.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [
+          {
+            "claim": "Marvel's official Sue Storm reading list emphasizes examples of her use of powers and describes her as the Fantastic Four's 'secret weapon'.",
+            "level": "L2",
+            "dimensions": [],
+            "caution": "This is about capabilities and team function, neither of which is a psychological trait."
+          }
+        ],
+        "decision": "No score. Need Susan-specific decisions in Fantastic Four stories, especially her agency in family and team crises. Do not infer strategy or control from her force fields or team role."
       }
     },
     {
@@ -961,6 +1083,11 @@
         "narrativeEvidence": "Marvel's official feature confirms Danny Rand's origin in K'un-Lun and frames him as becoming both hero and legend, but offers little specific psychological detail. The ABC News interview with Marvel editorial and a series writer provides contextual comments on the comic character, while warning that the show and comics differ. The surfaced material does not yet establish a trait score.",
         "openQuestions": "Read The Immortal Iron Fist (2006) and Heroes for Hire/Defenders stories; separate discipline as martial-arts training from psychological self-control, and distinguish vengeance from justice.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [],
+        "decision": "No score. Official Marvel 101 material is primarily origin/identity framing and the retrieved betrayal summary concerns the television adaptation. Do not transfer TV characterization to Earth-616 Danny Rand. Review The Immortal Iron Fist (2006) and primary comic arcs."
       }
     },
     {
@@ -1006,6 +1133,21 @@
         "narrativeEvidence": "Marvel's official reading list explicitly frames Obadiah as a dark reflection of Tony Stark who weaponizes Iron Man technology and describes a long-running legacy of antagonism. It points to Iron Man #200 and #212 as central conflicts. The summary is enough to identify the relevant arc but not to assign numerical ambition, strategy, or control without reading the issues.",
         "openQuestions": "Read Iron Man #163, #200 and #212 for concrete choices and motives. Do not infer strategy from engineering or business success.",
         "scoring": "deferred-to-detailed-pass"
+      },
+      "detailedPass": {
+        "status": "detailed-pass-insufficient",
+        "items": [
+          {
+            "claim": "Marvel's official reading list frames Obadiah Stane as Tony Stark's dark reflection and identifies Iron Man #200 and #212 as central confrontations, describing his actions as cruel and destructive.",
+            "level": "L2",
+            "dimensions": [
+              "ambicao",
+              "justica"
+            ],
+            "caution": "The editorial language and antagonistic outcome do not establish a numerical motive or trait. Need the actual issues to identify his choices and goals."
+          }
+        ],
+        "decision": "No score. Read Iron Man #163, #200 and #212 to distinguish ambition, strategic planning, control, and vindictiveness. Do not infer strategy from engineering or business success."
       }
     },
     {
@@ -2190,5 +2332,5 @@
     }
   ],
   "mediumPassStatus": "50 of 50 received an initial medium-pass source review; some profiles remain evidence-limited or continuity-pending",
-  "detailedPassStatus": "first 10 examined; 2 have substantial primary/editorial evidence leads, 8 remain insufficient or require issue-level review; no numeric scores assigned"
+  "detailedPassStatus": "first 20 examined; partial narrative evidence recorded for Impulse and Indiana Jones; continuity/agency flags for Hyperion and Indigo; remaining cases evidence-limited; no numeric scores assigned"
 }
