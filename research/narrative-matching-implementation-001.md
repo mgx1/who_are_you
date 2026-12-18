@@ -21,10 +21,12 @@
 | Origem | Registros |
 |---|---:|
 | Dossiês 004–011 | 400 |
-| Perfis com 3+ dimensões elegíveis | 84 |
+| Perfis com 3+ dimensões e continuidade delimitada | 75 |
+| Perfis com 3+ dimensões, mas continuidade pendente | 9 |
+| Perfis com menos de 3 dimensões | 316 |
 | Perfis com menos de 3 dimensões | 316 |
 
-Os quatro patches recentes em Adam Strange, Animal Man, Cable e Captain Atom foram preservados com uma dimensão cada. Eles não entram no ranking até que existam pelo menos duas dimensões adicionais válidas. Não foram preenchidos artificialmente.
+Os quatro patches recentes em Adam Strange, Animal Man, Cable e Captain Atom foram preservados com uma dimensão cada. Eles não entram no ranking até que existam pelo menos duas dimensões adicionais válidas. Não foram preenchidos artificialmente. Nove casos com continuidade ainda não delimitada (Krypto, Kylo Ren, Legion, Leonardo, Man-Thing, Medusa, Meltdown, Michelangelo e Mimic) também permanecem nos dossiês, mas são mantidos fora do ranking até a revisão metodológica conjunta.
 
 ## Pesos operacionais
 
