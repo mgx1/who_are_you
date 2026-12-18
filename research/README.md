@@ -63,3 +63,5 @@ O lote 004 concluiu as três passagens para 50/50 personagens. O lote 005 conclu
 O piloto híbrido é uma camada de pesquisa e não atualiza o banco de produção. Patches e dossiês precisam de revisão editorial e validação antes da integração. Não fazer merge automático nem deploy sem autorização.
 
 - [Relatório de Dossiês de Heróis — Passagem 003](./RELATORIO-HERO-DOSSIERS-003.md): nova pesquisa documental de 11 perfis do lote 001; nenhuma pontuação nova foi atribuída.
+
+- [Relatório de Dossiês de Heróis — Passagem 004](./RELATORIO-HERO-DOSSIERS-004.md): revisão documental de oito perfis do lote 001, com correção explícita da contagem de perfis sem nota.
